@@ -89,6 +89,11 @@
   .liste-pays label:last-child { border-bottom: 0; }
   .liste-pays input { width: 18px; height: 18px; accent-color: var(--accent); }
   .aide { font-size: 13px; color: var(--doux); }
+  .liste-pays label .nom { flex: 1; }
+  .etoile { border: 0; background: none; font-size: 22px; line-height: 1; cursor: pointer; padding: 2px 4px; opacity: 0.35; filter: grayscale(1); }
+  .etoile.on { opacity: 1; filter: none; }
+  .favoris button.actif { background: var(--accent); border-color: var(--accent); color: #fff; }
+  #barre-favoris:empty { display: none; }
 </style>
 </head>
 <body>
@@ -102,6 +107,7 @@
 </header>
 <nav>
   <div class="barre" id="jours"></div>
+  <div class="barre vues favoris" id="barre-favoris"></div>
   <div class="barre vues" id="vues">
     <button data-vue="sujet">📂 Par sujet</button>
     <button data-vue="pays">🌍 Par pays</button>
@@ -126,7 +132,9 @@
     <div class="puces" id="liste-cat"></div>
 
     <h3>Pays</h3>
-    <p class="aide">Coche les pays qui t'intéressent. Si aucun pays n'est coché, tu vois tout.</p>
+    <p class="aide">Coche les pays qui t'intéressent. Si aucun pays n'est coché, tu vois tout.<br>
+    Touche l'étoile ⭐ pour mettre un pays dans tes favoris (10 maximum) : il apparaît en raccourci en haut de la page.</p>
+    <p class="aide" id="compte-favoris"></p>
     <div class="puces" style="margin-bottom:10px">
       <label><input type="checkbox" id="pays-monde"> 🌍 International</label>
     </div>
@@ -159,15 +167,16 @@ const NOMS_STATUT = { confirme: "✔ Confirmé", une_source: "Une seule source",
 const CLE = "nouvelles-params-v1";
 
 let PAYS = [], NOM_PAYS = {}, LIENS = { monde: [], pays: {}, categories: {} }, JOURS = [];
-let jourActif = 0, vue = "sujet";
+let jourActif = 0, vue = "sujet", focus = null;
+const MAX_FAVORIS = 10;
 let params = lireParams();
 
 function lireParams() {
   try {
     const p = JSON.parse(localStorage.getItem(CLE));
-    if (p && Array.isArray(p.categories) && Array.isArray(p.pays)) return p;
+    if (p && Array.isArray(p.categories) && Array.isArray(p.pays)) { if (!Array.isArray(p.favoris)) p.favoris = []; return p; }
   } catch (e) {}
-  return { categories: CATEGORIES.map(c => c[0]), pays: [], monde: true, vue: "sujet" };
+  return { categories: CATEGORIES.map(c => c[0]), pays: [], monde: true, vue: "sujet", favoris: [] };
 }
 function ecrireParams() { try { localStorage.setItem(CLE, JSON.stringify(params)); } catch (e) {} }
 
@@ -238,6 +247,14 @@ function rendre() {
   const contenu = document.getElementById("contenu");
   if (!JOURS.length) { contenu.innerHTML = '<p class="vide">Aucune nouvelle pour l’instant.</p>'; return; }
   const jour = JOURS[jourActif];
+  if (focus) {
+    const liste = (jour.items || []).filter(it => it.pays.includes(focus) && it.categories.some(c => params.categories.includes(c)));
+    let h = `<h2>${esc(dateLisible(jour.date))}</h2><div class="pays-titre">⭐ ${drapeau(focus)} ${esc(nomPays(focus))}</div>`;
+    h += liste.length ? liste.map(rendreItem).join("") : `<p class="vide">Rien de nouveau aujourd'hui pour ce pays dans tes sujets.</p>`;
+    h += rendreApprofondir(focus);
+    contenu.innerHTML = h;
+    return;
+  }
   const items = (jour.items || []).filter(passeFiltre);
   let h = enTete(jour, items.length, (jour.items || []).length);
 
@@ -274,13 +291,31 @@ function construireBarres() {
     barre.appendChild(b);
   });
   document.querySelectorAll("#vues button").forEach(b => b.onclick = () => {
-    vue = b.dataset.vue; params.vue = vue; ecrireParams(); majBarres(); rendre();
+    vue = b.dataset.vue; focus = null; params.vue = vue; ecrireParams(); majBarres(); rendre();
   });
   majBarres();
 }
+function construireFavoris() {
+  const barre = document.getElementById("barre-favoris");
+  barre.innerHTML = "";
+  if (focus && !params.favoris.includes(focus)) focus = null;
+  if (!params.favoris.length) return;
+  const tous = document.createElement("button");
+  tous.textContent = "⭐ Tout"; tous.dataset.code = "";
+  barre.appendChild(tous);
+  for (const code of params.favoris) {
+    const b = document.createElement("button");
+    b.textContent = drapeau(code) + " " + nomPays(code); b.dataset.code = code;
+    barre.appendChild(b);
+  }
+  barre.querySelectorAll("button").forEach(b => b.onclick = () => {
+    focus = b.dataset.code || null; majBarres(); rendre(); window.scrollTo({ top: 0 });
+  });
+}
 function majBarres() {
+  document.querySelectorAll("#barre-favoris button").forEach(b => b.classList.toggle("actif", (b.dataset.code || null) === focus));
   [...document.getElementById("jours").children].forEach((b, i) => b.classList.toggle("actif", i === jourActif));
-  document.querySelectorAll("#vues button").forEach(b => b.classList.toggle("actif", b.dataset.vue === vue));
+  document.querySelectorAll("#vues button").forEach(b => b.classList.toggle("actif", !focus && b.dataset.vue === vue));
 }
 
 /* Paramètres */
@@ -296,11 +331,13 @@ function ouvrirParams() {
 }
 function dessinerPays(filtre) {
   const f = filtre.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  const coches = PAYS.filter(p => brouillon.pays.includes(p.code));
-  const autres = PAYS.filter(p => !brouillon.pays.includes(p.code));
-  const liste = [...coches, ...autres].filter(p => !f || p.nom.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").includes(f));
+  const favs = brouillon.favoris.map(c => PAYS.find(p => p.code === c)).filter(Boolean);
+  const coches = PAYS.filter(p => brouillon.pays.includes(p.code) && !brouillon.favoris.includes(p.code));
+  const autres = PAYS.filter(p => !brouillon.pays.includes(p.code) && !brouillon.favoris.includes(p.code));
+  document.getElementById("compte-favoris").textContent = `⭐ Favoris : ${brouillon.favoris.length} sur ${MAX_FAVORIS}`;
+  const liste = [...favs, ...coches, ...autres].filter(p => !f || p.nom.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").includes(f));
   document.getElementById("liste-pays").innerHTML = liste.map(p =>
-    `<label><input type="checkbox" value="${p.code}" ${brouillon.pays.includes(p.code) ? "checked" : ""}> ${drapeau(p.code)} ${esc(p.nom)}</label>`).join("")
+    `<label><input type="checkbox" value="${p.code}" ${brouillon.pays.includes(p.code) ? "checked" : ""}> <span class="nom">${drapeau(p.code)} ${esc(p.nom)}</span><button type="button" class="etoile ${brouillon.favoris.includes(p.code) ? "on" : ""}" data-fav="${p.code}" aria-label="Favori">⭐</button></label>`).join("")
     || '<p class="vide" style="padding:10px">Aucun pays trouvé.</p>';
 }
 function fermerParams() { document.getElementById("params").classList.remove("ouvert"); }
@@ -311,6 +348,15 @@ document.getElementById("annuler-params").onclick = fermerParams;
 document.getElementById("liste-cat").addEventListener("change", e => {
   const v = e.target.value;
   brouillon.categories = e.target.checked ? [...new Set([...brouillon.categories, v])] : brouillon.categories.filter(c => c !== v);
+});
+document.getElementById("liste-pays").addEventListener("click", e => {
+  const code = e.target.dataset && e.target.dataset.fav;
+  if (!code) return;
+  e.preventDefault();
+  if (brouillon.favoris.includes(code)) brouillon.favoris = brouillon.favoris.filter(c => c !== code);
+  else if (brouillon.favoris.length >= MAX_FAVORIS) { alert(`Maximum ${MAX_FAVORIS} favoris. Enlève une étoile d'abord.`); return; }
+  else brouillon.favoris = [...brouillon.favoris, code];
+  dessinerPays(document.getElementById("recherche-pays").value);
 });
 document.getElementById("liste-pays").addEventListener("change", e => {
   const v = e.target.value;
@@ -323,7 +369,7 @@ document.getElementById("cat-rien").onclick = () => { brouillon.categories = [];
 document.getElementById("pays-rien").onclick = () => { brouillon.pays = []; dessinerPays(document.getElementById("recherche-pays").value); };
 document.getElementById("enregistrer-params").onclick = () => {
   if (!brouillon.categories.length) { alert("Coche au moins un type d'information."); return; }
-  params = { ...brouillon, vue }; ecrireParams(); fermerParams(); rendre(); window.scrollTo({ top: 0 });
+  params = { ...brouillon, vue }; ecrireParams(); fermerParams(); construireFavoris(); majBarres(); rendre(); window.scrollTo({ top: 0 });
 };
 
 /* Démarrage */
@@ -339,6 +385,8 @@ async function demarrer() {
   }
   vue = params.vue === "pays" ? "pays" : "sujet";
   construireBarres();
+  construireFavoris();
+  majBarres();
   rendre();
 }
 demarrer();
