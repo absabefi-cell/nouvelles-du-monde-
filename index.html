@@ -153,16 +153,23 @@ const CATEGORIES = [
   ["politique", "🏛️ Politique"],
   ["guerres", "⚔️ Guerres et conflits"],
   ["economie", "💰 Économie"],
+  ["finance", "📈 Finance et bourse"],
   ["innovation", "💡 Innovation et techno"],
   ["creation", "🎨 Création et culture"],
   ["films", "🎬 Films et séries"],
+  ["musique", "🎤 Musique et chanteurs"],
+  ["people", "🌟 People et célébrités"],
+  ["jeux_video", "🎮 Jeux vidéo"],
+  ["tendances", "📱 Tendances et réseaux sociaux"],
   ["incidents", "🚨 Incidents et catastrophes"],
   ["science_sante", "🔬 Science et santé"],
   ["environnement", "🌱 Environnement"],
-  ["sport", "⚽ Sport"],
+  ["football", "⚽ Football"],
+  ["sport", "🏅 Autres sports"],
   ["aviation", "✈️ Aviation"]
 ];
 const NOM_CAT = Object.fromEntries(CATEGORIES);
+const ANCIENNES = ["politique","guerres","economie","innovation","creation","films","incidents","science_sante","environnement","sport","aviation"];
 const NOMS_STATUT = { confirme: "✔ Confirmé", une_source: "Une seule source", non_confirme: "Pas encore confirmé" };
 const CLE = "nouvelles-params-v1";
 
@@ -170,13 +177,20 @@ let PAYS = [], NOM_PAYS = {}, LIENS = { monde: [], pays: {}, categories: {} }, J
 let jourActif = 0, vue = "sujet", focus = null;
 const MAX_FAVORIS = 10;
 let params = lireParams();
+ecrireParams();
 
 function lireParams() {
   try {
     const p = JSON.parse(localStorage.getItem(CLE));
-    if (p && Array.isArray(p.categories) && Array.isArray(p.pays)) { if (!Array.isArray(p.favoris)) p.favoris = []; return p; }
+    if (p && Array.isArray(p.categories) && Array.isArray(p.pays)) {
+      if (!Array.isArray(p.favoris)) p.favoris = [];
+      const connues = Array.isArray(p.connues) ? p.connues : ANCIENNES;
+      for (const [c] of CATEGORIES) if (!connues.includes(c) && !p.categories.includes(c)) p.categories.push(c);
+      p.connues = CATEGORIES.map(c => c[0]);
+      return p;
+    }
   } catch (e) {}
-  return { categories: CATEGORIES.map(c => c[0]), pays: [], monde: true, vue: "sujet", favoris: [] };
+  return { categories: CATEGORIES.map(c => c[0]), pays: [], monde: true, vue: "sujet", favoris: [], connues: CATEGORIES.map(c => c[0]) };
 }
 function ecrireParams() { try { localStorage.setItem(CLE, JSON.stringify(params)); } catch (e) {} }
 
@@ -263,6 +277,8 @@ function rendre() {
       const liste = items.filter(it => it.categories[0] === cle);
       if (!liste.length) continue;
       h += `<h3>${esc(nom)}</h3>` + liste.map(rendreItem).join("");
+      const lc = (LIENS.categories || {})[cle] || [];
+      if (lc.length) h += `<div class="approfondir"><div class="bloc-titre">Pour approfondir : ${esc(nom)}</div><div class="liens">${lc.map(l => lien(l, "", "🏛️")).join("")}</div></div>`;
     }
   } else {
     let codes = params.pays.length ? [...params.pays] : [...new Set(items.flatMap(it => it.pays))].filter(c => c !== "MONDE");

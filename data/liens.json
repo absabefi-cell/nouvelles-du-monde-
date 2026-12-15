@@ -1,66 +1,298 @@
 {
   "monde": [
-    {"nom": "Reuters, monde", "url": "https://www.reuters.com/world/"},
-    {"nom": "AFP", "url": "https://www.afp.com/fr"},
-    {"nom": "ONU Info", "url": "https://news.un.org/fr/"},
-    {"nom": "Euronews", "url": "https://fr.euronews.com/"},
-    {"nom": "France 24", "url": "https://www.france24.com/fr/"},
-    {"nom": "Al Jazeera", "url": "https://www.aljazeera.com/"},
-    {"nom": "BBC News", "url": "https://www.bbc.com/news"}
+    {
+      "nom": "Reuters, monde",
+      "url": "https://www.reuters.com/world/"
+    },
+    {
+      "nom": "AFP",
+      "url": "https://www.afp.com/fr"
+    },
+    {
+      "nom": "ONU Info",
+      "url": "https://news.un.org/fr/"
+    },
+    {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/"
+    },
+    {
+      "nom": "France 24",
+      "url": "https://www.france24.com/fr/"
+    },
+    {
+      "nom": "Al Jazeera",
+      "url": "https://www.aljazeera.com/"
+    },
+    {
+      "nom": "BBC News",
+      "url": "https://www.bbc.com/news"
+    }
   ],
   "pays": {
     "MA": [
-      {"nom": "MAP, agence officielle", "url": "https://www.mapexpress.ma/"},
-      {"nom": "2M", "url": "https://2m.ma/fr/"},
-      {"nom": "SNRT", "url": "https://www.snrt.ma/"},
-      {"nom": "Hespress", "url": "https://fr.hespress.com/"},
-      {"nom": "Le360", "url": "https://fr.le360.ma/"}
+      {
+        "nom": "MAP, agence officielle",
+        "url": "https://www.mapexpress.ma/"
+      },
+      {
+        "nom": "2M",
+        "url": "https://2m.ma/fr/"
+      },
+      {
+        "nom": "SNRT",
+        "url": "https://www.snrt.ma/"
+      },
+      {
+        "nom": "Hespress",
+        "url": "https://fr.hespress.com/"
+      },
+      {
+        "nom": "Le360",
+        "url": "https://fr.le360.ma/"
+      }
     ],
     "CA": [
-      {"nom": "Radio-Canada Info", "url": "https://ici.radio-canada.ca/info"},
-      {"nom": "CBC News", "url": "https://www.cbc.ca/news"},
-      {"nom": "Gouvernement du Canada, nouvelles", "url": "https://www.canada.ca/fr/nouvelles.html"}
+      {
+        "nom": "Radio-Canada Info",
+        "url": "https://ici.radio-canada.ca/info"
+      },
+      {
+        "nom": "CBC News",
+        "url": "https://www.cbc.ca/news"
+      },
+      {
+        "nom": "Gouvernement du Canada, nouvelles",
+        "url": "https://www.canada.ca/fr/nouvelles.html"
+      }
     ],
     "FR": [
-      {"nom": "franceinfo", "url": "https://www.francetvinfo.fr/"},
-      {"nom": "France 24", "url": "https://www.france24.com/fr/"},
-      {"nom": "Élysée", "url": "https://www.elysee.fr/"}
+      {
+        "nom": "franceinfo",
+        "url": "https://www.francetvinfo.fr/"
+      },
+      {
+        "nom": "France 24",
+        "url": "https://www.france24.com/fr/"
+      },
+      {
+        "nom": "Élysée",
+        "url": "https://www.elysee.fr/"
+      }
     ],
     "US": [
-      {"nom": "AP News", "url": "https://apnews.com/"},
-      {"nom": "Maison-Blanche", "url": "https://www.whitehouse.gov/"},
-      {"nom": "PBS NewsHour", "url": "https://www.pbs.org/newshour/"}
+      {
+        "nom": "AP News",
+        "url": "https://apnews.com/"
+      },
+      {
+        "nom": "Maison-Blanche",
+        "url": "https://www.whitehouse.gov/"
+      },
+      {
+        "nom": "PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/"
+      }
     ],
     "GB": [
-      {"nom": "BBC News", "url": "https://www.bbc.com/news"},
-      {"nom": "GOV.UK, nouvelles", "url": "https://www.gov.uk/search/news-and-communications"}
+      {
+        "nom": "BBC News",
+        "url": "https://www.bbc.com/news"
+      },
+      {
+        "nom": "GOV.UK, nouvelles",
+        "url": "https://www.gov.uk/search/news-and-communications"
+      }
     ],
-    "DZ": [{"nom": "APS, agence officielle", "url": "https://www.aps.dz/"}],
-    "TN": [{"nom": "TAP, agence officielle", "url": "https://www.tap.info.tn/"}],
-    "EG": [{"nom": "Ahram Online", "url": "https://english.ahram.org.eg/"}],
-    "SA": [{"nom": "SPA, agence officielle", "url": "https://www.spa.gov.sa/"}],
-    "AE": [{"nom": "WAM, agence officielle", "url": "https://www.wam.ae/"}],
-    "QA": [{"nom": "Al Jazeera", "url": "https://www.aljazeera.com/"}],
-    "TR": [{"nom": "Anadolu", "url": "https://www.aa.com.tr/fr"}],
-    "DE": [{"nom": "DW en français", "url": "https://www.dw.com/fr/"}],
-    "ES": [{"nom": "RTVE Noticias", "url": "https://www.rtve.es/noticias/"}, {"nom": "EFE", "url": "https://www.efe.com/"}],
-    "IT": [{"nom": "ANSA", "url": "https://www.ansa.it/english/"}],
-    "BE": [{"nom": "RTBF Info", "url": "https://www.rtbf.be/info"}],
-    "CH": [{"nom": "RTS Info", "url": "https://www.rts.ch/info/"}],
-    "UA": [{"nom": "Ukrinform", "url": "https://www.ukrinform.net/"}],
-    "RU": [{"nom": "TASS", "url": "https://tass.com/"}],
-    "CN": [{"nom": "Xinhua", "url": "https://english.news.cn/"}],
-    "JP": [{"nom": "NHK World", "url": "https://www3.nhk.or.jp/nhkworld/"}],
-    "IL": [{"nom": "Times of Israel", "url": "https://www.timesofisrael.com/"}],
-    "PS": [{"nom": "WAFA", "url": "https://english.wafa.ps/"}],
-    "IR": [{"nom": "IRNA", "url": "https://en.irna.ir/"}],
-    "SN": [{"nom": "APS Sénégal", "url": "https://aps.sn/"}],
-    "IN": [{"nom": "The Hindu", "url": "https://www.thehindu.com/"}]
+    "DZ": [
+      {
+        "nom": "APS, agence officielle",
+        "url": "https://www.aps.dz/"
+      }
+    ],
+    "TN": [
+      {
+        "nom": "TAP, agence officielle",
+        "url": "https://www.tap.info.tn/"
+      }
+    ],
+    "EG": [
+      {
+        "nom": "Ahram Online",
+        "url": "https://english.ahram.org.eg/"
+      }
+    ],
+    "SA": [
+      {
+        "nom": "SPA, agence officielle",
+        "url": "https://www.spa.gov.sa/"
+      }
+    ],
+    "AE": [
+      {
+        "nom": "WAM, agence officielle",
+        "url": "https://www.wam.ae/"
+      }
+    ],
+    "QA": [
+      {
+        "nom": "Al Jazeera",
+        "url": "https://www.aljazeera.com/"
+      }
+    ],
+    "TR": [
+      {
+        "nom": "Anadolu",
+        "url": "https://www.aa.com.tr/fr"
+      }
+    ],
+    "DE": [
+      {
+        "nom": "DW en français",
+        "url": "https://www.dw.com/fr/"
+      }
+    ],
+    "ES": [
+      {
+        "nom": "RTVE Noticias",
+        "url": "https://www.rtve.es/noticias/"
+      },
+      {
+        "nom": "EFE",
+        "url": "https://www.efe.com/"
+      }
+    ],
+    "IT": [
+      {
+        "nom": "ANSA",
+        "url": "https://www.ansa.it/english/"
+      }
+    ],
+    "BE": [
+      {
+        "nom": "RTBF Info",
+        "url": "https://www.rtbf.be/info"
+      }
+    ],
+    "CH": [
+      {
+        "nom": "RTS Info",
+        "url": "https://www.rts.ch/info/"
+      }
+    ],
+    "UA": [
+      {
+        "nom": "Ukrinform",
+        "url": "https://www.ukrinform.net/"
+      }
+    ],
+    "RU": [
+      {
+        "nom": "TASS",
+        "url": "https://tass.com/"
+      }
+    ],
+    "CN": [
+      {
+        "nom": "Xinhua",
+        "url": "https://english.news.cn/"
+      }
+    ],
+    "JP": [
+      {
+        "nom": "NHK World",
+        "url": "https://www3.nhk.or.jp/nhkworld/"
+      }
+    ],
+    "IL": [
+      {
+        "nom": "Times of Israel",
+        "url": "https://www.timesofisrael.com/"
+      }
+    ],
+    "PS": [
+      {
+        "nom": "WAFA",
+        "url": "https://english.wafa.ps/"
+      }
+    ],
+    "IR": [
+      {
+        "nom": "IRNA",
+        "url": "https://en.irna.ir/"
+      }
+    ],
+    "SN": [
+      {
+        "nom": "APS Sénégal",
+        "url": "https://aps.sn/"
+      }
+    ],
+    "IN": [
+      {
+        "nom": "The Hindu",
+        "url": "https://www.thehindu.com/"
+      }
+    ]
   },
   "categories": {
-    "films": [{"nom": "AlloCiné", "url": "https://www.allocine.fr/"}],
-    "science_sante": [{"nom": "OMS, nouvelles", "url": "https://www.who.int/fr/news"}],
-    "environnement": [{"nom": "ONU Info, climat", "url": "https://news.un.org/fr/news/topic/climate-change"}],
-    "aviation": [{"nom": "OACI", "url": "https://www.icao.int/"}, {"nom": "Transports Canada, aviation", "url": "https://tc.canada.ca/fr/aviation"}]
+    "films": [
+      {
+        "nom": "AlloCiné",
+        "url": "https://www.allocine.fr/"
+      }
+    ],
+    "science_sante": [
+      {
+        "nom": "OMS, nouvelles",
+        "url": "https://www.who.int/fr/news"
+      }
+    ],
+    "environnement": [
+      {
+        "nom": "ONU Info, climat",
+        "url": "https://news.un.org/fr/news/topic/climate-change"
+      }
+    ],
+    "aviation": [
+      {
+        "nom": "OACI",
+        "url": "https://www.icao.int/"
+      },
+      {
+        "nom": "Transports Canada, aviation",
+        "url": "https://tc.canada.ca/fr/aviation"
+      }
+    ],
+    "finance": [
+      {
+        "nom": "Bourse de Casablanca",
+        "url": "https://www.casablanca-bourse.com/"
+      },
+      {
+        "nom": "Reuters, marchés",
+        "url": "https://www.reuters.com/markets/"
+      }
+    ],
+    "football": [
+      {
+        "nom": "FIFA",
+        "url": "https://www.fifa.com/fr"
+      },
+      {
+        "nom": "CAF",
+        "url": "https://www.cafonline.com/"
+      },
+      {
+        "nom": "FRMF",
+        "url": "https://www.frmf.ma/"
+      }
+    ],
+    "musique": [
+      {
+        "nom": "Billboard",
+        "url": "https://www.billboard.com/"
+      }
+    ]
   }
 }

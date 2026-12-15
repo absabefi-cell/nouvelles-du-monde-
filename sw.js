@@ -1,5 +1,5 @@
 // Service worker : l'app s'ouvre même hors ligne avec les derniers jours chargés.
-const CACHE = "nouvelles-v3";
+const CACHE = "nouvelles-v4";
 const BASE = ["./", "index.html", "manifest.json", "icones/icone-192.png", "icones/icone-512.png", "data/pays.json", "data/liens.json"];
 
 self.addEventListener("install", (e) => {

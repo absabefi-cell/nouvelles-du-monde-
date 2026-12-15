@@ -30,8 +30,9 @@ FICHIER = RACINE / "data" / "jours.json"
 JOURS_GARDES = 7
 STATUTS = {"confirme", "une_source", "non_confirme"}
 CATEGORIES = {
-    "politique", "guerres", "economie", "innovation", "creation", "films",
-    "incidents", "science_sante", "environnement", "sport", "aviation",
+    "politique", "guerres", "economie", "finance", "innovation", "creation", "films",
+    "musique", "people", "jeux_video", "tendances", "incidents", "science_sante",
+    "environnement", "football", "sport", "aviation",
 }
 CODES_PAYS = {p["code"] for p in json.loads((RACINE / "data" / "pays.json").read_text(encoding="utf-8"))} | {"MONDE"}
 TIRETS = (chr(0x2013), chr(0x2014))
