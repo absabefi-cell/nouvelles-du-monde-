@@ -2,257 +2,544 @@
   "jours": [
     {
       "date": "2026-12-15",
-      "intro": "Premier numéro. Les grosses nouvelles du jour tournent autour du sommet du G20 en Floride et des tensions dans le Golfe.",
-      "sections": [
+      "intro": "Premier numéro. Utilise ⚙️ pour choisir tes sujets et tes pays.",
+      "items": [
         {
-          "nom": "Monde",
-          "items": [
+          "titre": "G20 en Floride : sommet chez Trump, Poutine en visio",
+          "resume": "Les dirigeants du G20 se réunissent lundi et mardi au golf Trump de Doral, près de Miami, avec un souper à Mar-a-Lago. Poutine a refusé de venir et participe par vidéo; c'est Lavrov qui mène la délégation russe. L'Ukraine a dominé les échanges, et plusieurs dirigeants européens, dont l'Allemand Merz, ont interpellé la Russie sur la guerre.",
+          "statut": "confirme",
+          "sources": [
             {
-              "titre": "G20 en Floride : sommet chez Trump, Poutine en visio",
-              "resume": "Les dirigeants du G20 se réunissent lundi et mardi au golf Trump de Doral, près de Miami, avec un souper à Mar-a-Lago. Poutine a refusé de venir et participe par vidéo; c'est Lavrov qui mène la délégation russe. L'Ukraine a dominé les échanges, et plusieurs dirigeants européens, dont l'Allemand Merz, ont interpellé la Russie sur la guerre.",
-              "statut": "confirme",
-              "sources": [
-                {
-                  "nom": "Euronews",
-                  "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
-                },
-                {
-                  "nom": "Hespress (AFP)",
-                  "url": "https://fr.hespress.com/500207-g20-trump-annonce-la-participation-de-poutine-par-visioconference.html"
-                },
-                {
-                  "nom": "Noovo Info",
-                  "url": "https://www.noovo.info/nouvelles/international/etats-unis/article/sommet-du-g20-tout-savoir-sur-les-points-chauds-a-surveiller/"
-                },
-                {
-                  "nom": "Democracy Now",
-                  "url": "https://www.democracynow.org/2026/12/15/headlines"
-                }
-              ],
-              "videos": [
-                {
-                  "nom": "Bulletin général Euronews (plusieurs sujets)",
-                  "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
-                }
-              ]
+              "nom": "Euronews",
+              "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
             },
             {
-              "titre": "Commerce : accord Inde et États-Unis, le Mexique repart les mains vides",
-              "resume": "En marge du G20, Washington et New Delhi se sont entendus pour signer un accord commercial visant à doubler leurs échanges d'ici 2030. Un accord a aussi été conclu avec le Vietnam. Le Mexique, lui, quitte le sommet sans entente sur les tarifs.",
-              "statut": "confirme",
-              "sources": [
-                {
-                  "nom": "Reuters (via Yahoo)",
-                  "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-060032463.html"
-                },
-                {
-                  "nom": "Democracy Now",
-                  "url": "https://www.democracynow.org/2026/12/15/headlines"
-                },
-                {
-                  "nom": "Reuters, Mexique (via Yahoo)",
-                  "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-170026468.html"
-                }
-              ]
+              "nom": "Hespress (AFP)",
+              "url": "https://fr.hespress.com/500207-g20-trump-annonce-la-participation-de-poutine-par-visioconference.html"
             },
             {
-              "titre": "La Turquie pourrait obtenir des F-35",
-              "resume": "Trump dit que la Turquie veut un grand nombre de chasseurs F-35 et que les négociations avancent, après l'engagement d'Ankara de se défaire de son système antiaérien russe S-400.",
-              "statut": "confirme",
-              "sources": [
-                {
-                  "nom": "Anadolu",
-                  "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
-                },
-                {
-                  "nom": "US News (Reuters)",
-                  "url": "https://www.usnews.com/news/world"
-                },
-                {
-                  "nom": "Democracy Now",
-                  "url": "https://www.democracynow.org/2026/12/15/headlines"
-                }
-              ]
+              "nom": "Noovo Info",
+              "url": "https://www.noovo.info/nouvelles/international/etats-unis/article/sommet-du-g20-tout-savoir-sur-les-points-chauds-a-surveiller/"
             },
             {
-              "titre": "Golfe : tension autour du détroit d'Ormuz",
-              "resume": "L'Iran affirme vouloir briser le blocus naval américain de ses ports et menace les bases utilisées contre lui. Un méthanier lié au Qatar a été touché par un objet non identifié dans le détroit, et le prince héritier saoudien a demandé au G20 de garantir la libre navigation.",
-              "statut": "confirme",
-              "sources": [
-                {
-                  "nom": "Anadolu",
-                  "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
-                },
-                {
-                  "nom": "Just Security",
-                  "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
-                },
-                {
-                  "nom": "Democracy Now",
-                  "url": "https://www.democracynow.org/2026/12/15/headlines"
-                }
-              ]
+              "nom": "Democracy Now",
+              "url": "https://www.democracynow.org/2026/12/15/headlines"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "Bulletin général Euronews (plusieurs sujets)",
+              "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
+            }
+          ],
+          "categories": [
+            "politique",
+            "guerres"
+          ],
+          "pays": [
+            "US",
+            "RU",
+            "UA",
+            "DE",
+            "MONDE"
+          ]
+        },
+        {
+          "titre": "Commerce : accord Inde et États-Unis, le Mexique repart les mains vides",
+          "resume": "En marge du G20, Washington et New Delhi se sont entendus pour signer un accord commercial visant à doubler leurs échanges d'ici 2030. Un accord a aussi été conclu avec le Vietnam. Le Mexique, lui, quitte le sommet sans entente sur les tarifs.",
+          "statut": "confirme",
+          "sources": [
+            {
+              "nom": "Reuters (via Yahoo)",
+              "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-060032463.html"
             },
             {
-              "titre": "Yémen : missile houthi intercepté au-dessus de Riyad",
-              "resume": "La coalition menée par l'Arabie saoudite dit avoir abattu un missile balistique tiré par les Houthis vers Riyad. Côté houthi, on rapporte une frappe aérienne meurtrière dans la province de Taëz.",
-              "statut": "confirme",
-              "sources": [
-                {
-                  "nom": "Anadolu",
-                  "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
-                },
-                {
-                  "nom": "Just Security",
-                  "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
-                }
-              ]
+              "nom": "Democracy Now",
+              "url": "https://www.democracynow.org/2026/12/15/headlines"
             },
             {
-              "titre": "Ukraine : vers une trêve pour les fêtes",
-              "resume": "Zelensky dit que Kyiv se prépare à un cessez-le-feu complet couvrant Noël et le Nouvel An. Trump avait annoncé vendredi que Moscou et Kyiv acceptaient deux trêves de fin d'année, mais les dates restent à fixer. Pendant ce temps, des frappes russes ont touché Zaporijia.",
-              "statut": "confirme",
-              "sources": [
-                {
-                  "nom": "Anadolu",
-                  "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
-                },
-                {
-                  "nom": "La Gazette (AFP)",
-                  "url": "https://www.lagazettefrance.fr/article/les-dirigeants-du-g20-arrivent-a-miami-pour-un-sommet-dans-le-golf-prive-de-trump"
-                },
-                {
-                  "nom": "Euronews",
-                  "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
-                }
-              ],
-              "videos": [
-                {
-                  "nom": "Bulletin général Euronews (plusieurs sujets)",
-                  "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
-                }
-              ]
+              "nom": "Reuters, Mexique (via Yahoo)",
+              "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-170026468.html"
+            }
+          ],
+          "categories": [
+            "economie",
+            "politique"
+          ],
+          "pays": [
+            "US",
+            "IN",
+            "VN",
+            "MX"
+          ]
+        },
+        {
+          "titre": "La Turquie pourrait obtenir des F-35",
+          "resume": "Trump dit que la Turquie veut un grand nombre de chasseurs F-35 et que les négociations avancent, après l'engagement d'Ankara de se défaire de son système antiaérien russe S-400.",
+          "statut": "confirme",
+          "sources": [
+            {
+              "nom": "Anadolu",
+              "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
             },
             {
-              "titre": "Inde : des dizaines de mineurs coincés après une explosion",
-              "resume": "Au moins 50 mineurs restaient pris sous terre mardi dans la mine de charbon de Chinakuri, au Bengale-Occidental, plus d'un jour et demi après une explosion. Les secours continuent.",
-              "statut": "confirme",
-              "sources": [
-                {
-                  "nom": "Reuters (via Yahoo)",
-                  "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-060032463.html"
-                },
-                {
-                  "nom": "NPR (AP)",
-                  "url": "https://www.npr.org/sections/world"
-                }
-              ]
+              "nom": "US News (Reuters)",
+              "url": "https://www.usnews.com/news/world"
+            },
+            {
+              "nom": "Democracy Now",
+              "url": "https://www.democracynow.org/2026/12/15/headlines"
+            }
+          ],
+          "categories": [
+            "politique",
+            "guerres"
+          ],
+          "pays": [
+            "TR",
+            "US"
+          ]
+        },
+        {
+          "titre": "Golfe : tension autour du détroit d'Ormuz",
+          "resume": "L'Iran affirme vouloir briser le blocus naval américain de ses ports et menace les bases utilisées contre lui. Un méthanier lié au Qatar a été touché par un objet non identifié dans le détroit, et le prince héritier saoudien a demandé au G20 de garantir la libre navigation.",
+          "statut": "confirme",
+          "sources": [
+            {
+              "nom": "Anadolu",
+              "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+            },
+            {
+              "nom": "Just Security",
+              "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+            },
+            {
+              "nom": "Democracy Now",
+              "url": "https://www.democracynow.org/2026/12/15/headlines"
+            }
+          ],
+          "categories": [
+            "guerres",
+            "politique"
+          ],
+          "pays": [
+            "IR",
+            "US",
+            "QA",
+            "SA"
+          ]
+        },
+        {
+          "titre": "Yémen : missile houthi intercepté au-dessus de Riyad",
+          "resume": "La coalition menée par l'Arabie saoudite dit avoir abattu un missile balistique tiré par les Houthis vers Riyad. Côté houthi, on rapporte une frappe aérienne meurtrière dans la province de Taëz.",
+          "statut": "confirme",
+          "sources": [
+            {
+              "nom": "Anadolu",
+              "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+            },
+            {
+              "nom": "Just Security",
+              "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+            }
+          ],
+          "categories": [
+            "guerres"
+          ],
+          "pays": [
+            "YE",
+            "SA"
+          ]
+        },
+        {
+          "titre": "Ukraine : vers une trêve pour les fêtes",
+          "resume": "Zelensky dit que Kyiv se prépare à un cessez-le-feu complet couvrant Noël et le Nouvel An. Trump avait annoncé vendredi que Moscou et Kyiv acceptaient deux trêves de fin d'année, mais les dates restent à fixer. Pendant ce temps, des frappes russes ont touché Zaporijia.",
+          "statut": "confirme",
+          "sources": [
+            {
+              "nom": "Anadolu",
+              "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+            },
+            {
+              "nom": "La Gazette (AFP)",
+              "url": "https://www.lagazettefrance.fr/article/les-dirigeants-du-g20-arrivent-a-miami-pour-un-sommet-dans-le-golf-prive-de-trump"
+            },
+            {
+              "nom": "Euronews",
+              "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "Bulletin général Euronews (plusieurs sujets)",
+              "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
+            }
+          ],
+          "categories": [
+            "guerres",
+            "politique"
+          ],
+          "pays": [
+            "UA",
+            "RU"
+          ]
+        },
+        {
+          "titre": "Inde : des dizaines de mineurs coincés après une explosion",
+          "resume": "Au moins 50 mineurs restaient pris sous terre mardi dans la mine de charbon de Chinakuri, au Bengale-Occidental, plus d'un jour et demi après une explosion. Les secours continuent.",
+          "statut": "confirme",
+          "sources": [
+            {
+              "nom": "Reuters (via Yahoo)",
+              "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-060032463.html"
+            },
+            {
+              "nom": "NPR (AP)",
+              "url": "https://www.npr.org/sections/world"
+            }
+          ],
+          "categories": [
+            "incidents"
+          ],
+          "pays": [
+            "IN"
+          ]
+        },
+        {
+          "titre": "IA : Trump rejette la surréglementation",
+          "resume": "Devant le G20, Trump a dit que les États-Unis refusent de trop réglementer l'intelligence artificielle, tout en se disant prêt à discuter de garde-fous avec Xi Jinping et d'autres dirigeants.",
+          "statut": "confirme",
+          "categories": [
+            "innovation",
+            "politique"
+          ],
+          "pays": [
+            "US",
+            "CN",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "US News (Reuters)",
+              "url": "https://www.usnews.com/news/world"
+            },
+            {
+              "nom": "Reuters (via Yahoo)",
+              "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-170026468.html"
             }
           ]
         },
         {
-          "nom": "Canada",
-          "items": [
+          "titre": "Carney refuse un accord qui ne protège que l'auto américaine",
+          "resume": "Le premier ministre Mark Carney dit qu'il ne signera pas d'accord commercial avec les États-Unis si celui-ci sert seulement à protéger l'industrie automobile américaine.",
+          "statut": "une_source",
+          "sources": [
             {
-              "titre": "Carney refuse un accord qui ne protège que l'auto américaine",
-              "resume": "Le premier ministre Mark Carney dit qu'il ne signera pas d'accord commercial avec les États-Unis si celui-ci sert seulement à protéger l'industrie automobile américaine.",
-              "statut": "une_source",
-              "sources": [
-                {
-                  "nom": "Reuters (via Yahoo)",
-                  "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-170026468.html"
-                }
-              ]
+              "nom": "Reuters (via Yahoo)",
+              "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-170026468.html"
+            }
+          ],
+          "categories": [
+            "politique",
+            "economie"
+          ],
+          "pays": [
+            "CA",
+            "US"
+          ]
+        },
+        {
+          "titre": "Atlantic Dialogues à Rabat",
+          "resume": "À la conférence Atlantic Dialogues, l'ambassadeur du Maroc à Washington, Youssef Amrani, a plaidé pour diversifier les partenariats du Royaume sans tourner le dos aux alliances historiques.",
+          "statut": "confirme",
+          "sources": [
+            {
+              "nom": "Hespress (revue de presse)",
+              "url": "https://fr.hespress.com/500278-revue-de-presse-de-ce-mardi-15-decembre-2026.html"
+            },
+            {
+              "nom": "Le Matin",
+              "url": "https://lematin.ma/nation/immatriculation-des-voitures-et-motos-ce-qui-va-changer-des-janvier-2027/"
+            }
+          ],
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "MA"
+          ]
+        },
+        {
+          "titre": "Sécurité des barrages : nouveau décret en préparation",
+          "resume": "Un projet de décret doit encadrer la classification des barrages et l'évaluation de leur niveau de sécurité.",
+          "statut": "une_source",
+          "sources": [
+            {
+              "nom": "Hespress (revue de presse)",
+              "url": "https://fr.hespress.com/500278-revue-de-presse-de-ce-mardi-15-decembre-2026.html"
+            }
+          ],
+          "categories": [
+            "politique",
+            "environnement"
+          ],
+          "pays": [
+            "MA"
+          ]
+        },
+        {
+          "titre": "Nominations royales : sept ambassadrices",
+          "resume": "Parmi les nominations approuvées par le roi Mohammed VI figurent sept ambassadrices, la directrice générale de Casablanca Finance City et celle du groupement sanitaire de Marrakech-Safi.",
+          "statut": "une_source",
+          "sources": [
+            {
+              "nom": "Le360",
+              "url": "https://fr.le360.ma/"
+            }
+          ],
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "MA"
+          ]
+        },
+        {
+          "titre": "Nouveaux billets en euros : rivières et oiseaux",
+          "resume": "La Banque centrale européenne a dévoilé le design de ses futurs billets, qui mettent en vedette des oiseaux et des rivières d'Europe.",
+          "statut": "une_source",
+          "categories": [
+            "creation",
+            "economie"
+          ],
+          "pays": [
+            "MONDE",
+            "FR",
+            "DE",
+            "ES",
+            "IT",
+            "BE"
+          ],
+          "sources": [
+            {
+              "nom": "Euronews",
+              "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
             }
           ]
         },
         {
-          "nom": "Maroc",
-          "items": [
+          "titre": "Train Amsterdam Paris : fin du monopole d'Eurostar",
+          "resume": "Un concurrent lance des billets à partir de 19 euros sur la liaison Amsterdam Paris, jusque là exploitée seulement par Eurostar.",
+          "statut": "une_source",
+          "categories": [
+            "economie",
+            "innovation"
+          ],
+          "pays": [
+            "FR",
+            "NL"
+          ],
+          "sources": [
             {
-              "titre": "Atlantic Dialogues à Rabat",
-              "resume": "À la conférence Atlantic Dialogues, l'ambassadeur du Maroc à Washington, Youssef Amrani, a plaidé pour diversifier les partenariats du Royaume sans tourner le dos aux alliances historiques.",
-              "statut": "confirme",
-              "sources": [
-                {
-                  "nom": "Hespress (revue de presse)",
-                  "url": "https://fr.hespress.com/500278-revue-de-presse-de-ce-mardi-15-decembre-2026.html"
-                },
-                {
-                  "nom": "Le Matin",
-                  "url": "https://lematin.ma/nation/immatriculation-des-voitures-et-motos-ce-qui-va-changer-des-janvier-2027/"
-                }
-              ]
-            },
-            {
-              "titre": "Sécurité des barrages : nouveau décret en préparation",
-              "resume": "Un projet de décret doit encadrer la classification des barrages et l'évaluation de leur niveau de sécurité.",
-              "statut": "une_source",
-              "sources": [
-                {
-                  "nom": "Hespress (revue de presse)",
-                  "url": "https://fr.hespress.com/500278-revue-de-presse-de-ce-mardi-15-decembre-2026.html"
-                }
-              ]
-            },
-            {
-              "titre": "Nominations royales : sept ambassadrices",
-              "resume": "Parmi les nominations approuvées par le roi Mohammed VI figurent sept ambassadrices, la directrice générale de Casablanca Finance City et celle du groupement sanitaire de Marrakech-Safi.",
-              "statut": "une_source",
-              "sources": [
-                {
-                  "nom": "Le360",
-                  "url": "https://fr.le360.ma/"
-                }
-              ]
+              "nom": "Euronews",
+              "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
             }
           ]
         },
         {
-          "nom": "Aviation",
-          "items": [
+          "titre": "Venezuela : 1 200 personnes graciées",
+          "resume": "Le Venezuela a gracié environ 1 200 personnes, pendant que la cheffe de la diplomatie européenne Kaja Kallas pousse pour alléger certaines sanctions.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "VE"
+          ],
+          "sources": [
             {
-              "titre": "E195-E2 : décollage automatique certifié",
-              "resume": "Embraer a obtenu de l'ANAC, l'autorité brésilienne, la certification de son système de décollage automatique (EATS), qui sera d'abord déployé sur l'E195-E2. Nouvelle du début décembre.",
-              "statut": "une_source",
-              "sources": [
-                {
-                  "nom": "Aviation Week",
-                  "url": "https://aviationweek.com/speednews/2026-12-04"
-                }
-              ]
+              "nom": "Euronews",
+              "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
             }
           ]
         },
         {
-          "nom": "Pas encore confirmé",
-          "items": [
+          "titre": "Colombie : rupture avec le Nicaragua et Cuba",
+          "resume": "La Colombie a rompu ses relations diplomatiques avec le Nicaragua et Cuba.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "CO",
+            "NI",
+            "CU"
+          ],
+          "sources": [
             {
-              "titre": "Séisme meurtrier dans le nord-ouest de la Chine",
-              "resume": "Un média américain rapporte au moins 62 morts et plus de 150 blessés après un fort séisme lundi dans une zone rurale. Je n'ai pas encore trouvé de deuxième source indépendante pour ce bilan.",
-              "statut": "non_confirme",
-              "sources": [
-                {
-                  "nom": "Democracy Now",
-                  "url": "https://www.democracynow.org/2026/12/15/headlines"
-                }
-              ]
+              "nom": "Havana Times",
+              "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-15-2026/"
+            }
+          ]
+        },
+        {
+          "titre": "Serbie : explosions dans une usine d'explosifs",
+          "resume": "De fortes explosions dans une usine serbe d'explosifs ont fait d'importants dégâts, un coup dur pour l'industrie de défense du pays.",
+          "statut": "une_source",
+          "categories": [
+            "incidents"
+          ],
+          "pays": [
+            "RS"
+          ],
+          "sources": [
+            {
+              "nom": "AP (via US News)",
+              "url": "https://www.usnews.com/news/world"
+            }
+          ]
+        },
+        {
+          "titre": "New York : enquête sur la mort d'un chef cuisinier dans le métro",
+          "resume": "Un adolescent de 17 ans doit être accusé comme un adulte de meurtre au deuxième degré après l'attaque mortelle de Liang Jiecai dans le métro. Une vidéo de surveillance montre l'altercation qui a précédé.",
+          "statut": "confirme",
+          "categories": [
+            "incidents"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "NPR",
+              "url": "https://www.npr.org/sections/world"
             },
             {
-              "titre": "Décès annoncé du chef autochtone Raoni",
-              "resume": "Un média annonce la mort du cacique Raoni Metuktire, grande figure de la défense de l'Amazonie. Il recevait des soins palliatifs pour un cancer depuis septembre, mais je n'ai pas encore de confirmation d'une agence ou de sa famille.",
-              "statut": "non_confirme",
-              "sources": [
-                {
-                  "nom": "Democracy Now",
-                  "url": "https://www.democracynow.org/2026/12/15/headlines"
-                },
-                {
-                  "nom": "AP, soins palliatifs (sept.)",
-                  "url": "https://www.clickondetroit.com/news/world/2026/09/15/indigenous-leader-raoni-receives-palliative-care-in-brazil-after-cancer-diagnosis/"
-                }
-              ]
+              "nom": "Euronews",
+              "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
             }
+          ]
+        },
+        {
+          "titre": "Union européenne : refonte des règles sur le recyclage",
+          "resume": "La Commission européenne propose de revoir ses règles sur les déchets et le recyclage pour bâtir une économie circulaire rentable.",
+          "statut": "une_source",
+          "categories": [
+            "environnement",
+            "economie"
+          ],
+          "pays": [
+            "MONDE",
+            "BE"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (via Yahoo)",
+              "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-170026468.html"
+            }
+          ]
+        },
+        {
+          "titre": "Cinéma : Astérix en tête en France, gros films attendus",
+          "resume": "Le nouvel Astérix domine le box-office français devant Billie et Hunger Games. La fréquentation 2026 dépasse déjà celle de toute l'année 2025, et Avengers : Doomsday et Dune 3 arrivent en salle cette semaine.",
+          "statut": "confirme",
+          "categories": [
+            "films"
+          ],
+          "pays": [
+            "FR",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Puremédias",
+              "url": "https://www.ozap.com/actu/box-office-asterix-plus-fort-que-hunger-games-joli-demarrage-pour-andre-dussolier-gros-flop-pour-la-star-de-stranger-things/658389"
+            },
+            {
+              "nom": "GeeksLands",
+              "url": "https://geekslands.fr/box-office-france-asterix-en-tete-billie-et-hunger-games-resistent/"
+            },
+            {
+              "nom": "GeeksLands, prévisions",
+              "url": "https://geekslands.fr/box-office-france-nos-previsions-pour-la-semaine-du-9-decembre-2026/"
+            }
+          ]
+        },
+        {
+          "titre": "Corée du Sud : nouveau commandement militaire à l'étude",
+          "resume": "Séoul envisage de créer un commandement des opérations conjointes, pendant que la Corée et les États-Unis discutent du transfert du contrôle opérationnel en temps de guerre.",
+          "statut": "une_source",
+          "categories": [
+            "guerres",
+            "politique"
+          ],
+          "pays": [
+            "KR",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (via Yahoo)",
+              "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-060032463.html"
+            }
+          ]
+        },
+        {
+          "titre": "E195-E2 : décollage automatique certifié",
+          "resume": "Embraer a obtenu de l'ANAC, l'autorité brésilienne, la certification de son système de décollage automatique (EATS), qui sera d'abord déployé sur l'E195-E2. Nouvelle du début décembre.",
+          "statut": "une_source",
+          "sources": [
+            {
+              "nom": "Aviation Week",
+              "url": "https://aviationweek.com/speednews/2026-12-04"
+            }
+          ],
+          "categories": [
+            "aviation",
+            "innovation"
+          ],
+          "pays": [
+            "BR",
+            "MONDE"
+          ]
+        },
+        {
+          "titre": "Séisme meurtrier dans le nord-ouest de la Chine",
+          "resume": "Un média américain rapporte au moins 62 morts et plus de 150 blessés après un fort séisme lundi dans une zone rurale. Je n'ai pas encore trouvé de deuxième source indépendante pour ce bilan.",
+          "statut": "non_confirme",
+          "sources": [
+            {
+              "nom": "Democracy Now",
+              "url": "https://www.democracynow.org/2026/12/15/headlines"
+            }
+          ],
+          "categories": [
+            "incidents"
+          ],
+          "pays": [
+            "CN"
+          ]
+        },
+        {
+          "titre": "Décès annoncé du chef autochtone Raoni",
+          "resume": "Un média annonce la mort du cacique Raoni Metuktire, grande figure de la défense de l'Amazonie. Il recevait des soins palliatifs pour un cancer depuis septembre, mais je n'ai pas encore de confirmation d'une agence ou de sa famille.",
+          "statut": "non_confirme",
+          "sources": [
+            {
+              "nom": "Democracy Now",
+              "url": "https://www.democracynow.org/2026/12/15/headlines"
+            },
+            {
+              "nom": "AP, soins palliatifs (sept.)",
+              "url": "https://www.clickondetroit.com/news/world/2026/09/15/indigenous-leader-raoni-receives-palliative-care-in-brazil-after-cancer-diagnosis/"
+            }
+          ],
+          "categories": [
+            "environnement",
+            "politique"
+          ],
+          "pays": [
+            "BR"
           ]
         }
       ]

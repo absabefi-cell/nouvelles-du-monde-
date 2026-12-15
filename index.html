@@ -13,184 +13,342 @@
   :root {
     --bg: #f6f5f2; --carte: #ffffff; --texte: #1d1d1f; --doux: #6b6b70;
     --ligne: #e4e2dd; --accent: #b3261e; --ok: #1f7a4d; --attention: #a35c00;
-    --video: #0b57d0;
+    --video: #0b57d0; --puce: #efede8;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #121214; --carte: #1c1c1f; --texte: #ececee; --doux: #9a9aa2;
       --ligne: #2c2c31; --accent: #ff6b5e; --ok: #4cc38a; --attention: #f0a04b;
-      --video: #8ab4f8;
+      --video: #8ab4f8; --puce: #26262b;
     }
   }
   * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--texte);
-    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  }
-  header {
-    padding: 20px 16px 12px; max-width: 760px; margin: 0 auto;
-  }
-  h1 { margin: 0; font-size: 26px; letter-spacing: -0.3px; }
+  body { margin: 0; background: var(--bg); color: var(--texte);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  button { font: inherit; }
+  header { padding: 18px 16px 10px; max-width: 760px; margin: 0 auto; }
+  .titre-ligne { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  h1 { margin: 0; font-size: 25px; letter-spacing: -0.3px; }
   .sous { color: var(--doux); font-size: 14px; margin-top: 4px; }
-  nav {
-    position: sticky; top: 0; z-index: 2; background: var(--bg);
-    border-bottom: 1px solid var(--ligne);
-  }
-  .onglets {
-    display: flex; gap: 8px; overflow-x: auto; padding: 10px 16px;
-    max-width: 760px; margin: 0 auto; scrollbar-width: none;
-  }
-  .onglets button {
-    flex: 0 0 auto; border: 1px solid var(--ligne); background: var(--carte);
-    color: var(--texte); border-radius: 999px; padding: 7px 14px; font-size: 14px;
-    cursor: pointer;
-  }
-  .onglets button.actif { background: var(--texte); color: var(--bg); border-color: var(--texte); }
-  main { max-width: 760px; margin: 0 auto; padding: 8px 16px 40px; }
-  h2 { font-size: 20px; margin: 18px 0 4px; }
-  h3 {
-    font-size: 13px; text-transform: uppercase; letter-spacing: 0.8px;
-    color: var(--accent); margin: 22px 0 8px;
-  }
-  .item {
-    background: var(--carte); border: 1px solid var(--ligne); border-radius: 12px;
-    padding: 14px; margin-bottom: 10px;
-  }
+  .btn { border: 1px solid var(--ligne); background: var(--carte); color: var(--texte);
+    border-radius: 10px; padding: 8px 12px; cursor: pointer; font-size: 15px; }
+  .btn.plein { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  #installer { display: none; margin-top: 10px; }
+  nav { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--ligne); }
+  .barre { display: flex; gap: 8px; overflow-x: auto; padding: 9px 16px; max-width: 760px; margin: 0 auto; scrollbar-width: none; }
+  .barre button { flex: 0 0 auto; border: 1px solid var(--ligne); background: var(--carte); color: var(--texte);
+    border-radius: 999px; padding: 6px 13px; font-size: 14px; cursor: pointer; }
+  .barre button.actif { background: var(--texte); color: var(--bg); border-color: var(--texte); }
+  .vues { border-top: 1px solid var(--ligne); }
+  main { max-width: 760px; margin: 0 auto; padding: 6px 16px 40px; }
+  .filtres { font-size: 14px; color: var(--doux); margin: 10px 0 0; }
+  .filtres a { color: var(--accent); cursor: pointer; text-decoration: underline; }
+  h2 { font-size: 20px; margin: 16px 0 4px; }
+  h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); margin: 22px 0 8px; }
+  .pays-titre { font-size: 19px; margin: 26px 0 8px; padding-bottom: 6px; border-bottom: 2px solid var(--accent); }
+  .item { background: var(--carte); border: 1px solid var(--ligne); border-radius: 12px; padding: 14px; margin-bottom: 10px; }
   .item h4 { margin: 0 0 6px; font-size: 17px; line-height: 1.3; }
   .item p { margin: 0 0 10px; }
-  .badge {
-    display: inline-block; font-size: 12px; font-weight: 600; border-radius: 6px;
-    padding: 2px 8px; margin-bottom: 8px;
-  }
+  .meta { font-size: 12px; color: var(--doux); margin-bottom: 8px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 6px; padding: 2px 8px; margin: 0 6px 6px 0; }
   .badge.confirme { color: var(--ok); border: 1px solid var(--ok); }
   .badge.une_source { color: var(--attention); border: 1px solid var(--attention); }
   .badge.non_confirme { color: var(--accent); border: 1px solid var(--accent); }
+  .etiquette { font-size: 11px; font-weight: 600; color: var(--doux); }
+  .bloc-titre { font-size: 12px; font-weight: 700; color: var(--doux); margin: 8px 0 5px; }
   .liens { display: flex; flex-wrap: wrap; gap: 6px; }
-  .liens a {
-    font-size: 13px; text-decoration: none; color: var(--texte);
-    border: 1px solid var(--ligne); border-radius: 8px; padding: 5px 9px;
-  }
+  .liens a { font-size: 13px; text-decoration: none; color: var(--texte); border: 1px solid var(--ligne);
+    border-radius: 8px; padding: 5px 9px; }
   .liens a.video { color: var(--video); border-color: var(--video); font-weight: 600; }
+  .liens a.cherche { background: var(--puce); }
+  .approfondir { background: var(--puce); border-radius: 12px; padding: 12px 14px; margin: 4px 0 14px; }
+  .approfondir .liens a { background: var(--carte); }
   .vide { color: var(--doux); }
-  #installer {
-    display: none; margin-top: 12px; border: 0; border-radius: 10px;
-    background: var(--accent); color: #fff; font-size: 15px; font-weight: 600;
-    padding: 10px 16px; cursor: pointer;
-  }
   footer { color: var(--doux); font-size: 13px; max-width: 760px; margin: 0 auto; padding: 0 16px 30px; }
+
+  /* Paramètres */
+  #params { position: fixed; inset: 0; z-index: 10; background: var(--bg); display: none; flex-direction: column; }
+  #params.ouvert { display: flex; }
+  .params-haut { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px;
+    border-bottom: 1px solid var(--ligne); max-width: 760px; width: 100%; margin: 0 auto; }
+  .params-haut h2 { margin: 0; }
+  .params-corps { flex: 1; overflow-y: auto; padding: 4px 16px 20px; max-width: 760px; width: 100%; margin: 0 auto; }
+  .params-bas { padding: 12px 16px; border-top: 1px solid var(--ligne); max-width: 760px; width: 100%; margin: 0 auto; display: flex; gap: 10px; }
+  .params-bas .btn { flex: 1; }
+  .rapides { display: flex; gap: 8px; margin: 6px 0 10px; }
+  .rapides button { font-size: 13px; padding: 5px 10px; }
+  .puces { display: flex; flex-wrap: wrap; gap: 8px; }
+  .puces label { display: flex; align-items: center; gap: 6px; border: 1px solid var(--ligne); background: var(--carte);
+    border-radius: 999px; padding: 6px 12px; font-size: 14px; cursor: pointer; user-select: none; }
+  .puces label:has(input:checked) { border-color: var(--accent); background: var(--accent); color: #fff; }
+  .puces input { display: none; }
+  #recherche-pays { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--ligne);
+    background: var(--carte); color: var(--texte); font-size: 16px; margin-bottom: 8px; }
+  .liste-pays { border: 1px solid var(--ligne); border-radius: 12px; background: var(--carte); max-height: 46vh; overflow-y: auto; }
+  .liste-pays label { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid var(--ligne); cursor: pointer; }
+  .liste-pays label:last-child { border-bottom: 0; }
+  .liste-pays input { width: 18px; height: 18px; accent-color: var(--accent); }
+  .aide { font-size: 13px; color: var(--doux); }
 </style>
 </head>
 <body>
 <header>
-  <h1>Nouvelles du monde</h1>
-  <div class="sous">Seulement des infos vérifiées. Mise à jour chaque matin, 9 h (heure du Maroc). 7 jours d'historique.</div>
-  <button id="installer">📲 Installer l'app</button>
+  <div class="titre-ligne">
+    <h1>Nouvelles du monde</h1>
+    <button class="btn" id="ouvrir-params">⚙️ Paramètres</button>
+  </div>
+  <div class="sous">Infos vérifiées, mises à jour chaque matin à 9 h (heure du Maroc). 7 jours d'historique.</div>
+  <button class="btn plein" id="installer">📲 Installer l'app</button>
 </header>
-<nav><div class="onglets" id="onglets"></div></nav>
+<nav>
+  <div class="barre" id="jours"></div>
+  <div class="barre vues" id="vues">
+    <button data-vue="sujet">📂 Par sujet</button>
+    <button data-vue="pays">🌍 Par pays</button>
+  </div>
+</nav>
 <main id="contenu"><p class="vide">Chargement…</p></main>
 <footer>
   <p><b>Légende :</b> <span style="color:var(--ok)">Confirmé</span> = au moins deux sources fiables et indépendantes.
-  <span style="color:var(--attention)">Une seule source</span> = média fiable, mais pas encore recoupé.
-  <span style="color:var(--accent)">Pas encore confirmé</span> = info qui circule, à prendre avec prudence.</p>
-  <p>▶️ = lien vers la vidéo chez le média. Les vidéos ne sont pas copiées ici.</p>
+  <span style="color:var(--attention)">Une seule source</span> = média fiable, pas encore recoupé.
+  <span style="color:var(--accent)">Pas encore confirmé</span> = info qui circule, prudence.</p>
+  <p>📰 = article de la source. ▶️ = vidéo sur ce sujet chez le média. 🔎 = recherche pour aller plus loin (les résultats viennent de Google Actualités ou YouTube, vérifie toujours le média).</p>
 </footer>
+
+<div id="params" role="dialog" aria-label="Paramètres">
+  <div class="params-haut">
+    <h2>⚙️ Paramètres</h2>
+    <button class="btn" id="fermer-params">Fermer</button>
+  </div>
+  <div class="params-corps">
+    <h3>Types d'information</h3>
+    <div class="rapides"><button class="btn" id="cat-tout">Tout cocher</button><button class="btn" id="cat-rien">Tout décocher</button></div>
+    <div class="puces" id="liste-cat"></div>
+
+    <h3>Pays</h3>
+    <p class="aide">Coche les pays qui t'intéressent. Si aucun pays n'est coché, tu vois tout.</p>
+    <div class="puces" style="margin-bottom:10px">
+      <label><input type="checkbox" id="pays-monde"> 🌍 International</label>
+    </div>
+    <div class="rapides"><button class="btn" id="pays-rien">Décocher tous les pays</button></div>
+    <input id="recherche-pays" type="search" placeholder="Chercher un pays (ex. Maroc)">
+    <div class="liste-pays" id="liste-pays"></div>
+  </div>
+  <div class="params-bas">
+    <button class="btn" id="annuler-params">Annuler</button>
+    <button class="btn plein" id="enregistrer-params">Enregistrer</button>
+  </div>
+</div>
+
 <script>
-const NOMS_STATUT = {
-  confirme: "✔ Confirmé",
-  une_source: "Une seule source",
-  non_confirme: "Pas encore confirmé"
-};
+const CATEGORIES = [
+  ["politique", "🏛️ Politique"],
+  ["guerres", "⚔️ Guerres et conflits"],
+  ["economie", "💰 Économie"],
+  ["innovation", "💡 Innovation et techno"],
+  ["creation", "🎨 Création et culture"],
+  ["films", "🎬 Films et séries"],
+  ["incidents", "🚨 Incidents et catastrophes"],
+  ["science_sante", "🔬 Science et santé"],
+  ["environnement", "🌱 Environnement"],
+  ["sport", "⚽ Sport"],
+  ["aviation", "✈️ Aviation"]
+];
+const NOM_CAT = Object.fromEntries(CATEGORIES);
+const NOMS_STATUT = { confirme: "✔ Confirmé", une_source: "Une seule source", non_confirme: "Pas encore confirmé" };
+const CLE = "nouvelles-params-v1";
 
-function dateLisible(iso) {
-  const d = new Date(iso + "T12:00:00");
-  return d.toLocaleDateString("fr-CA", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-}
+let PAYS = [], NOM_PAYS = {}, LIENS = { monde: [], pays: {}, categories: {} }, JOURS = [];
+let jourActif = 0, vue = "sujet";
+let params = lireParams();
 
-function esc(t) {
-  const s = document.createElement("span");
-  s.textContent = t == null ? "" : String(t);
-  return s.innerHTML;
-}
-
-function lienSur(url) {
+function lireParams() {
   try {
-    const u = new URL(url);
-    return (u.protocol === "https:" || u.protocol === "http:") ? u.href : null;
-  } catch (e) { return null; }
+    const p = JSON.parse(localStorage.getItem(CLE));
+    if (p && Array.isArray(p.categories) && Array.isArray(p.pays)) return p;
+  } catch (e) {}
+  return { categories: CATEGORIES.map(c => c[0]), pays: [], monde: true, vue: "sujet" };
+}
+function ecrireParams() { try { localStorage.setItem(CLE, JSON.stringify(params)); } catch (e) {} }
+
+function esc(t) { const s = document.createElement("span"); s.textContent = t == null ? "" : String(t); return s.innerHTML; }
+function lienSur(url) { try { const u = new URL(url); return /^https?:$/.test(u.protocol) ? u.href : null; } catch (e) { return null; } }
+function drapeau(code) {
+  if (code === "MONDE") return "🌍";
+  return /^[A-Z]{2}$/.test(code) ? String.fromCodePoint(...[...code].map(c => 0x1F1E6 + c.charCodeAt(0) - 65)) : "";
+}
+function nomPays(code) { return code === "MONDE" ? "International" : (NOM_PAYS[code] || code); }
+function dateLisible(iso) {
+  return new Date(iso + "T12:00:00").toLocaleDateString("fr-CA", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+}
+function rechercheActu(q) { return "https://news.google.com/search?q=" + encodeURIComponent(q) + "&hl=fr&gl=CA&ceid=CA:fr"; }
+function rechercheVideo(q) { return "https://www.youtube.com/results?search_query=" + encodeURIComponent(q); }
+
+function lien(l, classe, icone) {
+  const u = lienSur(l.url);
+  return u ? `<a class="${classe}" href="${esc(u)}" target="_blank" rel="noopener">${icone} ${esc(l.nom)}</a>` : "";
 }
 
-function rendreJour(jour) {
-  let html = `<h2>${esc(dateLisible(jour.date))}</h2>`;
-  if (jour.intro) html += `<p class="vide">${esc(jour.intro)}</p>`;
-  for (const section of jour.sections || []) {
-    if (!section.items || !section.items.length) continue;
-    html += `<h3>${esc(section.nom)}</h3>`;
-    for (const it of section.items) {
-      const statut = NOMS_STATUT[it.statut] ? it.statut : "une_source";
-      html += `<div class="item"><span class="badge ${statut}">${NOMS_STATUT[statut]}</span>`;
-      html += `<h4>${esc(it.titre)}</h4><p>${esc(it.resume)}</p><div class="liens">`;
-      for (const v of it.videos || []) {
-        const u = lienSur(v.url);
-        if (u) html += `<a class="video" href="${esc(u)}" target="_blank" rel="noopener">▶️ ${esc(v.nom)}</a>`;
-      }
-      for (const s of it.sources || []) {
-        const u = lienSur(s.url);
-        if (u) html += `<a href="${esc(u)}" target="_blank" rel="noopener">📰 ${esc(s.nom)}</a>`;
-      }
-      html += `</div></div>`;
+/* Filtrage */
+function passeFiltre(it) {
+  if (!it.categories.some(c => params.categories.includes(c))) return false;
+  if (!params.pays.length) return true;
+  if (params.monde && it.pays.includes("MONDE")) return true;
+  return it.pays.some(p => params.pays.includes(p));
+}
+
+/* Rendu d'une nouvelle */
+function rendreItem(it) {
+  const statut = NOMS_STATUT[it.statut] ? it.statut : "une_source";
+  let h = `<div class="item"><span class="badge ${statut}">${NOMS_STATUT[statut]}</span>`;
+  h += it.categories.map(c => `<span class="etiquette">${esc(NOM_CAT[c] || c)}</span>`).join(" · ");
+  h += `<h4>${esc(it.titre)}</h4>`;
+  h += `<div class="meta">${it.pays.map(p => drapeau(p) + " " + esc(nomPays(p))).join("  ")}</div>`;
+  h += `<p>${esc(it.resume)}</p>`;
+  const sources = (it.sources || []).map(s => lien(s, "", "📰")).join("");
+  if (sources) h += `<div class="bloc-titre">Articles des sources</div><div class="liens">${sources}</div>`;
+  const videos = (it.videos || []).map(v => lien(v, "video", "▶️")).join("");
+  h += `<div class="bloc-titre">Vidéos et plus d'infos</div><div class="liens">${videos}`;
+  h += `<a class="cherche" href="${esc(rechercheVideo(it.titre))}" target="_blank" rel="noopener">🔎 Vidéos sur ce sujet</a>`;
+  h += `<a class="cherche" href="${esc(rechercheActu(it.titre))}" target="_blank" rel="noopener">🔎 Autres articles</a></div>`;
+  return h + `</div>`;
+}
+
+/* Bloc « Pour approfondir » d'un pays */
+function rendreApprofondir(code) {
+  const nom = nomPays(code);
+  const officiels = code === "MONDE" ? LIENS.monde : (LIENS.pays[code] || []);
+  let h = `<div class="approfondir"><div class="bloc-titre">Pour approfondir : ${esc(nom)}</div><div class="liens">`;
+  h += officiels.map(l => lien(l, "", "🏛️")).join("");
+  const q = code === "MONDE" ? "actualité internationale" : nom + " actualité";
+  h += `<a class="cherche" href="${esc(rechercheActu(code === "MONDE" ? "monde" : nom))}" target="_blank" rel="noopener">🔎 Toutes les nouvelles</a>`;
+  h += `<a class="cherche video" href="${esc(rechercheVideo(q))}" target="_blank" rel="noopener">▶️ Vidéos d'actualité</a>`;
+  return h + `</div></div>`;
+}
+
+function enTete(jour, nb, total) {
+  let h = `<h2>${esc(dateLisible(jour.date))}</h2>`;
+  if (jour.intro) h += `<p class="vide" style="margin:0">${esc(jour.intro)}</p>`;
+  const nbPays = params.pays.length ? `${params.pays.length} pays` + (params.monde ? " + international" : "") : "tous les pays";
+  h += `<p class="filtres">${nb} nouvelle${nb > 1 ? "s" : ""} sur ${total} · ${params.categories.length} sujet${params.categories.length > 1 ? "s" : ""} · ${nbPays} · <a id="lien-modifier">Modifier</a></p>`;
+  return h;
+}
+
+function rendre() {
+  const contenu = document.getElementById("contenu");
+  if (!JOURS.length) { contenu.innerHTML = '<p class="vide">Aucune nouvelle pour l’instant.</p>'; return; }
+  const jour = JOURS[jourActif];
+  const items = (jour.items || []).filter(passeFiltre);
+  let h = enTete(jour, items.length, (jour.items || []).length);
+
+  if (vue === "sujet") {
+    for (const [cle, nom] of CATEGORIES) {
+      const liste = items.filter(it => it.categories[0] === cle);
+      if (!liste.length) continue;
+      h += `<h3>${esc(nom)}</h3>` + liste.map(rendreItem).join("");
+    }
+  } else {
+    let codes = params.pays.length ? [...params.pays] : [...new Set(items.flatMap(it => it.pays))].filter(c => c !== "MONDE");
+    codes.sort((a, b) => nomPays(a).localeCompare(nomPays(b), "fr"));
+    if (params.monde || !params.pays.length) codes.unshift("MONDE");
+    for (const code of codes) {
+      const liste = items.filter(it => it.pays.includes(code));
+      h += `<div class="pays-titre">${drapeau(code)} ${esc(nomPays(code))}</div>`;
+      h += liste.length ? liste.map(rendreItem).join("") : `<p class="vide">Rien de nouveau aujourd'hui pour ce pays dans tes sujets.</p>`;
+      h += rendreApprofondir(code);
     }
   }
-  return html;
+  if (!items.length) h += `<p class="vide">Aucune nouvelle ne correspond à tes paramètres pour cette journée.</p>`;
+  contenu.innerHTML = h;
+  document.getElementById("lien-modifier").onclick = ouvrirParams;
 }
 
+/* Barres jours et vues */
+function construireBarres() {
+  const barre = document.getElementById("jours");
+  barre.innerHTML = "";
+  JOURS.forEach((j, i) => {
+    const b = document.createElement("button");
+    b.textContent = i === 0 ? "Aujourd'hui" : new Date(j.date + "T12:00:00").toLocaleDateString("fr-CA", { weekday: "short", day: "numeric", month: "short" });
+    b.onclick = () => { jourActif = i; majBarres(); rendre(); window.scrollTo({ top: 0 }); };
+    barre.appendChild(b);
+  });
+  document.querySelectorAll("#vues button").forEach(b => b.onclick = () => {
+    vue = b.dataset.vue; params.vue = vue; ecrireParams(); majBarres(); rendre();
+  });
+  majBarres();
+}
+function majBarres() {
+  [...document.getElementById("jours").children].forEach((b, i) => b.classList.toggle("actif", i === jourActif));
+  document.querySelectorAll("#vues button").forEach(b => b.classList.toggle("actif", b.dataset.vue === vue));
+}
+
+/* Paramètres */
+let brouillon = null;
+function ouvrirParams() {
+  brouillon = JSON.parse(JSON.stringify(params));
+  document.getElementById("liste-cat").innerHTML = CATEGORIES.map(([cle, nom]) =>
+    `<label><input type="checkbox" value="${cle}" ${brouillon.categories.includes(cle) ? "checked" : ""}> ${esc(nom)}</label>`).join("");
+  document.getElementById("pays-monde").checked = !!brouillon.monde;
+  document.getElementById("recherche-pays").value = "";
+  dessinerPays("");
+  document.getElementById("params").classList.add("ouvert");
+}
+function dessinerPays(filtre) {
+  const f = filtre.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const coches = PAYS.filter(p => brouillon.pays.includes(p.code));
+  const autres = PAYS.filter(p => !brouillon.pays.includes(p.code));
+  const liste = [...coches, ...autres].filter(p => !f || p.nom.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").includes(f));
+  document.getElementById("liste-pays").innerHTML = liste.map(p =>
+    `<label><input type="checkbox" value="${p.code}" ${brouillon.pays.includes(p.code) ? "checked" : ""}> ${drapeau(p.code)} ${esc(p.nom)}</label>`).join("")
+    || '<p class="vide" style="padding:10px">Aucun pays trouvé.</p>';
+}
+function fermerParams() { document.getElementById("params").classList.remove("ouvert"); }
+
+document.getElementById("ouvrir-params").onclick = ouvrirParams;
+document.getElementById("fermer-params").onclick = fermerParams;
+document.getElementById("annuler-params").onclick = fermerParams;
+document.getElementById("liste-cat").addEventListener("change", e => {
+  const v = e.target.value;
+  brouillon.categories = e.target.checked ? [...new Set([...brouillon.categories, v])] : brouillon.categories.filter(c => c !== v);
+});
+document.getElementById("liste-pays").addEventListener("change", e => {
+  const v = e.target.value;
+  brouillon.pays = e.target.checked ? [...new Set([...brouillon.pays, v])] : brouillon.pays.filter(c => c !== v);
+});
+document.getElementById("pays-monde").onchange = e => { brouillon.monde = e.target.checked; };
+document.getElementById("recherche-pays").oninput = e => dessinerPays(e.target.value);
+document.getElementById("cat-tout").onclick = () => { brouillon.categories = CATEGORIES.map(c => c[0]); document.querySelectorAll("#liste-cat input").forEach(i => i.checked = true); };
+document.getElementById("cat-rien").onclick = () => { brouillon.categories = []; document.querySelectorAll("#liste-cat input").forEach(i => i.checked = false); };
+document.getElementById("pays-rien").onclick = () => { brouillon.pays = []; dessinerPays(document.getElementById("recherche-pays").value); };
+document.getElementById("enregistrer-params").onclick = () => {
+  if (!brouillon.categories.length) { alert("Coche au moins un type d'information."); return; }
+  params = { ...brouillon, vue }; ecrireParams(); fermerParams(); rendre(); window.scrollTo({ top: 0 });
+};
+
+/* Démarrage */
+async function charger(url) { const r = await fetch(url + "?v=" + Date.now()); return r.json(); }
 async function demarrer() {
-  const contenu = document.getElementById("contenu");
-  const onglets = document.getElementById("onglets");
-  let donnees;
   try {
-    const r = await fetch("data/jours.json?v=" + Date.now());
-    donnees = await r.json();
+    const [jours, pays, liens] = await Promise.all([charger("data/jours.json"), charger("data/pays.json"), charger("data/liens.json")]);
+    JOURS = (jours.jours || []).slice().sort((a, b) => b.date.localeCompare(a.date));
+    PAYS = pays; NOM_PAYS = Object.fromEntries(pays.map(p => [p.code, p.nom])); LIENS = liens;
   } catch (e) {
-    contenu.innerHTML = '<p class="vide">Impossible de charger les nouvelles pour le moment.</p>';
+    document.getElementById("contenu").innerHTML = '<p class="vide">Impossible de charger les nouvelles pour le moment.</p>';
     return;
   }
-  const jours = (donnees.jours || []).slice().sort((a, b) => b.date.localeCompare(a.date));
-  if (!jours.length) { contenu.innerHTML = '<p class="vide">Aucune nouvelle pour l’instant.</p>'; return; }
-
-  function afficher(i) {
-    contenu.innerHTML = rendreJour(jours[i]);
-    [...onglets.children].forEach((b, j) => b.classList.toggle("actif", j === i));
-    window.scrollTo({ top: 0 });
-  }
-  jours.forEach((j, i) => {
-    const b = document.createElement("button");
-    const d = new Date(j.date + "T12:00:00");
-    b.textContent = i === 0 ? "Aujourd'hui" : d.toLocaleDateString("fr-CA", { weekday: "short", day: "numeric", month: "short" });
-    b.onclick = () => afficher(i);
-    onglets.appendChild(b);
-  });
-  afficher(0);
+  vue = params.vue === "pays" ? "pays" : "sujet";
+  construireBarres();
+  rendre();
 }
 demarrer();
 
-// Installation comme app (PWA)
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("sw.js").catch(() => {});
-}
+/* Installation comme app (PWA) */
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 let invite = null;
 const bouton = document.getElementById("installer");
-window.addEventListener("beforeinstallprompt", (e) => {
-  e.preventDefault();
-  invite = e;
-  bouton.style.display = "inline-block";
-});
-bouton.addEventListener("click", async () => {
-  if (!invite) return;
-  invite.prompt();
-  await invite.userChoice;
-  invite = null;
-  bouton.style.display = "none";
-});
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); invite = e; bouton.style.display = "inline-block"; });
+bouton.addEventListener("click", async () => { if (!invite) return; invite.prompt(); await invite.userChoice; invite = null; bouton.style.display = "none"; });
 window.addEventListener("appinstalled", () => { bouton.style.display = "none"; });
 </script>
 </body>
