@@ -42,7 +42,21 @@
             "UA",
             "DE",
             "MONDE"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "قمة مجموعة العشرين في فلوريدا: القمة عند ترامب وبوتين عبر الفيديو",
+              "resume": "يجتمع قادة مجموعة العشرين يومي الاثنين والثلاثاء في نادي ترامب للغولف في دورال قرب ميامي، مع عشاء في مارالاغو. رفض بوتين الحضور ويشارك عبر الفيديو، ويقود لافروف الوفد الروسي. هيمنت أوكرانيا على النقاشات، ووجّه عدة قادة أوروبيين، منهم الألماني ميرتس، انتقادات لروسيا بشأن الحرب."
+            },
+            "en": {
+              "titre": "G20 in Florida: summit at Trump's resort, Putin joins by video",
+              "resume": "G20 leaders are meeting Monday and Tuesday at Trump's Doral golf resort near Miami, with a dinner at Mar-a-Lago. Putin declined to attend and is taking part by video; Lavrov leads the Russian delegation. Ukraine dominated the talks, and several European leaders, including Germany's Merz, confronted Russia over the war."
+            },
+            "es": {
+              "titre": "G20 en Florida: cumbre en el club de Trump, Putin por video",
+              "resume": "Los líderes del G20 se reúnen el lunes y el martes en el club de golf de Trump en Doral, cerca de Miami, con una cena en Mar-a-Lago. Putin rechazó asistir y participa por video; Lavrov encabeza la delegación rusa. Ucrania dominó los debates y varios líderes europeos, entre ellos el alemán Merz, interpelaron a Rusia por la guerra."
+            }
+          }
         },
         {
           "titre": "Commerce : accord Inde et États-Unis, le Mexique repart les mains vides",
@@ -71,7 +85,21 @@
             "IN",
             "VN",
             "MX"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "التجارة: اتفاق بين الهند والولايات المتحدة، والمكسيك تغادر خالية الوفاض",
+              "resume": "على هامش قمة العشرين، اتفقت واشنطن ونيودلهي على توقيع اتفاق تجاري يهدف إلى مضاعفة مبادلاتهما بحلول 2030. كما أُبرم اتفاق مع فيتنام. أما المكسيك فتغادر القمة دون اتفاق بشأن الرسوم الجمركية."
+            },
+            "en": {
+              "titre": "Trade: India and US strike a deal, Mexico leaves empty-handed",
+              "resume": "On the sidelines of the G20, Washington and New Delhi agreed to sign a trade deal aimed at doubling their trade by 2030. A deal was also reached with Vietnam. Mexico, however, leaves the summit without an agreement on tariffs."
+            },
+            "es": {
+              "titre": "Comercio: acuerdo entre India y EE. UU., México se va con las manos vacías",
+              "resume": "Al margen del G20, Washington y Nueva Delhi acordaron firmar un acuerdo comercial para duplicar su comercio de aquí a 2030. También se cerró un acuerdo con Vietnam. México, en cambio, deja la cumbre sin acuerdo sobre aranceles."
+            }
+          }
         },
         {
           "titre": "La Turquie pourrait obtenir des F-35",
@@ -98,7 +126,21 @@
           "pays": [
             "TR",
             "US"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "تركيا قد تحصل على طائرات F-35",
+              "resume": "قال ترامب إن تركيا تريد عددًا كبيرًا من مقاتلات F-35 وإن المفاوضات تتقدم، بعد تعهد أنقرة بالتخلي عن منظومة الدفاع الجوي الروسية S-400."
+            },
+            "en": {
+              "titre": "Turkey could get F-35 jets",
+              "resume": "Trump says Turkey wants a large number of F-35 fighters and that talks are moving forward, after Ankara pledged to give up its Russian S-400 air defense system."
+            },
+            "es": {
+              "titre": "Turquía podría obtener cazas F-35",
+              "resume": "Trump dice que Turquía quiere un gran número de cazas F-35 y que las negociaciones avanzan, tras el compromiso de Ankara de deshacerse de su sistema antiaéreo ruso S-400."
+            }
+          }
         },
         {
           "titre": "Golfe : tension autour du détroit d'Ormuz",
@@ -127,7 +169,21 @@
             "US",
             "QA",
             "SA"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "الخليج: توتر حول مضيق هرمز",
+              "resume": "تقول إيران إنها تسعى لكسر الحصار البحري الأمريكي على موانئها وتهدد القواعد المستخدمة ضدها. وأُصيبت ناقلة غاز مرتبطة بقطر بجسم مجهول في المضيق، فيما طالب ولي العهد السعودي مجموعة العشرين بضمان حرية الملاحة."
+            },
+            "en": {
+              "titre": "Gulf: tension around the Strait of Hormuz",
+              "resume": "Iran says it wants to break the US naval blockade of its ports and threatens bases used against it. A Qatar-linked LNG tanker was hit by an unidentified object in the strait, and the Saudi crown prince urged the G20 to guarantee freedom of navigation."
+            },
+            "es": {
+              "titre": "Golfo: tensión en el estrecho de Ormuz",
+              "resume": "Irán dice querer romper el bloqueo naval estadounidense de sus puertos y amenaza las bases usadas en su contra. Un metanero vinculado a Catar fue alcanzado por un objeto no identificado en el estrecho, y el príncipe heredero saudí pidió al G20 garantizar la libre navegación."
+            }
+          }
         },
         {
           "titre": "Yémen : missile houthi intercepté au-dessus de Riyad",
@@ -149,7 +205,21 @@
           "pays": [
             "YE",
             "SA"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "اليمن: اعتراض صاروخ حوثي فوق الرياض",
+              "resume": "قال التحالف بقيادة السعودية إنه أسقط صاروخًا باليستيًا أطلقه الحوثيون نحو الرياض. ومن جهتهم، تحدث الحوثيون عن غارة جوية دامية في محافظة تعز."
+            },
+            "en": {
+              "titre": "Yemen: Houthi missile intercepted over Riyadh",
+              "resume": "The Saudi-led coalition says it shot down a ballistic missile fired by the Houthis toward Riyadh. The Houthi side reports a deadly airstrike in Taiz province."
+            },
+            "es": {
+              "titre": "Yemen: misil hutí interceptado sobre Riad",
+              "resume": "La coalición liderada por Arabia Saudita dice haber derribado un misil balístico lanzado por los hutíes hacia Riad. Del lado hutí, se informa de un bombardeo mortal en la provincia de Taiz."
+            }
+          }
         },
         {
           "titre": "Ukraine : vers une trêve pour les fêtes",
@@ -182,7 +252,21 @@
           "pays": [
             "UA",
             "RU"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "أوكرانيا: نحو هدنة خلال الأعياد",
+              "resume": "قال زيلينسكي إن كييف تستعد لوقف شامل لإطلاق النار يغطي عيد الميلاد ورأس السنة. وكان ترامب قد أعلن يوم الجمعة أن موسكو وكييف قبلتا هدنتين في نهاية السنة، لكن التواريخ لم تحدد بعد. وفي الأثناء، طالت ضربات روسية زابوريجيا."
+            },
+            "en": {
+              "titre": "Ukraine: toward a holiday truce",
+              "resume": "Zelensky says Kyiv is preparing for a full ceasefire covering Christmas and New Year. Trump announced Friday that Moscow and Kyiv accepted two year-end truces, but the dates are still to be set. Meanwhile, Russian strikes hit Zaporizhzhia."
+            },
+            "es": {
+              "titre": "Ucrania: hacia una tregua en las fiestas",
+              "resume": "Zelenski dice que Kiev se prepara para un alto el fuego total durante Navidad y Año Nuevo. Trump anunció el viernes que Moscú y Kiev aceptaban dos treguas de fin de año, pero las fechas aún no están fijadas. Mientras tanto, ataques rusos alcanzaron Zaporiyia."
+            }
+          }
         },
         {
           "titre": "Inde : des dizaines de mineurs coincés après une explosion",
@@ -203,7 +287,21 @@
           ],
           "pays": [
             "IN"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "الهند: عشرات عمال المناجم محاصرون بعد انفجار",
+              "resume": "ظل ما لا يقل عن 50 عاملًا عالقين تحت الأرض يوم الثلاثاء في منجم الفحم تشيناكوري في البنغال الغربية، بعد أكثر من يوم ونصف على الانفجار. وتتواصل عمليات الإنقاذ."
+            },
+            "en": {
+              "titre": "India: dozens of miners trapped after a blast",
+              "resume": "At least 50 miners were still trapped underground Tuesday at the Chinakuri coal mine in West Bengal, more than a day and a half after an explosion. Rescue efforts continue."
+            },
+            "es": {
+              "titre": "India: decenas de mineros atrapados tras una explosión",
+              "resume": "Al menos 50 mineros seguían atrapados bajo tierra el martes en la mina de carbón de Chinakuri, en Bengala Occidental, más de un día y medio después de una explosión. Los rescates continúan."
+            }
+          }
         },
         {
           "titre": "IA : Trump rejette la surréglementation",
@@ -227,7 +325,21 @@
               "nom": "Reuters (via Yahoo)",
               "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-170026468.html"
             }
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "الذكاء الاصطناعي: ترامب يرفض الإفراط في التنظيم",
+              "resume": "قال ترامب أمام مجموعة العشرين إن الولايات المتحدة ترفض الإفراط في تنظيم الذكاء الاصطناعي، مع استعداده لمناقشة ضمانات مع شي جين بينغ وقادة آخرين."
+            },
+            "en": {
+              "titre": "AI: Trump rejects over-regulation",
+              "resume": "At the G20, Trump said the United States rejects over-regulating artificial intelligence, while saying he is open to discussing safeguards with Xi Jinping and other leaders."
+            },
+            "es": {
+              "titre": "IA: Trump rechaza la sobrerregulación",
+              "resume": "Ante el G20, Trump dijo que Estados Unidos rechaza regular en exceso la inteligencia artificial, aunque se mostró dispuesto a hablar de salvaguardas con Xi Jinping y otros líderes."
+            }
+          }
         },
         {
           "titre": "Carney refuse un accord qui ne protège que l'auto américaine",
@@ -246,7 +358,21 @@
           "pays": [
             "CA",
             "US"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "كارني يرفض اتفاقًا يحمي صناعة السيارات الأمريكية فقط",
+              "resume": "قال رئيس الوزراء مارك كارني إنه لن يوقع اتفاقًا تجاريًا مع الولايات المتحدة إذا كان يهدف فقط إلى حماية صناعة السيارات الأمريكية."
+            },
+            "en": {
+              "titre": "Carney rejects a deal that only protects US autos",
+              "resume": "Prime Minister Mark Carney says he will not sign a trade deal with the United States if it only serves to protect the American auto industry."
+            },
+            "es": {
+              "titre": "Carney rechaza un acuerdo que solo proteja el automóvil estadounidense",
+              "resume": "El primer ministro Mark Carney dice que no firmará un acuerdo comercial con Estados Unidos si solo sirve para proteger la industria automotriz estadounidense."
+            }
+          }
         },
         {
           "titre": "Atlantic Dialogues à Rabat",
@@ -267,7 +393,21 @@
           ],
           "pays": [
             "MA"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "حوارات الأطلسي في الرباط",
+              "resume": "في مؤتمر حوارات الأطلسي، دعا سفير المغرب في واشنطن يوسف العمراني إلى تنويع شراكات المملكة دون التخلي عن التحالفات التاريخية."
+            },
+            "en": {
+              "titre": "Atlantic Dialogues in Rabat",
+              "resume": "At the Atlantic Dialogues conference, Morocco's ambassador to Washington, Youssef Amrani, called for diversifying the Kingdom's partnerships without turning away from historic alliances."
+            },
+            "es": {
+              "titre": "Atlantic Dialogues en Rabat",
+              "resume": "En la conferencia Atlantic Dialogues, el embajador de Marruecos en Washington, Youssef Amrani, abogó por diversificar las alianzas del Reino sin dar la espalda a las alianzas históricas."
+            }
+          }
         },
         {
           "titre": "Sécurité des barrages : nouveau décret en préparation",
@@ -285,7 +425,21 @@
           ],
           "pays": [
             "MA"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "سلامة السدود: مرسوم جديد قيد الإعداد",
+              "resume": "يهدف مشروع مرسوم إلى تأطير تصنيف السدود وتقييم مستوى سلامتها."
+            },
+            "en": {
+              "titre": "Dam safety: new decree in the works",
+              "resume": "A draft decree aims to regulate how dams are classified and how their safety level is assessed."
+            },
+            "es": {
+              "titre": "Seguridad de las presas: nuevo decreto en preparación",
+              "resume": "Un proyecto de decreto busca regular la clasificación de las presas y la evaluación de su nivel de seguridad."
+            }
+          }
         },
         {
           "titre": "Nominations royales : sept ambassadrices",
@@ -302,7 +456,21 @@
           ],
           "pays": [
             "MA"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "تعيينات ملكية: سبع سفيرات",
+              "resume": "من بين التعيينات التي صادق عليها الملك محمد السادس سبع سفيرات، والمديرة العامة لقطب الدار البيضاء المالي، ومديرة المجموعة الصحية الترابية لجهة مراكش آسفي."
+            },
+            "en": {
+              "titre": "Royal appointments: seven women ambassadors",
+              "resume": "Appointments approved by King Mohammed VI include seven women ambassadors, the director general of Casablanca Finance City and the head of the Marrakech-Safi regional health group."
+            },
+            "es": {
+              "titre": "Nombramientos reales: siete embajadoras",
+              "resume": "Entre los nombramientos aprobados por el rey Mohamed VI figuran siete embajadoras, la directora general de Casablanca Finance City y la de la agrupación sanitaria de Marrakech-Safi."
+            }
+          }
         },
         {
           "titre": "Nouveaux billets en euros : rivières et oiseaux",
@@ -325,7 +493,21 @@
               "nom": "Euronews",
               "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
             }
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "أوراق يورو جديدة: أنهار وطيور",
+              "resume": "كشف البنك المركزي الأوروبي عن تصميم أوراقه النقدية المستقبلية التي تبرز طيورًا وأنهارًا من أوروبا."
+            },
+            "en": {
+              "titre": "New euro banknotes: rivers and birds",
+              "resume": "The European Central Bank unveiled the design of its future banknotes, featuring European birds and rivers."
+            },
+            "es": {
+              "titre": "Nuevos billetes de euro: ríos y aves",
+              "resume": "El Banco Central Europeo presentó el diseño de sus futuros billetes, protagonizados por aves y ríos de Europa."
+            }
+          }
         },
         {
           "titre": "Train Amsterdam Paris : fin du monopole d'Eurostar",
@@ -344,7 +526,21 @@
               "nom": "Euronews",
               "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
             }
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "قطار أمستردام باريس: نهاية احتكار يوروستار",
+              "resume": "منافس جديد يطلق تذاكر ابتداء من 19 يورو على خط أمستردام باريس الذي كانت تستغله يوروستار وحدها حتى الآن."
+            },
+            "en": {
+              "titre": "Amsterdam Paris train: Eurostar's monopoly ends",
+              "resume": "A competitor is launching tickets from 19 euros on the Amsterdam Paris route, until now run only by Eurostar."
+            },
+            "es": {
+              "titre": "Tren Ámsterdam París: fin del monopolio de Eurostar",
+              "resume": "Un competidor lanza billetes desde 19 euros en la ruta Ámsterdam París, hasta ahora operada solo por Eurostar."
+            }
+          }
         },
         {
           "titre": "Venezuela : 1 200 personnes graciées",
@@ -361,7 +557,21 @@
               "nom": "Euronews",
               "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
             }
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "فنزويلا: العفو عن 1200 شخص",
+              "resume": "أصدرت فنزويلا عفوًا عن نحو 1200 شخص، في حين تدفع مسؤولة الدبلوماسية الأوروبية كايا كالاس نحو تخفيف بعض العقوبات."
+            },
+            "en": {
+              "titre": "Venezuela: 1,200 people pardoned",
+              "resume": "Venezuela pardoned about 1,200 people, while EU foreign policy chief Kaja Kallas is pushing to ease some sanctions."
+            },
+            "es": {
+              "titre": "Venezuela: 1.200 personas indultadas",
+              "resume": "Venezuela indultó a unas 1.200 personas, mientras la jefa de la diplomacia europea, Kaja Kallas, impulsa aliviar algunas sanciones."
+            }
+          }
         },
         {
           "titre": "Colombie : rupture avec le Nicaragua et Cuba",
@@ -380,7 +590,21 @@
               "nom": "Havana Times",
               "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-15-2026/"
             }
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "كولومبيا: قطع العلاقات مع نيكاراغوا وكوبا",
+              "resume": "قطعت كولومبيا علاقاتها الدبلوماسية مع نيكاراغوا وكوبا."
+            },
+            "en": {
+              "titre": "Colombia cuts ties with Nicaragua and Cuba",
+              "resume": "Colombia has broken off diplomatic relations with Nicaragua and Cuba."
+            },
+            "es": {
+              "titre": "Colombia rompe con Nicaragua y Cuba",
+              "resume": "Colombia rompió sus relaciones diplomáticas con Nicaragua y Cuba."
+            }
+          }
         },
         {
           "titre": "Serbie : explosions dans une usine d'explosifs",
@@ -397,7 +621,21 @@
               "nom": "AP (via US News)",
               "url": "https://www.usnews.com/news/world"
             }
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "صربيا: انفجارات في مصنع متفجرات",
+              "resume": "تسببت انفجارات قوية في مصنع صربي للمتفجرات في أضرار كبيرة، وهي ضربة لصناعة الدفاع في البلاد."
+            },
+            "en": {
+              "titre": "Serbia: blasts at an explosives plant",
+              "resume": "Powerful explosions at a Serbian explosives plant caused major damage, a blow to the country's defense industry."
+            },
+            "es": {
+              "titre": "Serbia: explosiones en una fábrica de explosivos",
+              "resume": "Fuertes explosiones en una fábrica serbia de explosivos causaron grandes daños, un golpe para la industria de defensa del país."
+            }
+          }
         },
         {
           "titre": "New York : enquête sur la mort d'un chef cuisinier dans le métro",
@@ -418,7 +656,21 @@
               "nom": "Euronews",
               "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
             }
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "نيويورك: تحقيق في مقتل طاهٍ في المترو",
+              "resume": "سيُتهم مراهق يبلغ 17 عامًا كبالغ بالقتل من الدرجة الثانية بعد الاعتداء المميت على ليانغ جيكاي في المترو. ويظهر فيديو مراقبة المشادة التي سبقت ذلك."
+            },
+            "en": {
+              "titre": "New York: probe into a chef's death on the subway",
+              "resume": "A 17-year-old is to be charged as an adult with second-degree murder after the fatal attack on Liang Jiecai on the subway. Surveillance video shows the altercation that came before."
+            },
+            "es": {
+              "titre": "Nueva York: investigación por la muerte de un cocinero en el metro",
+              "resume": "Un adolescente de 17 años será acusado como adulto de homicidio en segundo grado tras el ataque mortal contra Liang Jiecai en el metro. Un video de vigilancia muestra el altercado previo."
+            }
+          }
         },
         {
           "titre": "Union européenne : refonte des règles sur le recyclage",
@@ -437,7 +689,21 @@
               "nom": "Reuters (via Yahoo)",
               "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-170026468.html"
             }
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "الاتحاد الأوروبي: مراجعة قواعد إعادة التدوير",
+              "resume": "تقترح المفوضية الأوروبية مراجعة قواعدها بشأن النفايات وإعادة التدوير لبناء اقتصاد دائري مربح."
+            },
+            "en": {
+              "titre": "EU: overhaul of recycling rules",
+              "resume": "The European Commission is proposing to revise its waste and recycling rules to build a profitable circular economy."
+            },
+            "es": {
+              "titre": "Unión Europea: reforma de las normas de reciclaje",
+              "resume": "La Comisión Europea propone revisar sus normas sobre residuos y reciclaje para construir una economía circular rentable."
+            }
+          }
         },
         {
           "titre": "Cinéma : Astérix en tête en France, gros films attendus",
@@ -463,7 +729,21 @@
               "nom": "GeeksLands, prévisions",
               "url": "https://geekslands.fr/box-office-france-nos-previsions-pour-la-semaine-du-9-decembre-2026/"
             }
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "السينما: أستريكس في الصدارة بفرنسا وأفلام كبرى منتظرة",
+              "resume": "يتصدر فيلم أستريكس الجديد شباك التذاكر الفرنسي أمام بيلي وهانغر غيمز. وتجاوز عدد رواد السينما في 2026 بالفعل مجموع سنة 2025، ويصل أفنجرز: دومزداي وكثيب 3 إلى القاعات هذا الأسبوع."
+            },
+            "en": {
+              "titre": "Cinema: Asterix leads in France, big films on the way",
+              "resume": "The new Asterix tops the French box office ahead of Billie and The Hunger Games. 2026 attendance has already passed all of 2025, and Avengers: Doomsday and Dune 3 hit theaters this week."
+            },
+            "es": {
+              "titre": "Cine: Astérix lidera en Francia, grandes estrenos en camino",
+              "resume": "El nuevo Astérix encabeza la taquilla francesa por delante de Billie y Los juegos del hambre. La asistencia de 2026 ya supera la de todo 2025, y Vengadores: Doomsday y Dune 3 llegan a los cines esta semana."
+            }
+          }
         },
         {
           "titre": "Corée du Sud : nouveau commandement militaire à l'étude",
@@ -482,7 +762,21 @@
               "nom": "Reuters (via Yahoo)",
               "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-15th-060032463.html"
             }
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "كوريا الجنوبية: دراسة إنشاء قيادة عسكرية جديدة",
+              "resume": "تدرس سيول إنشاء قيادة للعمليات المشتركة، بينما تناقش كوريا والولايات المتحدة نقل السيطرة العملياتية في زمن الحرب."
+            },
+            "en": {
+              "titre": "South Korea weighs a new military command",
+              "resume": "Seoul is considering a joint operations command as Korea and the United States discuss transferring wartime operational control."
+            },
+            "es": {
+              "titre": "Corea del Sur estudia un nuevo mando militar",
+              "resume": "Seúl estudia crear un mando de operaciones conjuntas, mientras Corea y Estados Unidos negocian la transferencia del control operacional en tiempo de guerra."
+            }
+          }
         },
         {
           "titre": "E195-E2 : décollage automatique certifié",
@@ -501,7 +795,21 @@
           "pays": [
             "BR",
             "MONDE"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "E195-E2: المصادقة على الإقلاع الآلي",
+              "resume": "حصلت إمبراير من الوكالة البرازيلية للطيران المدني على شهادة نظام الإقلاع الآلي (EATS) الذي سيُطبق أولًا على طائرة E195-E2. خبر من بداية ديسمبر."
+            },
+            "en": {
+              "titre": "E195-E2: automatic takeoff certified",
+              "resume": "Embraer received certification from ANAC, Brazil's aviation authority, for its automatic takeoff system (EATS), which will first be deployed on the E195-E2. News from early December."
+            },
+            "es": {
+              "titre": "E195-E2: despegue automático certificado",
+              "resume": "Embraer obtuvo de la ANAC, la autoridad brasileña, la certificación de su sistema de despegue automático (EATS), que se implantará primero en el E195-E2. Noticia de principios de diciembre."
+            }
+          }
         },
         {
           "titre": "Séisme meurtrier dans le nord-ouest de la Chine",
@@ -518,7 +826,21 @@
           ],
           "pays": [
             "CN"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "زلزال مميت في شمال غرب الصين",
+              "resume": "تفيد وسيلة إعلام أمريكية بمقتل 62 شخصًا على الأقل وإصابة أكثر من 150 بعد زلزال قوي يوم الاثنين في منطقة ريفية. لم أجد بعد مصدرًا ثانيًا مستقلًا لهذه الحصيلة."
+            },
+            "en": {
+              "titre": "Deadly earthquake in northwest China",
+              "resume": "A US outlet reports at least 62 dead and more than 150 injured after a strong earthquake Monday in a rural area. I have not yet found a second independent source for this toll."
+            },
+            "es": {
+              "titre": "Sismo mortal en el noroeste de China",
+              "resume": "Un medio estadounidense informa de al menos 62 muertos y más de 150 heridos tras un fuerte sismo el lunes en una zona rural. Aún no encontré una segunda fuente independiente para este balance."
+            }
+          }
         },
         {
           "titre": "Décès annoncé du chef autochtone Raoni",
@@ -540,9 +862,34 @@
           ],
           "pays": [
             "BR"
-          ]
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "إعلان وفاة الزعيم الأصلي راوني",
+              "resume": "أعلنت وسيلة إعلام وفاة الزعيم راوني ميتوكتيري، أحد أبرز المدافعين عن الأمازون. كان يتلقى رعاية تلطيفية بسبب السرطان منذ سبتمبر، لكن لا يوجد بعد تأكيد من وكالة أنباء أو من عائلته."
+            },
+            "en": {
+              "titre": "Reported death of Indigenous leader Raoni",
+              "resume": "One outlet reports the death of Chief Raoni Metuktire, a leading defender of the Amazon. He had been in palliative care for cancer since September, but there is no confirmation yet from a news agency or his family."
+            },
+            "es": {
+              "titre": "Anuncian la muerte del líder indígena Raoni",
+              "resume": "Un medio anuncia la muerte del cacique Raoni Metuktire, gran defensor de la Amazonía. Recibía cuidados paliativos por un cáncer desde septiembre, pero aún no hay confirmación de una agencia ni de su familia."
+            }
+          }
         }
-      ]
+      ],
+      "traductions": {
+        "ar": {
+          "intro": "العدد الأول. استعمل ⚙️ لاختيار مواضيعك وبلدانك."
+        },
+        "en": {
+          "intro": "First edition. Use ⚙️ to choose your topics and countries."
+        },
+        "es": {
+          "intro": "Primera edición. Usa ⚙️ para elegir tus temas y países."
+        }
+      }
     }
   ]
 }

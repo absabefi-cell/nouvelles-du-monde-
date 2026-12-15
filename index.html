@@ -94,125 +94,255 @@
   .etoile.on { opacity: 1; filter: none; }
   .favoris button.actif { background: var(--accent); border-color: var(--accent); color: #fff; }
   #barre-favoris:empty { display: none; }
+  .langues { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; padding: 8px 12px; background: var(--carte); border-bottom: 1px solid var(--ligne); }
+  .langues button { border: 1px solid var(--ligne); background: var(--bg); color: var(--texte); border-radius: 999px; padding: 5px 12px; font-size: 14px; cursor: pointer; }
+  .langues button.actif { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  [dir="rtl"] body { font-family: system-ui, "Segoe UI", Tahoma, "Noto Naskh Arabic", sans-serif; }
 </style>
 </head>
 <body>
+<div class="langues" id="langues">
+  <button data-lang="fr">Français</button>
+  <button data-lang="ar">العربية</button>
+  <button data-lang="en">English</button>
+  <button data-lang="es">Español</button>
+</div>
 <header>
   <div class="titre-ligne">
-    <h1>Nouvelles du monde</h1>
-    <button class="btn" id="ouvrir-params">⚙️ Paramètres</button>
+    <h1 data-t="titre"></h1>
+    <button class="btn" id="ouvrir-params" data-t="parametres"></button>
   </div>
-  <div class="sous">Infos vérifiées, mises à jour chaque matin à 9 h (heure du Maroc). 7 jours d'historique.</div>
-  <button class="btn plein" id="installer">📲 Installer l'app</button>
+  <div class="sous" data-t="sous_titre"></div>
+  <button class="btn plein" id="installer" data-t="installer"></button>
 </header>
 <nav>
   <div class="barre" id="jours"></div>
   <div class="barre vues favoris" id="barre-favoris"></div>
   <div class="barre vues" id="vues">
-    <button data-vue="sujet">📂 Par sujet</button>
-    <button data-vue="pays">🌍 Par pays</button>
+    <button data-vue="sujet" data-t="par_sujet"></button>
+    <button data-vue="pays" data-t="par_pays"></button>
   </div>
 </nav>
-<main id="contenu"><p class="vide">Chargement…</p></main>
+<main id="contenu"><p class="vide">…</p></main>
 <footer>
-  <p><b>Légende :</b> <span style="color:var(--ok)">Confirmé</span> = au moins deux sources fiables et indépendantes.
-  <span style="color:var(--attention)">Une seule source</span> = média fiable, pas encore recoupé.
-  <span style="color:var(--accent)">Pas encore confirmé</span> = info qui circule, prudence.</p>
-  <p>📰 = article de la source. ▶️ = vidéo sur ce sujet chez le média. 🔎 = recherche pour aller plus loin (les résultats viennent de Google Actualités ou YouTube, vérifie toujours le média).</p>
+  <p data-t="legende1"></p>
+  <p data-t="legende2"></p>
 </footer>
 
-<div id="params" role="dialog" aria-label="Paramètres">
+<div id="params" role="dialog">
   <div class="params-haut">
-    <h2>⚙️ Paramètres</h2>
-    <button class="btn" id="fermer-params">Fermer</button>
+    <h2 data-t="parametres"></h2>
+    <button class="btn" id="fermer-params" data-t="fermer"></button>
   </div>
   <div class="params-corps">
-    <h3>Types d'information</h3>
-    <div class="rapides"><button class="btn" id="cat-tout">Tout cocher</button><button class="btn" id="cat-rien">Tout décocher</button></div>
+    <h3 data-t="types_info"></h3>
+    <div class="rapides"><button class="btn" id="cat-tout" data-t="tout_cocher"></button><button class="btn" id="cat-rien" data-t="tout_decocher"></button></div>
     <div class="puces" id="liste-cat"></div>
 
-    <h3>Pays</h3>
-    <p class="aide">Coche les pays qui t'intéressent. Si aucun pays n'est coché, tu vois tout.<br>
-    Touche l'étoile ⭐ pour mettre un pays dans tes favoris (10 maximum) : il apparaît en raccourci en haut de la page.</p>
+    <h3 data-t="pays"></h3>
+    <p class="aide" data-t="aide_pays"></p>
     <p class="aide" id="compte-favoris"></p>
     <div class="puces" style="margin-bottom:10px">
-      <label><input type="checkbox" id="pays-monde"> 🌍 International</label>
+      <label><input type="checkbox" id="pays-monde"> <span data-t="international_icone"></span></label>
     </div>
-    <div class="rapides"><button class="btn" id="pays-rien">Décocher tous les pays</button></div>
-    <input id="recherche-pays" type="search" placeholder="Chercher un pays (ex. Maroc)">
+    <div class="rapides"><button class="btn" id="pays-rien" data-t="decocher_pays"></button></div>
+    <input id="recherche-pays" type="search">
     <div class="liste-pays" id="liste-pays"></div>
   </div>
   <div class="params-bas">
-    <button class="btn" id="annuler-params">Annuler</button>
-    <button class="btn plein" id="enregistrer-params">Enregistrer</button>
+    <button class="btn" id="annuler-params" data-t="annuler"></button>
+    <button class="btn plein" id="enregistrer-params" data-t="enregistrer"></button>
   </div>
 </div>
 
 <script>
+/* ---------- Langues ---------- */
+const LANGUES = ["fr", "ar", "en", "es"];
+const LOCALES = { fr: "fr-CA", ar: "ar-MA", en: "en-CA", es: "es" };
+const T = {
+  fr: {
+    titre: "Nouvelles du monde", parametres: "⚙️ Paramètres", installer: "📲 Installer l'app",
+    sous_titre: "Infos vérifiées, mises à jour chaque matin à 9 h (heure du Maroc). 7 jours d'historique.",
+    par_sujet: "📂 Par sujet", par_pays: "🌍 Par pays", aujourdhui: "Aujourd'hui", tout: "⭐ Tout",
+    legende1: "Confirmé = au moins deux sources fiables et indépendantes. Une seule source = média fiable, pas encore recoupé. Pas encore confirmé = info qui circule, prudence.",
+    legende2: "📰 = article de la source. ▶️ = vidéo sur ce sujet chez le média. 🔎 = recherche pour aller plus loin (Google Actualités ou YouTube, vérifie toujours le média).",
+    fermer: "Fermer", types_info: "Types d'information", tout_cocher: "Tout cocher", tout_decocher: "Tout décocher",
+    pays: "Pays", aide_pays: "Coche les pays qui t'intéressent. Si aucun pays n'est coché, tu vois tout. Touche l'étoile ⭐ pour mettre un pays dans tes favoris (10 maximum) : il apparaît en raccourci en haut de la page.",
+    international: "International", international_icone: "🌍 International", decocher_pays: "Décocher tous les pays",
+    chercher_pays: "Chercher un pays (ex. Maroc)", aucun_pays: "Aucun pays trouvé.", annuler: "Annuler", enregistrer: "Enregistrer",
+    favoris_compte: "⭐ Favoris : {n} sur {max}", max_favoris: "Maximum {max} favoris. Enlève une étoile d'abord.",
+    une_categorie: "Coche au moins un type d'information.",
+    confirme: "✔ Confirmé", une_source: "Une seule source", non_confirme: "Pas encore confirmé",
+    articles: "Articles des sources", videos_plus: "Vidéos et plus d'infos", videos_sujet: "🔎 Vidéos sur ce sujet",
+    autres_articles: "🔎 Autres articles", approfondir: "Pour approfondir : {nom}", toutes_nouvelles: "🔎 Toutes les nouvelles",
+    videos_actu: "▶️ Vidéos d'actualité", mot_actu: "actualité", rien_pays: "Rien de nouveau aujourd'hui pour ce pays dans tes sujets.",
+    rien_filtre: "Aucune nouvelle ne correspond à tes paramètres pour cette journée.", aucune: "Aucune nouvelle pour l'instant.",
+    erreur: "Impossible de charger les nouvelles pour le moment.",
+    compte: "{nb} nouvelle(s) sur {total} · {cats} sujet(s) · {pays}", tous_pays: "tous les pays", n_pays: "{n} pays",
+    plus_intl: " + international", modifier: "Modifier", traduit: "Traduction automatique de l'article original en français."
+  },
+  ar: {
+    titre: "أخبار العالم", parametres: "⚙️ الإعدادات", installer: "📲 تثبيت التطبيق",
+    sous_titre: "أخبار موثّقة، تُحدّث كل صباح على الساعة 9 (بتوقيت المغرب). أرشيف 7 أيام.",
+    par_sujet: "📂 حسب الموضوع", par_pays: "🌍 حسب البلد", aujourdhui: "اليوم", tout: "⭐ الكل",
+    legende1: "مؤكَّد = مصدران موثوقان ومستقلان على الأقل. مصدر واحد = وسيلة إعلام موثوقة لم يتم التحقق منها بعد بمصدر آخر. غير مؤكَّد بعد = خبر متداول، الحذر واجب.",
+    legende2: "📰 = مقال المصدر. ▶️ = فيديو عن هذا الموضوع لدى وسيلة الإعلام. 🔎 = بحث للتعمق (أخبار Google أو YouTube، تحقق دائمًا من المصدر).",
+    fermer: "إغلاق", types_info: "أنواع الأخبار", tout_cocher: "تحديد الكل", tout_decocher: "إلغاء الكل",
+    pays: "البلدان", aide_pays: "حدّد البلدان التي تهمك. إذا لم تحدد أي بلد، ترى كل شيء. المس النجمة ⭐ لإضافة بلد إلى المفضلة (10 كحد أقصى): يظهر كاختصار في أعلى الصفحة.",
+    international: "دولي", international_icone: "🌍 دولي", decocher_pays: "إلغاء تحديد كل البلدان",
+    chercher_pays: "ابحث عن بلد (مثال: المغرب)", aucun_pays: "لم يتم العثور على أي بلد.", annuler: "إلغاء", enregistrer: "حفظ",
+    favoris_compte: "⭐ المفضلة: {n} من {max}", max_favoris: "الحد الأقصى {max} مفضلات. أزل نجمة أولًا.",
+    une_categorie: "حدّد نوعًا واحدًا على الأقل.",
+    confirme: "✔ مؤكَّد", une_source: "مصدر واحد", non_confirme: "غير مؤكَّد بعد",
+    articles: "مقالات المصادر", videos_plus: "فيديوهات ومعلومات إضافية", videos_sujet: "🔎 فيديوهات عن الموضوع",
+    autres_articles: "🔎 مقالات أخرى", approfondir: "للتعمق: {nom}", toutes_nouvelles: "🔎 كل الأخبار",
+    videos_actu: "▶️ فيديوهات إخبارية", mot_actu: "أخبار", rien_pays: "لا جديد اليوم لهذا البلد في مواضيعك.",
+    rien_filtre: "لا توجد أخبار تطابق إعداداتك لهذا اليوم.", aucune: "لا توجد أخبار حاليًا.",
+    erreur: "تعذّر تحميل الأخبار حاليًا.",
+    compte: "{nb} خبر من {total} · {cats} موضوع · {pays}", tous_pays: "كل البلدان", n_pays: "{n} بلد",
+    plus_intl: " + دولي", modifier: "تعديل", traduit: "ترجمة آلية للمقال الأصلي بالفرنسية."
+  },
+  en: {
+    titre: "World News", parametres: "⚙️ Settings", installer: "📲 Install the app",
+    sous_titre: "Verified news, updated every morning at 9 a.m. (Morocco time). 7 days of history.",
+    par_sujet: "📂 By topic", par_pays: "🌍 By country", aujourdhui: "Today", tout: "⭐ All",
+    legende1: "Confirmed = at least two reliable, independent sources. Single source = reliable outlet, not yet cross-checked. Not yet confirmed = circulating report, be careful.",
+    legende2: "📰 = source article. ▶️ = video on this story from the outlet. 🔎 = search to dig deeper (Google News or YouTube, always check the outlet).",
+    fermer: "Close", types_info: "Types of news", tout_cocher: "Select all", tout_decocher: "Clear all",
+    pays: "Countries", aide_pays: "Check the countries you care about. If none is checked, you see everything. Tap the star ⭐ to add a country to your favorites (10 max): it shows up as a shortcut at the top.",
+    international: "International", international_icone: "🌍 International", decocher_pays: "Uncheck all countries",
+    chercher_pays: "Search a country (e.g. Morocco)", aucun_pays: "No country found.", annuler: "Cancel", enregistrer: "Save",
+    favoris_compte: "⭐ Favorites: {n} of {max}", max_favoris: "Maximum {max} favorites. Remove a star first.",
+    une_categorie: "Check at least one type of news.",
+    confirme: "✔ Confirmed", une_source: "Single source", non_confirme: "Not yet confirmed",
+    articles: "Source articles", videos_plus: "Videos and more", videos_sujet: "🔎 Videos on this story",
+    autres_articles: "🔎 More articles", approfondir: "Dig deeper: {nom}", toutes_nouvelles: "🔎 All news",
+    videos_actu: "▶️ News videos", mot_actu: "news", rien_pays: "Nothing new today for this country in your topics.",
+    rien_filtre: "No news matches your settings for this day.", aucune: "No news yet.",
+    erreur: "Could not load the news right now.",
+    compte: "{nb} of {total} stories · {cats} topic(s) · {pays}", tous_pays: "all countries", n_pays: "{n} countries",
+    plus_intl: " + international", modifier: "Edit", traduit: "Machine translation of the original French summary."
+  },
+  es: {
+    titre: "Noticias del mundo", parametres: "⚙️ Ajustes", installer: "📲 Instalar la app",
+    sous_titre: "Noticias verificadas, actualizadas cada mañana a las 9 h (hora de Marruecos). 7 días de historial.",
+    par_sujet: "📂 Por tema", par_pays: "🌍 Por país", aujourdhui: "Hoy", tout: "⭐ Todo",
+    legende1: "Confirmado = al menos dos fuentes fiables e independientes. Una sola fuente = medio fiable, aún sin contrastar. Sin confirmar = información que circula, con prudencia.",
+    legende2: "📰 = artículo de la fuente. ▶️ = video sobre este tema en el medio. 🔎 = búsqueda para profundizar (Google Noticias o YouTube, verifica siempre el medio).",
+    fermer: "Cerrar", types_info: "Tipos de noticias", tout_cocher: "Marcar todo", tout_decocher: "Desmarcar todo",
+    pays: "Países", aide_pays: "Marca los países que te interesan. Si no marcas ninguno, ves todo. Toca la estrella ⭐ para añadir un país a tus favoritos (máximo 10): aparece como atajo arriba.",
+    international: "Internacional", international_icone: "🌍 Internacional", decocher_pays: "Desmarcar todos los países",
+    chercher_pays: "Buscar un país (ej. Marruecos)", aucun_pays: "No se encontró ningún país.", annuler: "Cancelar", enregistrer: "Guardar",
+    favoris_compte: "⭐ Favoritos: {n} de {max}", max_favoris: "Máximo {max} favoritos. Quita una estrella primero.",
+    une_categorie: "Marca al menos un tipo de noticia.",
+    confirme: "✔ Confirmado", une_source: "Una sola fuente", non_confirme: "Sin confirmar",
+    articles: "Artículos de las fuentes", videos_plus: "Videos y más información", videos_sujet: "🔎 Videos sobre este tema",
+    autres_articles: "🔎 Otros artículos", approfondir: "Para profundizar: {nom}", toutes_nouvelles: "🔎 Todas las noticias",
+    videos_actu: "▶️ Videos de actualidad", mot_actu: "noticias", rien_pays: "Nada nuevo hoy para este país en tus temas.",
+    rien_filtre: "Ninguna noticia coincide con tus ajustes para este día.", aucune: "Aún no hay noticias.",
+    erreur: "No se pudieron cargar las noticias por ahora.",
+    compte: "{nb} de {total} noticias · {cats} tema(s) · {pays}", tous_pays: "todos los países", n_pays: "{n} países",
+    plus_intl: " + internacional", modifier: "Editar", traduit: "Traducción automática del resumen original en francés."
+  }
+};
 const CATEGORIES = [
-  ["politique", "🏛️ Politique"],
-  ["guerres", "⚔️ Guerres et conflits"],
-  ["economie", "💰 Économie"],
-  ["finance", "📈 Finance et bourse"],
-  ["innovation", "💡 Innovation et techno"],
-  ["creation", "🎨 Création et culture"],
-  ["films", "🎬 Films et séries"],
-  ["musique", "🎤 Musique et chanteurs"],
-  ["people", "🌟 People et célébrités"],
-  ["jeux_video", "🎮 Jeux vidéo"],
-  ["tendances", "📱 Tendances et réseaux sociaux"],
-  ["incidents", "🚨 Incidents et catastrophes"],
-  ["science_sante", "🔬 Science et santé"],
-  ["environnement", "🌱 Environnement"],
-  ["football", "⚽ Football"],
-  ["sport", "🏅 Autres sports"],
-  ["aviation", "✈️ Aviation"]
+  ["politique", "🏛️", { fr: "Politique", ar: "سياسة", en: "Politics", es: "Política" }],
+  ["guerres", "⚔️", { fr: "Guerres et conflits", ar: "حروب ونزاعات", en: "Wars and conflicts", es: "Guerras y conflictos" }],
+  ["economie", "💰", { fr: "Économie", ar: "اقتصاد", en: "Economy", es: "Economía" }],
+  ["finance", "📈", { fr: "Finance et bourse", ar: "مال وبورصة", en: "Finance and markets", es: "Finanzas y bolsa" }],
+  ["innovation", "💡", { fr: "Innovation et techno", ar: "ابتكار وتكنولوجيا", en: "Innovation and tech", es: "Innovación y tecnología" }],
+  ["creation", "🎨", { fr: "Création et culture", ar: "إبداع وثقافة", en: "Arts and culture", es: "Creación y cultura" }],
+  ["films", "🎬", { fr: "Films et séries", ar: "أفلام ومسلسلات", en: "Movies and series", es: "Cine y series" }],
+  ["musique", "🎤", { fr: "Musique et chanteurs", ar: "موسيقى ومطربون", en: "Music and singers", es: "Música y cantantes" }],
+  ["people", "🌟", { fr: "People et célébrités", ar: "مشاهير", en: "Celebrities", es: "Famosos" }],
+  ["jeux_video", "🎮", { fr: "Jeux vidéo", ar: "ألعاب فيديو", en: "Video games", es: "Videojuegos" }],
+  ["tendances", "📱", { fr: "Tendances et réseaux sociaux", ar: "ترندات ومواقع التواصل", en: "Trends and social media", es: "Tendencias y redes sociales" }],
+  ["incidents", "🚨", { fr: "Incidents et catastrophes", ar: "حوادث وكوارث", en: "Incidents and disasters", es: "Sucesos y catástrofes" }],
+  ["science_sante", "🔬", { fr: "Science et santé", ar: "علوم وصحة", en: "Science and health", es: "Ciencia y salud" }],
+  ["environnement", "🌱", { fr: "Environnement", ar: "بيئة", en: "Environment", es: "Medio ambiente" }],
+  ["football", "⚽", { fr: "Football", ar: "كرة القدم", en: "Football (soccer)", es: "Fútbol" }],
+  ["sport", "🏅", { fr: "Autres sports", ar: "رياضات أخرى", en: "Other sports", es: "Otros deportes" }],
+  ["aviation", "✈️", { fr: "Aviation", ar: "طيران", en: "Aviation", es: "Aviación" }]
 ];
-const NOM_CAT = Object.fromEntries(CATEGORIES);
+const CLES_CAT = CATEGORIES.map(c => c[0]);
 const ANCIENNES = ["politique","guerres","economie","innovation","creation","films","incidents","science_sante","environnement","sport","aviation"];
-const NOMS_STATUT = { confirme: "✔ Confirmé", une_source: "Une seule source", non_confirme: "Pas encore confirmé" };
 const CLE = "nouvelles-params-v1";
-
-let PAYS = [], NOM_PAYS = {}, LIENS = { monde: [], pays: {}, categories: {} }, JOURS = [];
-let jourActif = 0, vue = "sujet", focus = null;
 const MAX_FAVORIS = 10;
+
+let PAYS = [], NOM_PAYS_FR = {}, LIENS = { monde: [], pays: {}, categories: {} }, JOURS = [];
+let jourActif = 0, vue = "sujet", focus = null, brouillon = null;
 let params = lireParams();
 ecrireParams();
 
 function lireParams() {
-  try {
-    const p = JSON.parse(localStorage.getItem(CLE));
-    if (p && Array.isArray(p.categories) && Array.isArray(p.pays)) {
-      if (!Array.isArray(p.favoris)) p.favoris = [];
-      const connues = Array.isArray(p.connues) ? p.connues : ANCIENNES;
-      for (const [c] of CATEGORIES) if (!connues.includes(c) && !p.categories.includes(c)) p.categories.push(c);
-      p.connues = CATEGORIES.map(c => c[0]);
-      return p;
-    }
-  } catch (e) {}
-  return { categories: CATEGORIES.map(c => c[0]), pays: [], monde: true, vue: "sujet", favoris: [], connues: CATEGORIES.map(c => c[0]) };
+  let p = null;
+  try { p = JSON.parse(localStorage.getItem(CLE)); } catch (e) {}
+  if (!(p && Array.isArray(p.categories) && Array.isArray(p.pays))) {
+    p = { categories: [...CLES_CAT], pays: [], monde: true, vue: "sujet", favoris: [], connues: [...CLES_CAT] };
+  }
+  if (!Array.isArray(p.favoris)) p.favoris = [];
+  const connues = Array.isArray(p.connues) ? p.connues : ANCIENNES;
+  for (const c of CLES_CAT) if (!connues.includes(c) && !p.categories.includes(c)) p.categories.push(c);
+  p.connues = [...CLES_CAT];
+  if (!LANGUES.includes(p.langue)) {
+    const nav = (navigator.language || "fr").slice(0, 2);
+    p.langue = LANGUES.includes(nav) ? nav : "fr";
+  }
+  return p;
 }
 function ecrireParams() { try { localStorage.setItem(CLE, JSON.stringify(params)); } catch (e) {} }
 
-function esc(t) { const s = document.createElement("span"); s.textContent = t == null ? "" : String(t); return s.innerHTML; }
+/* ---------- Outils ---------- */
+const L = () => params.langue;
+function t(cle, vars) {
+  let s = (T[L()] && T[L()][cle]) || T.fr[cle] || cle;
+  for (const k in (vars || {})) s = s.split("{" + k + "}").join(vars[k]);
+  return s;
+}
+function nomCat(cle) { const c = CATEGORIES.find(c => c[0] === cle); return c ? c[1] + " " + (c[2][L()] || c[2].fr) : cle; }
+let noms = null;
+function nomPays(code) {
+  if (code === "MONDE") return t("international");
+  if (L() === "fr") return NOM_PAYS_FR[code] || code;
+  try { if (!noms || noms.l !== L()) noms = { l: L(), dn: new Intl.DisplayNames([LOCALES[L()]], { type: "region" }) }; return noms.dn.of(code) || code; }
+  catch (e) { return NOM_PAYS_FR[code] || code; }
+}
+function esc(x) { const s = document.createElement("span"); s.textContent = x == null ? "" : String(x); return s.innerHTML; }
 function lienSur(url) { try { const u = new URL(url); return /^https?:$/.test(u.protocol) ? u.href : null; } catch (e) { return null; } }
 function drapeau(code) {
   if (code === "MONDE") return "🌍";
   return /^[A-Z]{2}$/.test(code) ? String.fromCodePoint(...[...code].map(c => 0x1F1E6 + c.charCodeAt(0) - 65)) : "";
 }
-function nomPays(code) { return code === "MONDE" ? "International" : (NOM_PAYS[code] || code); }
 function dateLisible(iso) {
-  return new Date(iso + "T12:00:00").toLocaleDateString("fr-CA", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  return new Date(iso + "T12:00:00").toLocaleDateString(LOCALES[L()], { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 }
-function rechercheActu(q) { return "https://news.google.com/search?q=" + encodeURIComponent(q) + "&hl=fr&gl=CA&ceid=CA:fr"; }
+function hl() { return { fr: "hl=fr&gl=CA&ceid=CA:fr", ar: "hl=ar&gl=MA&ceid=MA:ar", en: "hl=en-CA&gl=CA&ceid=CA:en", es: "hl=es-419&gl=US&ceid=US:es-419" }[L()]; }
+function rechercheActu(q) { return "https://news.google.com/search?q=" + encodeURIComponent(q) + "&" + hl(); }
 function rechercheVideo(q) { return "https://www.youtube.com/results?search_query=" + encodeURIComponent(q); }
-
 function lien(l, classe, icone) {
   const u = lienSur(l.url);
   return u ? `<a class="${classe}" href="${esc(u)}" target="_blank" rel="noopener">${icone} ${esc(l.nom)}</a>` : "";
 }
+function texte(it, champ) {
+  if (L() !== "fr") { const tr = (it.traductions || {})[L()]; if (tr && tr[champ]) return tr[champ]; }
+  return it[champ];
+}
 
-/* Filtrage */
+/* ---------- Langue ---------- */
+function appliquerLangue() {
+  document.documentElement.lang = L();
+  document.documentElement.dir = L() === "ar" ? "rtl" : "ltr";
+  document.title = t("titre");
+  document.querySelectorAll("[data-t]").forEach(el => el.textContent = t(el.dataset.t));
+  document.getElementById("recherche-pays").placeholder = t("chercher_pays");
+  document.querySelectorAll("#langues button").forEach(b => b.classList.toggle("actif", b.dataset.lang === L()));
+}
+document.querySelectorAll("#langues button").forEach(b => b.onclick = () => {
+  params.langue = b.dataset.lang; ecrireParams(); appliquerLangue();
+  if (JOURS.length) { construireBarres(); construireFavoris(); majBarres(); rendre(); }
+});
+
+/* ---------- Filtrage ---------- */
 function passeFiltre(it) {
   if (!it.categories.some(c => params.categories.includes(c))) return false;
   if (!params.pays.length) return true;
@@ -220,113 +350,103 @@ function passeFiltre(it) {
   return it.pays.some(p => params.pays.includes(p));
 }
 
-/* Rendu d'une nouvelle */
+/* ---------- Rendu ---------- */
 function rendreItem(it) {
-  const statut = NOMS_STATUT[it.statut] ? it.statut : "une_source";
-  let h = `<div class="item"><span class="badge ${statut}">${NOMS_STATUT[statut]}</span>`;
-  h += it.categories.map(c => `<span class="etiquette">${esc(NOM_CAT[c] || c)}</span>`).join(" · ");
-  h += `<h4>${esc(it.titre)}</h4>`;
+  const statut = ["confirme", "une_source", "non_confirme"].includes(it.statut) ? it.statut : "une_source";
+  const titre = texte(it, "titre");
+  let h = `<div class="item"><span class="badge ${statut}">${esc(t(statut))}</span>`;
+  h += it.categories.map(c => `<span class="etiquette">${esc(nomCat(c))}</span>`).join(" · ");
+  h += `<h4>${esc(titre)}</h4>`;
   h += `<div class="meta">${it.pays.map(p => drapeau(p) + " " + esc(nomPays(p))).join("  ")}</div>`;
-  h += `<p>${esc(it.resume)}</p>`;
+  h += `<p>${esc(texte(it, "resume"))}</p>`;
   const sources = (it.sources || []).map(s => lien(s, "", "📰")).join("");
-  if (sources) h += `<div class="bloc-titre">Articles des sources</div><div class="liens">${sources}</div>`;
+  if (sources) h += `<div class="bloc-titre">${esc(t("articles"))}</div><div class="liens">${sources}</div>`;
   const videos = (it.videos || []).map(v => lien(v, "video", "▶️")).join("");
-  h += `<div class="bloc-titre">Vidéos et plus d'infos</div><div class="liens">${videos}`;
-  h += `<a class="cherche" href="${esc(rechercheVideo(it.titre))}" target="_blank" rel="noopener">🔎 Vidéos sur ce sujet</a>`;
-  h += `<a class="cherche" href="${esc(rechercheActu(it.titre))}" target="_blank" rel="noopener">🔎 Autres articles</a></div>`;
+  h += `<div class="bloc-titre">${esc(t("videos_plus"))}</div><div class="liens">${videos}`;
+  h += `<a class="cherche" href="${esc(rechercheVideo(titre))}" target="_blank" rel="noopener">${esc(t("videos_sujet"))}</a>`;
+  h += `<a class="cherche" href="${esc(rechercheActu(titre))}" target="_blank" rel="noopener">${esc(t("autres_articles"))}</a></div>`;
   return h + `</div>`;
 }
-
-/* Bloc « Pour approfondir » d'un pays */
 function rendreApprofondir(code) {
   const nom = nomPays(code);
   const officiels = code === "MONDE" ? LIENS.monde : (LIENS.pays[code] || []);
-  let h = `<div class="approfondir"><div class="bloc-titre">Pour approfondir : ${esc(nom)}</div><div class="liens">`;
+  let h = `<div class="approfondir"><div class="bloc-titre">${esc(t("approfondir", { nom }))}</div><div class="liens">`;
   h += officiels.map(l => lien(l, "", "🏛️")).join("");
-  const q = code === "MONDE" ? "actualité internationale" : nom + " actualité";
-  h += `<a class="cherche" href="${esc(rechercheActu(code === "MONDE" ? "monde" : nom))}" target="_blank" rel="noopener">🔎 Toutes les nouvelles</a>`;
-  h += `<a class="cherche video" href="${esc(rechercheVideo(q))}" target="_blank" rel="noopener">▶️ Vidéos d'actualité</a>`;
+  h += `<a class="cherche" href="${esc(rechercheActu(code === "MONDE" ? t("international") : nom))}" target="_blank" rel="noopener">${esc(t("toutes_nouvelles"))}</a>`;
+  h += `<a class="cherche video" href="${esc(rechercheVideo(nom + " " + t("mot_actu")))}" target="_blank" rel="noopener">${esc(t("videos_actu"))}</a>`;
   return h + `</div></div>`;
 }
-
 function enTete(jour, nb, total) {
   let h = `<h2>${esc(dateLisible(jour.date))}</h2>`;
-  if (jour.intro) h += `<p class="vide" style="margin:0">${esc(jour.intro)}</p>`;
-  const nbPays = params.pays.length ? `${params.pays.length} pays` + (params.monde ? " + international" : "") : "tous les pays";
-  h += `<p class="filtres">${nb} nouvelle${nb > 1 ? "s" : ""} sur ${total} · ${params.categories.length} sujet${params.categories.length > 1 ? "s" : ""} · ${nbPays} · <a id="lien-modifier">Modifier</a></p>`;
+  const intro = L() !== "fr" ? ((jour.traductions || {})[L()] || {}).intro || jour.intro : jour.intro;
+  if (intro) h += `<p class="vide" style="margin:0">${esc(intro)}</p>`;
+  const p = params.pays.length ? t("n_pays", { n: params.pays.length }) + (params.monde ? t("plus_intl") : "") : t("tous_pays");
+  h += `<p class="filtres">${esc(t("compte", { nb, total, cats: params.categories.length, pays: p }))} · <a id="lien-modifier">${esc(t("modifier"))}</a></p>`;
   return h;
 }
-
 function rendre() {
   const contenu = document.getElementById("contenu");
-  if (!JOURS.length) { contenu.innerHTML = '<p class="vide">Aucune nouvelle pour l’instant.</p>'; return; }
+  if (!JOURS.length) { contenu.innerHTML = `<p class="vide">${esc(t("aucune"))}</p>`; return; }
   const jour = JOURS[jourActif];
   if (focus) {
     const liste = (jour.items || []).filter(it => it.pays.includes(focus) && it.categories.some(c => params.categories.includes(c)));
     let h = `<h2>${esc(dateLisible(jour.date))}</h2><div class="pays-titre">⭐ ${drapeau(focus)} ${esc(nomPays(focus))}</div>`;
-    h += liste.length ? liste.map(rendreItem).join("") : `<p class="vide">Rien de nouveau aujourd'hui pour ce pays dans tes sujets.</p>`;
-    h += rendreApprofondir(focus);
-    contenu.innerHTML = h;
+    h += liste.length ? liste.map(rendreItem).join("") : `<p class="vide">${esc(t("rien_pays"))}</p>`;
+    contenu.innerHTML = h + rendreApprofondir(focus);
     return;
   }
   const items = (jour.items || []).filter(passeFiltre);
   let h = enTete(jour, items.length, (jour.items || []).length);
-
   if (vue === "sujet") {
-    for (const [cle, nom] of CATEGORIES) {
+    for (const cle of CLES_CAT) {
       const liste = items.filter(it => it.categories[0] === cle);
       if (!liste.length) continue;
-      h += `<h3>${esc(nom)}</h3>` + liste.map(rendreItem).join("");
+      h += `<h3>${esc(nomCat(cle))}</h3>` + liste.map(rendreItem).join("");
       const lc = (LIENS.categories || {})[cle] || [];
-      if (lc.length) h += `<div class="approfondir"><div class="bloc-titre">Pour approfondir : ${esc(nom)}</div><div class="liens">${lc.map(l => lien(l, "", "🏛️")).join("")}</div></div>`;
+      if (lc.length) h += `<div class="approfondir"><div class="bloc-titre">${esc(t("approfondir", { nom: nomCat(cle) }))}</div><div class="liens">${lc.map(l => lien(l, "", "🏛️")).join("")}</div></div>`;
     }
   } else {
     let codes = params.pays.length ? [...params.pays] : [...new Set(items.flatMap(it => it.pays))].filter(c => c !== "MONDE");
-    codes.sort((a, b) => nomPays(a).localeCompare(nomPays(b), "fr"));
+    codes.sort((a, b) => nomPays(a).localeCompare(nomPays(b), LOCALES[L()]));
     if (params.monde || !params.pays.length) codes.unshift("MONDE");
     for (const code of codes) {
       const liste = items.filter(it => it.pays.includes(code));
       h += `<div class="pays-titre">${drapeau(code)} ${esc(nomPays(code))}</div>`;
-      h += liste.length ? liste.map(rendreItem).join("") : `<p class="vide">Rien de nouveau aujourd'hui pour ce pays dans tes sujets.</p>`;
+      h += liste.length ? liste.map(rendreItem).join("") : `<p class="vide">${esc(t("rien_pays"))}</p>`;
       h += rendreApprofondir(code);
     }
   }
-  if (!items.length) h += `<p class="vide">Aucune nouvelle ne correspond à tes paramètres pour cette journée.</p>`;
+  if (!items.length) h += `<p class="vide">${esc(t("rien_filtre"))}</p>`;
   contenu.innerHTML = h;
   document.getElementById("lien-modifier").onclick = ouvrirParams;
 }
 
-/* Barres jours et vues */
+/* ---------- Barres ---------- */
 function construireBarres() {
   const barre = document.getElementById("jours");
   barre.innerHTML = "";
   JOURS.forEach((j, i) => {
     const b = document.createElement("button");
-    b.textContent = i === 0 ? "Aujourd'hui" : new Date(j.date + "T12:00:00").toLocaleDateString("fr-CA", { weekday: "short", day: "numeric", month: "short" });
+    b.textContent = i === 0 ? t("aujourdhui") : new Date(j.date + "T12:00:00").toLocaleDateString(LOCALES[L()], { weekday: "short", day: "numeric", month: "short" });
     b.onclick = () => { jourActif = i; majBarres(); rendre(); window.scrollTo({ top: 0 }); };
     barre.appendChild(b);
   });
   document.querySelectorAll("#vues button").forEach(b => b.onclick = () => {
     vue = b.dataset.vue; focus = null; params.vue = vue; ecrireParams(); majBarres(); rendre();
   });
-  majBarres();
 }
 function construireFavoris() {
   const barre = document.getElementById("barre-favoris");
   barre.innerHTML = "";
   if (focus && !params.favoris.includes(focus)) focus = null;
   if (!params.favoris.length) return;
-  const tous = document.createElement("button");
-  tous.textContent = "⭐ Tout"; tous.dataset.code = "";
-  barre.appendChild(tous);
-  for (const code of params.favoris) {
+  for (const code of ["", ...params.favoris]) {
     const b = document.createElement("button");
-    b.textContent = drapeau(code) + " " + nomPays(code); b.dataset.code = code;
+    b.textContent = code ? drapeau(code) + " " + nomPays(code) : t("tout");
+    b.dataset.code = code;
+    b.onclick = () => { focus = code || null; majBarres(); rendre(); window.scrollTo({ top: 0 }); };
     barre.appendChild(b);
   }
-  barre.querySelectorAll("button").forEach(b => b.onclick = () => {
-    focus = b.dataset.code || null; majBarres(); rendre(); window.scrollTo({ top: 0 });
-  });
 }
 function majBarres() {
   document.querySelectorAll("#barre-favoris button").forEach(b => b.classList.toggle("actif", (b.dataset.code || null) === focus));
@@ -334,30 +454,30 @@ function majBarres() {
   document.querySelectorAll("#vues button").forEach(b => b.classList.toggle("actif", !focus && b.dataset.vue === vue));
 }
 
-/* Paramètres */
-let brouillon = null;
+/* ---------- Paramètres ---------- */
 function ouvrirParams() {
   brouillon = JSON.parse(JSON.stringify(params));
-  document.getElementById("liste-cat").innerHTML = CATEGORIES.map(([cle, nom]) =>
-    `<label><input type="checkbox" value="${cle}" ${brouillon.categories.includes(cle) ? "checked" : ""}> ${esc(nom)}</label>`).join("");
+  document.getElementById("liste-cat").innerHTML = CLES_CAT.map(cle =>
+    `<label><input type="checkbox" value="${cle}" ${brouillon.categories.includes(cle) ? "checked" : ""}> ${esc(nomCat(cle))}</label>`).join("");
   document.getElementById("pays-monde").checked = !!brouillon.monde;
   document.getElementById("recherche-pays").value = "";
   dessinerPays("");
   document.getElementById("params").classList.add("ouvert");
 }
+function sansAccents(x) { return x.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
 function dessinerPays(filtre) {
-  const f = filtre.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  const favs = brouillon.favoris.map(c => PAYS.find(p => p.code === c)).filter(Boolean);
-  const coches = PAYS.filter(p => brouillon.pays.includes(p.code) && !brouillon.favoris.includes(p.code));
-  const autres = PAYS.filter(p => !brouillon.pays.includes(p.code) && !brouillon.favoris.includes(p.code));
-  document.getElementById("compte-favoris").textContent = `⭐ Favoris : ${brouillon.favoris.length} sur ${MAX_FAVORIS}`;
-  const liste = [...favs, ...coches, ...autres].filter(p => !f || p.nom.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").includes(f));
+  const f = sansAccents(filtre.trim());
+  const ordre = PAYS.map(p => ({ code: p.code, nom: nomPays(p.code), fr: p.nom })).sort((a, b) => a.nom.localeCompare(b.nom, LOCALES[L()]));
+  const favs = brouillon.favoris.map(c => ordre.find(p => p.code === c)).filter(Boolean);
+  const coches = ordre.filter(p => brouillon.pays.includes(p.code) && !brouillon.favoris.includes(p.code));
+  const autres = ordre.filter(p => !brouillon.pays.includes(p.code) && !brouillon.favoris.includes(p.code));
+  document.getElementById("compte-favoris").textContent = t("favoris_compte", { n: brouillon.favoris.length, max: MAX_FAVORIS });
+  const liste = [...favs, ...coches, ...autres].filter(p => !f || sansAccents(p.nom).includes(f) || sansAccents(p.fr).includes(f));
   document.getElementById("liste-pays").innerHTML = liste.map(p =>
-    `<label><input type="checkbox" value="${p.code}" ${brouillon.pays.includes(p.code) ? "checked" : ""}> <span class="nom">${drapeau(p.code)} ${esc(p.nom)}</span><button type="button" class="etoile ${brouillon.favoris.includes(p.code) ? "on" : ""}" data-fav="${p.code}" aria-label="Favori">⭐</button></label>`).join("")
-    || '<p class="vide" style="padding:10px">Aucun pays trouvé.</p>';
+    `<label><input type="checkbox" value="${p.code}" ${brouillon.pays.includes(p.code) ? "checked" : ""}> <span class="nom">${drapeau(p.code)} ${esc(p.nom)}</span><button type="button" class="etoile ${brouillon.favoris.includes(p.code) ? "on" : ""}" data-fav="${p.code}" aria-label="⭐">⭐</button></label>`).join("")
+    || `<p class="vide" style="padding:10px">${esc(t("aucun_pays"))}</p>`;
 }
 function fermerParams() { document.getElementById("params").classList.remove("ouvert"); }
-
 document.getElementById("ouvrir-params").onclick = ouvrirParams;
 document.getElementById("fermer-params").onclick = fermerParams;
 document.getElementById("annuler-params").onclick = fermerParams;
@@ -370,7 +490,7 @@ document.getElementById("liste-pays").addEventListener("click", e => {
   if (!code) return;
   e.preventDefault();
   if (brouillon.favoris.includes(code)) brouillon.favoris = brouillon.favoris.filter(c => c !== code);
-  else if (brouillon.favoris.length >= MAX_FAVORIS) { alert(`Maximum ${MAX_FAVORIS} favoris. Enlève une étoile d'abord.`); return; }
+  else if (brouillon.favoris.length >= MAX_FAVORIS) { alert(t("max_favoris", { max: MAX_FAVORIS })); return; }
   else brouillon.favoris = [...brouillon.favoris, code];
   dessinerPays(document.getElementById("recherche-pays").value);
 });
@@ -380,34 +500,33 @@ document.getElementById("liste-pays").addEventListener("change", e => {
 });
 document.getElementById("pays-monde").onchange = e => { brouillon.monde = e.target.checked; };
 document.getElementById("recherche-pays").oninput = e => dessinerPays(e.target.value);
-document.getElementById("cat-tout").onclick = () => { brouillon.categories = CATEGORIES.map(c => c[0]); document.querySelectorAll("#liste-cat input").forEach(i => i.checked = true); };
+document.getElementById("cat-tout").onclick = () => { brouillon.categories = [...CLES_CAT]; document.querySelectorAll("#liste-cat input").forEach(i => i.checked = true); };
 document.getElementById("cat-rien").onclick = () => { brouillon.categories = []; document.querySelectorAll("#liste-cat input").forEach(i => i.checked = false); };
 document.getElementById("pays-rien").onclick = () => { brouillon.pays = []; dessinerPays(document.getElementById("recherche-pays").value); };
 document.getElementById("enregistrer-params").onclick = () => {
-  if (!brouillon.categories.length) { alert("Coche au moins un type d'information."); return; }
-  params = { ...brouillon, vue }; ecrireParams(); fermerParams(); construireFavoris(); majBarres(); rendre(); window.scrollTo({ top: 0 });
+  if (!brouillon.categories.length) { alert(t("une_categorie")); return; }
+  params = { ...brouillon, vue, langue: params.langue }; ecrireParams(); fermerParams();
+  construireFavoris(); majBarres(); rendre(); window.scrollTo({ top: 0 });
 };
 
-/* Démarrage */
+/* ---------- Démarrage ---------- */
 async function charger(url) { const r = await fetch(url + "?v=" + Date.now()); return r.json(); }
 async function demarrer() {
+  appliquerLangue();
   try {
     const [jours, pays, liens] = await Promise.all([charger("data/jours.json"), charger("data/pays.json"), charger("data/liens.json")]);
     JOURS = (jours.jours || []).slice().sort((a, b) => b.date.localeCompare(a.date));
-    PAYS = pays; NOM_PAYS = Object.fromEntries(pays.map(p => [p.code, p.nom])); LIENS = liens;
+    PAYS = pays; NOM_PAYS_FR = Object.fromEntries(pays.map(p => [p.code, p.nom])); LIENS = liens;
   } catch (e) {
-    document.getElementById("contenu").innerHTML = '<p class="vide">Impossible de charger les nouvelles pour le moment.</p>';
+    document.getElementById("contenu").innerHTML = `<p class="vide">${esc(t("erreur"))}</p>`;
     return;
   }
   vue = params.vue === "pays" ? "pays" : "sujet";
-  construireBarres();
-  construireFavoris();
-  majBarres();
-  rendre();
+  construireBarres(); construireFavoris(); majBarres(); rendre();
 }
 demarrer();
 
-/* Installation comme app (PWA) */
+/* ---------- Installation (PWA) ---------- */
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 let invite = null;
 const bouton = document.getElementById("installer");

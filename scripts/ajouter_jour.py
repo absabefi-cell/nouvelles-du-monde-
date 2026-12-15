@@ -6,6 +6,7 @@ Format du fichier du jour :
 {
   "date": "AAAA-MM-JJ",
   "intro": "une phrase",
+  "traductions": {"ar": {"intro": "..."}, "en": {"intro": "..."}, "es": {"intro": "..."}},
   "items": [
     {
       "titre": "...",
@@ -14,7 +15,8 @@ Format du fichier du jour :
       "categories": ["politique", ...],      (voir CATEGORIES)
       "pays": ["MA", "CA"] ou ["MONDE"],     (codes ISO de data/pays.json, ou MONDE)
       "sources": [{"nom": "...", "url": "https://..."}],
-      "videos": [{"nom": "...", "url": "https://..."}]
+      "videos": [{"nom": "...", "url": "https://..."}],
+      "traductions": {"ar": {"titre": "...", "resume": "..."}, "en": {...}, "es": {...}}
     }
   ]
 }
@@ -36,11 +38,14 @@ CATEGORIES = {
 }
 CODES_PAYS = {p["code"] for p in json.loads((RACINE / "data" / "pays.json").read_text(encoding="utf-8"))} | {"MONDE"}
 TIRETS = (chr(0x2013), chr(0x2014))
+LANGUES = ("ar", "en", "es")
 
 
 def valider(jour):
     date.fromisoformat(jour["date"])
     assert jour["items"], "aucune nouvelle"
+    for l in LANGUES:
+        assert jour.get("traductions", {}).get(l, {}).get("intro"), f"intro non traduite en {l}"
     for it in jour["items"]:
         nom = it.get("titre", "?")
         assert it.get("titre") and it.get("resume"), f"« {nom} » sans titre ou résumé"
@@ -53,6 +58,9 @@ def valider(jour):
             assert p in CODES_PAYS, f"« {nom} » : code pays inconnu {p}"
         for lien in it.get("sources", []) + it.get("videos", []):
             assert lien["url"].startswith(("https://", "http://")), f"lien invalide : {lien['url']}"
+        for l in LANGUES:
+            tr = it.get("traductions", {}).get(l, {})
+            assert tr.get("titre") and tr.get("resume"), f"« {nom} » : traduction {l} manquante"
         if it["statut"] == "confirme":
             assert len(it.get("sources", [])) >= 2, f"« {nom} » marqué confirmé avec moins de 2 sources"
     texte = json.dumps(jour, ensure_ascii=False)
