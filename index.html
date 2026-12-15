@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nouvelles du monde</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#b3261e">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+  :root {
+    --bg: #f6f5f2; --carte: #ffffff; --texte: #1d1d1f; --doux: #6b6b70;
+    --ligne: #e4e2dd; --accent: #b3261e; --ok: #1f7a4d; --attention: #a35c00;
+    --video: #0b57d0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121214; --carte: #1c1c1f; --texte: #ececee; --doux: #9a9aa2;
+      --ligne: #2c2c31; --accent: #ff6b5e; --ok: #4cc38a; --attention: #f0a04b;
+      --video: #8ab4f8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--texte);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  header {
+    padding: 20px 16px 12px; max-width: 760px; margin: 0 auto;
+  }
+  h1 { margin: 0; font-size: 26px; letter-spacing: -0.3px; }
+  .sous { color: var(--doux); font-size: 14px; margin-top: 4px; }
+  nav {
+    position: sticky; top: 0; z-index: 2; background: var(--bg);
+    border-bottom: 1px solid var(--ligne);
+  }
+  .onglets {
+    display: flex; gap: 8px; overflow-x: auto; padding: 10px 16px;
+    max-width: 760px; margin: 0 auto; scrollbar-width: none;
+  }
+  .onglets button {
+    flex: 0 0 auto; border: 1px solid var(--ligne); background: var(--carte);
+    color: var(--texte); border-radius: 999px; padding: 7px 14px; font-size: 14px;
+    cursor: pointer;
+  }
+  .onglets button.actif { background: var(--texte); color: var(--bg); border-color: var(--texte); }
+  main { max-width: 760px; margin: 0 auto; padding: 8px 16px 40px; }
+  h2 { font-size: 20px; margin: 18px 0 4px; }
+  h3 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 0.8px;
+    color: var(--accent); margin: 22px 0 8px;
+  }
+  .item {
+    background: var(--carte); border: 1px solid var(--ligne); border-radius: 12px;
+    padding: 14px; margin-bottom: 10px;
+  }
+  .item h4 { margin: 0 0 6px; font-size: 17px; line-height: 1.3; }
+  .item p { margin: 0 0 10px; }
+  .badge {
+    display: inline-block; font-size: 12px; font-weight: 600; border-radius: 6px;
+    padding: 2px 8px; margin-bottom: 8px;
+  }
+  .badge.confirme { color: var(--ok); border: 1px solid var(--ok); }
+  .badge.une_source { color: var(--attention); border: 1px solid var(--attention); }
+  .badge.non_confirme { color: var(--accent); border: 1px solid var(--accent); }
+  .liens { display: flex; flex-wrap: wrap; gap: 6px; }
+  .liens a {
+    font-size: 13px; text-decoration: none; color: var(--texte);
+    border: 1px solid var(--ligne); border-radius: 8px; padding: 5px 9px;
+  }
+  .liens a.video { color: var(--video); border-color: var(--video); font-weight: 600; }
+  .vide { color: var(--doux); }
+  #installer {
+    display: none; margin-top: 12px; border: 0; border-radius: 10px;
+    background: var(--accent); color: #fff; font-size: 15px; font-weight: 600;
+    padding: 10px 16px; cursor: pointer;
+  }
+  footer { color: var(--doux); font-size: 13px; max-width: 760px; margin: 0 auto; padding: 0 16px 30px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Nouvelles du monde</h1>
+  <div class="sous">Seulement des infos vérifiées. Mise à jour chaque matin, 9 h (heure du Maroc). 7 jours d'historique.</div>
+  <button id="installer">📲 Installer l'app</button>
+</header>
+<nav><div class="onglets" id="onglets"></div></nav>
+<main id="contenu"><p class="vide">Chargement…</p></main>
+<footer>
+  <p><b>Légende :</b> <span style="color:var(--ok)">Confirmé</span> = au moins deux sources fiables et indépendantes.
+  <span style="color:var(--attention)">Une seule source</span> = média fiable, mais pas encore recoupé.
+  <span style="color:var(--accent)">Pas encore confirmé</span> = info qui circule, à prendre avec prudence.</p>
+  <p>▶️ = lien vers la vidéo chez le média. Les vidéos ne sont pas copiées ici.</p>
+</footer>
+<script>
+const NOMS_STATUT = {
+  confirme: "✔ Confirmé",
+  une_source: "Une seule source",
+  non_confirme: "Pas encore confirmé"
+};
+
+function dateLisible(iso) {
+  const d = new Date(iso + "T12:00:00");
+  return d.toLocaleDateString("fr-CA", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+}
+
+function esc(t) {
+  const s = document.createElement("span");
+  s.textContent = t == null ? "" : String(t);
+  return s.innerHTML;
+}
+
+function lienSur(url) {
+  try {
+    const u = new URL(url);
+    return (u.protocol === "https:" || u.protocol === "http:") ? u.href : null;
+  } catch (e) { return null; }
+}
+
+function rendreJour(jour) {
+  let html = `<h2>${esc(dateLisible(jour.date))}</h2>`;
+  if (jour.intro) html += `<p class="vide">${esc(jour.intro)}</p>`;
+  for (const section of jour.sections || []) {
+    if (!section.items || !section.items.length) continue;
+    html += `<h3>${esc(section.nom)}</h3>`;
+    for (const it of section.items) {
+      const statut = NOMS_STATUT[it.statut] ? it.statut : "une_source";
+      html += `<div class="item"><span class="badge ${statut}">${NOMS_STATUT[statut]}</span>`;
+      html += `<h4>${esc(it.titre)}</h4><p>${esc(it.resume)}</p><div class="liens">`;
+      for (const v of it.videos || []) {
+        const u = lienSur(v.url);
+        if (u) html += `<a class="video" href="${esc(u)}" target="_blank" rel="noopener">▶️ ${esc(v.nom)}</a>`;
+      }
+      for (const s of it.sources || []) {
+        const u = lienSur(s.url);
+        if (u) html += `<a href="${esc(u)}" target="_blank" rel="noopener">📰 ${esc(s.nom)}</a>`;
+      }
+      html += `</div></div>`;
+    }
+  }
+  return html;
+}
+
+async function demarrer() {
+  const contenu = document.getElementById("contenu");
+  const onglets = document.getElementById("onglets");
+  let donnees;
+  try {
+    const r = await fetch("data/jours.json?v=" + Date.now());
+    donnees = await r.json();
+  } catch (e) {
+    contenu.innerHTML = '<p class="vide">Impossible de charger les nouvelles pour le moment.</p>';
+    return;
+  }
+  const jours = (donnees.jours || []).slice().sort((a, b) => b.date.localeCompare(a.date));
+  if (!jours.length) { contenu.innerHTML = '<p class="vide">Aucune nouvelle pour l’instant.</p>'; return; }
+
+  function afficher(i) {
+    contenu.innerHTML = rendreJour(jours[i]);
+    [...onglets.children].forEach((b, j) => b.classList.toggle("actif", j === i));
+    window.scrollTo({ top: 0 });
+  }
+  jours.forEach((j, i) => {
+    const b = document.createElement("button");
+    const d = new Date(j.date + "T12:00:00");
+    b.textContent = i === 0 ? "Aujourd'hui" : d.toLocaleDateString("fr-CA", { weekday: "short", day: "numeric", month: "short" });
+    b.onclick = () => afficher(i);
+    onglets.appendChild(b);
+  });
+  afficher(0);
+}
+demarrer();
+
+// Installation comme app (PWA)
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}
+let invite = null;
+const bouton = document.getElementById("installer");
+window.addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault();
+  invite = e;
+  bouton.style.display = "inline-block";
+});
+bouton.addEventListener("click", async () => {
+  if (!invite) return;
+  invite.prompt();
+  await invite.userChoice;
+  invite = null;
+  bouton.style.display = "none";
+});
+window.addEventListener("appinstalled", () => { bouton.style.display = "none"; });
+</script>
+</body>
+</html>
