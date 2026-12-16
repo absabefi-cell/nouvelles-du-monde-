@@ -1,6 +1,2179 @@
 {
   "jours": [
     {
+      "date": "2026-12-16",
+      "intro": "57 nouvelles : colère du Roi sur la santé, Zelensky prêt à se retirer si la guerre cesse, chute de Wall Street, records de chaleur au Québec et finale PSG-Sundowns ce soir. Moins de nouvelles d'Asie, d'Amérique latine et d'Europe aujourd'hui.",
+      "traductions": {
+        "ar": {
+          "intro": "57 خبرا: غضب الملك بشأن قطاع الصحة، زيلينسكي مستعد للتنحي إذا توقفت الحرب، تراجع حاد في وول ستريت، أرقام قياسية للحرارة في كيبيك، ونهائي باريس سان جيرمان وصنداونز هذا المساء. أخبار أقل اليوم عن آسيا وأمريكا اللاتينية وأوروبا."
+        },
+        "en": {
+          "intro": "57 stories: the King's anger over health care, Zelensky ready to step aside if the war stops, a sharp drop on Wall Street, heat records in Quebec and the PSG-Sundowns final tonight. Fewer stories from Asia, Latin America and Europe today."
+        },
+        "es": {
+          "intro": "57 noticias: el enojo del Rey por la sanidad, Zelenski dispuesto a apartarse si la guerra termina, fuerte caída en Wall Street, récords de calor en Quebec y la final PSG-Sundowns esta noche. Hoy hay menos noticias de Asia, América Latina y Europa."
+        }
+      },
+      "items": [
+        {
+          "titre": "Santé : le Roi Mohammed VI sermonne le gouvernement",
+          "resume": "Lundi soir, à la fin d'un Conseil des ministres à Rabat, le Roi a averti le ministre de la Santé, et à travers lui le gouvernement, que l'état des hôpitaux, des centres de santé et des cliniques privées est « déplorable » et « inacceptable », surtout hors de la capitale et en milieu rural. Selon le communiqué du Cabinet royal, ce manque de soins cause des décès chaque jour, et le Roi exige une mobilisation du public et du privé pour combler le retard dans toutes les régions.",
+          "statut": "confirme",
+          "categories": [
+            "politique",
+            "science_sante"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/500428-sante-le-roi-mohammed-vi-adresse-un-avertissement-ferme-au-gouvernement.html"
+            },
+            {
+              "nom": "Le360",
+              "url": "https://fr.le360.ma/politique/sante-un-affront-la-colere-du-roi-contre-letat-deplorable-injustifie-et-inacceptable-du-secteur_IF3XRBZAEFAEXLHIFP7A4NTHLU/"
+            },
+            {
+              "nom": "APA",
+              "url": "https://fr.apanews.net/health/maroc-conseil-des-ministres-le-roi-interpelle-le-gouvernement-sur-la-situation-du-secteur-de-la-sante-et-des-prix-alimentaires/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الصحة: الملك محمد السادس يوجه تحذيرا للحكومة",
+              "resume": "مساء الاثنين، في ختام مجلس وزاري بالرباط، نبه الملك وزير الصحة، ومن خلاله الحكومة، إلى أن وضع المستشفيات والمراكز الصحية والمصحات الخاصة «مؤسف» و«غير مقبول»، خصوصا خارج العاصمة وفي العالم القروي. وحسب بلاغ الديوان الملكي، يتسبب هذا النقص في العلاج في وفيات يومية، ويطالب الملك بتعبئة القطاعين العام والخاص لتدارك الخصاص في جميع الجهات."
+            },
+            "en": {
+              "titre": "Health: King Mohammed VI rebukes the government",
+              "resume": "On Monday evening, at the end of a Council of Ministers in Rabat, the King warned the health minister, and through him the government, that the state of hospitals, health centres and private clinics is \"deplorable\" and \"unacceptable\", especially outside the capital and in rural areas. According to the Royal Cabinet statement, this lack of care causes deaths every day, and the King is demanding that the public and private sectors mobilise to close the gap in every region."
+            },
+            "es": {
+              "titre": "Salud: el rey Mohammed VI reprende al Gobierno",
+              "resume": "El lunes por la noche, al final de un Consejo de Ministros en Rabat, el rey advirtió al ministro de Salud, y a través de él al Gobierno, de que el estado de los hospitales, centros de salud y clínicas privadas es «deplorable» e «inaceptable», sobre todo fuera de la capital y en el medio rural. Según el comunicado del Gabinete Real, esta falta de atención causa muertes cada día, y el rey exige una movilización del sector público y privado para cerrar la brecha en todas las regiones."
+            }
+          }
+        },
+        {
+          "titre": "Coupe intercontinentale : le PSG de Hakimi affronte Mamelodi Sundowns ce mercredi à Doha",
+          "resume": "Le Paris Saint-Germain dispute ce mercredi 16 décembre la finale de la Coupe intercontinentale FIFA contre les Sud-Africains de Mamelodi Sundowns, au stade Ahmad Bin Ali d'Al-Rayyan (17 h, heure du Maroc). Sundowns s'est qualifié le 12 décembre en battant Palmeiras aux tirs au but (0-0, 5-4), tandis que le PSG, avec Achraf Hakimi dans son groupe, a battu le Paris FC 2-0 en Ligue 1 samedi.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "FR",
+            "ZA",
+            "QA",
+            "MA",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final"
+            },
+            {
+              "nom": "ESPN",
+              "url": "https://africa.espn.com/espn/story/_/id/50787280/paris-saint-germain-vs-mamelodi-sundowns-kick-how-watch-fifa-intercontinental-cup-final"
+            },
+            {
+              "nom": "ESPN",
+              "url": "https://africa.espn.com/football/story/_/id/50791035/intercontinental-cup-final-2026-psg-mamelodi-sundowns"
+            },
+            {
+              "nom": "PSG (site officiel)",
+              "url": "https://psg.fr/en/content/the-rouge-et-bleu-win-the-derby-match-report-paris-saint-germain-paris-fc-ligue-1-20262027"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كأس القارات للأندية: باريس سان جيرمان بقيادة حكيمي يواجه ماميلودي صنداونز هذا الأربعاء في الدوحة",
+              "resume": "يخوض باريس سان جيرمان هذا الأربعاء 16 ديسمبر نهائي كأس الإنتركونتيننتال التابعة للفيفا أمام نادي ماميلودي صنداونز الجنوب أفريقي، على ملعب أحمد بن علي في الريان (الساعة 17:00 بتوقيت المغرب). وتأهل صنداونز في 12 ديسمبر بفوزه على بالميراس بركلات الترجيح (0-0، 5-4)، فيما فاز باريس سان جيرمان، الذي يضم أشرف حكيمي في قائمته، على باريس إف سي 2-0 في الدوري الفرنسي يوم السبت."
+            },
+            "en": {
+              "titre": "Intercontinental Cup: Hakimi's PSG face Mamelodi Sundowns this Wednesday in Doha",
+              "resume": "Paris Saint-Germain play the FIFA Intercontinental Cup final this Wednesday, December 16, against South Africa's Mamelodi Sundowns at Ahmad Bin Ali Stadium in Al-Rayyan (5 p.m. Morocco time). Sundowns qualified on December 12 by beating Palmeiras on penalties (0-0, 5-4), while PSG, with Achraf Hakimi in their squad, beat Paris FC 2-0 in Ligue 1 on Saturday."
+            },
+            "es": {
+              "titre": "Copa Intercontinental: el PSG de Hakimi se enfrenta al Mamelodi Sundowns este miércoles en Doha",
+              "resume": "El Paris Saint-Germain disputa este miércoles 16 de diciembre la final de la Copa Intercontinental de la FIFA contra el sudafricano Mamelodi Sundowns, en el estadio Ahmad Bin Ali de Al-Rayyan (17:00, hora de Marruecos). Sundowns se clasificó el 12 de diciembre al vencer a Palmeiras en la tanda de penaltis (0-0, 5-4), mientras que el PSG, con Achraf Hakimi en su convocatoria, venció 2-0 al Paris FC en la Ligue 1 el sábado."
+            }
+          }
+        },
+        {
+          "titre": "Zelensky se dit prêt à quitter le pouvoir si la Russie arrête la guerre",
+          "resume": "Dans une entrevue exclusive accordée à Reuters à Kyiv le 15 décembre, Volodymyr Zelensky affirme qu'il est prêt à se retirer et à ne pas se représenter si son départ permet de mettre fin à la guerre. Il répond ainsi à Vladimir Poutine, qui a déclaré au G20 que l'Ukraine devait avoir un gouvernement « légitime » avant tout traité de paix. Zelensky refuse de céder le reste du Donbass, mais accepte un gel du conflit sur la ligne de front actuelle.",
+          "statut": "une_source",
+          "categories": [
+            "guerres",
+            "politique"
+          ],
+          "pays": [
+            "UA",
+            "RU",
+            "US",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (repris par US News)",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-15/exclusive-zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war"
+            },
+            {
+              "nom": "Reuters (repris par Internazionale)",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/16/exclusive-zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "زيلينسكي يقول إنه مستعد لترك السلطة إذا أوقفت روسيا الحرب",
+              "resume": "في مقابلة حصرية مع رويترز في كييف في 15 ديسمبر، أكد فولوديمير زيلينسكي أنه مستعد للتنحي وعدم الترشح مجددا إذا كان رحيله سيسمح بإنهاء الحرب. وجاء ذلك ردا على فلاديمير بوتين الذي صرح في قمة مجموعة العشرين بأن أوكرانيا يجب أن تكون لها حكومة «شرعية» قبل أي معاهدة سلام. ويرفض زيلينسكي التنازل عن بقية دونباس، لكنه يقبل تجميد النزاع على خط الجبهة الحالي."
+            },
+            "en": {
+              "titre": "Zelensky says he is ready to leave office if Russia stops the war",
+              "resume": "In an exclusive interview with Reuters in Kyiv on December 15, Volodymyr Zelensky said he is ready to step aside and not run again if his departure would end the war. He was responding to Vladimir Putin, who told the G20 that Ukraine must have a \"legitimate\" government before any peace treaty. Zelensky refuses to give up the rest of the Donbas, but accepts freezing the conflict on the current front line."
+            },
+            "es": {
+              "titre": "Zelenski se dice dispuesto a dejar el poder si Rusia detiene la guerra",
+              "resume": "En una entrevista exclusiva con Reuters en Kiev el 15 de diciembre, Volodímir Zelenski afirmó que está dispuesto a retirarse y no volver a presentarse si su salida permite poner fin a la guerra. Respondía así a Vladímir Putin, quien declaró en el G20 que Ucrania debe tener un gobierno «legítimo» antes de cualquier tratado de paz. Zelenski se niega a ceder el resto del Donbás, pero acepta congelar el conflicto en la línea del frente actual."
+            }
+          }
+        },
+        {
+          "titre": "Conseil des ministres : réformes électorales et agence de l'industrie de défense",
+          "resume": "Le même Conseil des ministres du 14 décembre a adopté quatre projets de lois organiques touchant les élections, les partis politiques et les collectivités territoriales, en vue des scrutins de 2027 (encadrement des nouvelles technologies en campagne, numérisation de certaines opérations). Il a aussi approuvé la création de l'Agence marocaine de l'industrie de défense et de sécurité (DIFAA) et fixé la pension militaire minimale à 1 700 dirhams à partir du 1er janvier 2027.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Le360",
+              "url": "https://fr.le360.ma/politique/reformes-electorales-industrie-de-defense-nouvelles-nominations-a-de-hautes-fonctions-au-menu-du_JS4H7SOA5VE3JLCJ5TXK5I7J3I/"
+            },
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/500421-conseil-des-ministres-le-roi-valide-des-reformes-electorales-et-annonce-un-renforcement-de-la-gouvernance-sanitaire.html"
+            },
+            {
+              "nom": "APA",
+              "url": "https://fr.apanews.net/health/maroc-conseil-des-ministres-le-roi-interpelle-le-gouvernement-sur-la-situation-du-secteur-de-la-sante-et-des-prix-alimentaires/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "المجلس الوزاري: إصلاحات انتخابية ووكالة لصناعة الدفاع",
+              "resume": "صادق المجلس الوزاري نفسه، المنعقد في 14 دجنبر، على أربعة مشاريع قوانين تنظيمية تخص الانتخابات والأحزاب السياسية والجماعات الترابية، استعدادا لاستحقاقات 2027 (تأطير استعمال التكنولوجيات الحديثة في الحملات، ورقمنة بعض العمليات). كما صادق على إحداث الوكالة المغربية لصناعة الدفاع والأمن (DIFAA)، وحدد الحد الأدنى للمعاش العسكري في 1700 درهم ابتداء من فاتح يناير 2027."
+            },
+            "en": {
+              "titre": "Council of Ministers: electoral reforms and a defence industry agency",
+              "resume": "The same Council of Ministers on December 14 adopted four draft organic laws on elections, political parties and local authorities, ahead of the 2027 polls (rules on new technologies in campaigns, digitisation of some operations). It also approved the creation of the Moroccan Agency for the Defence and Security Industry (DIFAA) and set the minimum military pension at 1,700 dirhams from January 1, 2027."
+            },
+            "es": {
+              "titre": "Consejo de Ministros: reformas electorales y agencia de la industria de defensa",
+              "resume": "El mismo Consejo de Ministros del 14 de diciembre aprobó cuatro proyectos de leyes orgánicas sobre las elecciones, los partidos políticos y las colectividades territoriales, de cara a los comicios de 2027 (regulación de las nuevas tecnologías en campaña, digitalización de algunas operaciones). También aprobó la creación de la Agencia Marroquí de la Industria de Defensa y Seguridad (DIFAA) y fijó la pensión militar mínima en 1.700 dírhams a partir del 1 de enero de 2027."
+            }
+          }
+        },
+        {
+          "titre": "Maroc-Israël : Eisenkot salue la première ambassadrice marocaine",
+          "resume": "Le nouveau premier ministre israélien Gadi Eisenkot a remercié le Roi Mohammed VI pour la nomination de Zineb Bentahila comme première ambassadrice du Maroc en Israël, parlant d'une « étape historique » qui ouvre un nouveau chapitre. Cette nomination, approuvée lundi en Conseil des ministres, transforme le bureau de liaison marocain en ambassade, six ans après le rétablissement des relations en décembre 2020.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "MA",
+            "IL"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/500432-maroc-israel-gadi-eisenkot-salue-la-decision-royale-de-nommer-une-ambassadrice-a-tel-aviv.html"
+            },
+            {
+              "nom": "Ynet News",
+              "url": "https://www.ynetnews.com/article/b1wwpatxqg"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "المغرب وإسرائيل: آيزنكوت يرحب بأول سفيرة مغربية",
+              "resume": "شكر رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت الملك محمد السادس على تعيين زينب بنتهيلة أول سفيرة للمغرب في إسرائيل، واصفا ذلك بأنه «خطوة تاريخية» تفتح فصلا جديدا. ويحول هذا التعيين، الذي صودق عليه يوم الاثنين في المجلس الوزاري، مكتب الاتصال المغربي إلى سفارة، بعد ست سنوات من استئناف العلاقات في دجنبر 2020."
+            },
+            "en": {
+              "titre": "Morocco-Israel: Eisenkot welcomes Morocco's first female ambassador",
+              "resume": "New Israeli Prime Minister Gadi Eisenkot thanked King Mohammed VI for appointing Zineb Bentahila as Morocco's first ambassador to Israel, calling it a \"historic step\" that opens a new chapter. The appointment, approved on Monday in the Council of Ministers, turns the Moroccan liaison office into an embassy, six years after relations were restored in December 2020."
+            },
+            "es": {
+              "titre": "Marruecos-Israel: Eisenkot celebra a la primera embajadora marroquí",
+              "resume": "El nuevo primer ministro israelí, Gadi Eisenkot, agradeció al rey Mohammed VI el nombramiento de Zineb Bentahila como primera embajadora de Marruecos en Israel, y habló de un «paso histórico» que abre un nuevo capítulo. Este nombramiento, aprobado el lunes en el Consejo de Ministros, convierte la oficina de enlace marroquí en embajada, seis años después del restablecimiento de las relaciones en diciembre de 2020."
+            }
+          }
+        },
+        {
+          "titre": "Carburants : le gasoil baisse de 52 centimes",
+          "resume": "Depuis ce mercredi 16 décembre, le litre de gasoil coûte 52 centimes de moins au Maroc et passe d'environ 15,50 à un peu moins de 15 dirhams, selon les stations. Le prix de l'essence ne bouge pas (autour de 14 dirhams). C'est la troisième baisse du gasoil depuis la mi-novembre, dans la foulée du recul du pétrole, le Brent ayant fini autour de 83 dollars le 15 décembre.",
+          "statut": "confirme",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Médias24",
+              "url": "https://medias24.com/2026/12/16/le-gasoil-baisse-de-50-centimes-ce-16-decembre-2026-1803384"
+            },
+            {
+              "nom": "Le Matin",
+              "url": "https://lematin.ma/economie/prix-des-carburants-le-gasoil-baisse-de-52-centimes-lessence-stable/381286"
+            },
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/500573-carburants-le-gasoil-baisse-de-52-centimes-au-maroc-a-partir-de-mercredi.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "المحروقات: الغازوال ينخفض بـ52 سنتيما",
+              "resume": "منذ اليوم الأربعاء 16 دجنبر، انخفض سعر لتر الغازوال في المغرب بـ52 سنتيما، لينتقل من نحو 15,50 إلى أقل بقليل من 15 درهما حسب المحطات. ولم يتغير سعر البنزين (حوالي 14 درهما). وهذا ثالث انخفاض للغازوال منذ منتصف نونبر، في أعقاب تراجع أسعار النفط، إذ أغلق خام برنت قرب 83 دولارا يوم 15 دجنبر."
+            },
+            "en": {
+              "titre": "Fuel: diesel drops by 52 centimes",
+              "resume": "Since Wednesday, December 16, a litre of diesel costs 52 centimes less in Morocco, falling from about 15.50 to just under 15 dirhams, depending on the station. The price of petrol is unchanged (around 14 dirhams). It is the third diesel price cut since mid-November, following the drop in oil prices, with Brent closing around 83 dollars on December 15."
+            },
+            "es": {
+              "titre": "Carburantes: el gasóleo baja 52 céntimos",
+              "resume": "Desde este miércoles 16 de diciembre, el litro de gasóleo cuesta 52 céntimos menos en Marruecos y pasa de unos 15,50 a algo menos de 15 dírhams, según las estaciones. El precio de la gasolina no cambia (alrededor de 14 dírhams). Es la tercera bajada del gasóleo desde mediados de noviembre, tras el retroceso del petróleo, con el Brent cerrando en torno a 83 dólares el 15 de diciembre."
+            }
+          }
+        },
+        {
+          "titre": "Hommages à Paul Martin, ancien premier ministre du Canada, mort à 88 ans",
+          "resume": "La famille de Paul Martin a annoncé dimanche la mort de l'ancien premier ministre libéral (2003-2006), à 88 ans. Ministre des Finances sous Jean Chrétien, il avait ramené le budget fédéral à l'équilibre à la fin des années 1990 et contribué à créer le G20. Mark Carney, des sénateurs et des leaders autochtones lui ont rendu hommage cette semaine.",
+          "statut": "confirme",
+          "categories": [
+            "politique",
+            "people"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Global News",
+              "url": "https://globalnews.ca/news/12190999/paul-martin-death/"
+            },
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
+            },
+            {
+              "nom": "CBC",
+              "url": "https://www.cbc.ca/news/politics/indigenous-leaders-remember-former-pm-paul-martin-9.7462594"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "Global News : Former Canadian prime minister Paul Martin dies at 88",
+              "url": "https://globalnews.ca/video/12191094/former-canadian-prime-minister-paul-martin-dies-at-88/"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "تكريم بول مارتن، رئيس وزراء كندا الأسبق، الذي توفي عن 88 عاما",
+              "resume": "أعلنت عائلة بول مارتن يوم الأحد وفاة رئيس الوزراء الليبرالي الأسبق (2003-2006) عن 88 عاما. وبصفته وزيرا للمالية في عهد جان كريتيان، أعاد الميزانية الفيدرالية إلى التوازن في أواخر التسعينيات وساهم في تأسيس مجموعة العشرين. وقد أشاد به مارك كارني وأعضاء في مجلس الشيوخ وقادة من السكان الأصليين هذا الأسبوع."
+            },
+            "en": {
+              "titre": "Tributes to Paul Martin, former Canadian prime minister, dead at 88",
+              "resume": "Paul Martin's family announced on Sunday the death of the former Liberal prime minister (2003-2006), at 88. As finance minister under Jean Chrétien, he brought the federal budget back to balance in the late 1990s and helped create the G20. Mark Carney, senators and Indigenous leaders paid tribute to him this week."
+            },
+            "es": {
+              "titre": "Homenajes a Paul Martin, ex primer ministro de Canadá, fallecido a los 88 años",
+              "resume": "La familia de Paul Martin anunció el domingo la muerte del ex primer ministro liberal (2003-2006), a los 88 años. Como ministro de Finanzas bajo Jean Chrétien, devolvió el equilibrio al presupuesto federal a finales de los años 90 y contribuyó a crear el G20. Mark Carney, senadores y líderes indígenas le rindieron homenaje esta semana."
+            }
+          }
+        },
+        {
+          "titre": "L'inflation au Canada recule à 2,4 % en novembre",
+          "resume": "Selon Statistique Canada, la hausse des prix à la consommation est passée de 3,1 % en octobre à 2,4 % en novembre, surtout parce que l'essence a augmenté beaucoup moins vite qu'avant. L'inflation alimentaire en épicerie a ralenti à 1,5 %, mais les écarts restent grands entre les provinces, avec plus de 3 % dans l'Atlantique.",
+          "statut": "confirme",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "The Hub",
+              "url": "https://thehub.ca/2026/12/14/canadas-inflation-rate-slowed-to-2-4-in-november-on-cheaper-gasoline/"
+            },
+            {
+              "nom": "BNN Bloomberg (La Presse Canadienne)",
+              "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/14/heres-a-list-of-november-inflation-rates-for-canadian-provinces/"
+            },
+            {
+              "nom": "Advisor.ca",
+              "url": "https://www.advisor.ca/economy/economic-indicators/inflation-falls-sharply-to-2-4-in-november-on-lower-gas-prices/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "التضخم في كندا يتراجع إلى 2.4% في نوفمبر",
+              "resume": "وفقا لهيئة الإحصاء الكندية، تراجع ارتفاع أسعار الاستهلاك من 3.1% في أكتوبر إلى 2.4% في نوفمبر، ويعود ذلك أساسا إلى ارتفاع أسعار البنزين بوتيرة أبطأ بكثير من قبل. وتباطأ تضخم أسعار البقالة إلى 1.5%، لكن الفوارق لا تزال كبيرة بين المقاطعات، إذ تجاوز 3% في مقاطعات الأطلسي."
+            },
+            "en": {
+              "titre": "Canada's inflation eases to 2.4% in November",
+              "resume": "According to Statistics Canada, consumer price growth fell from 3.1% in October to 2.4% in November, mainly because gasoline rose much more slowly than before. Grocery inflation slowed to 1.5%, but gaps between provinces remain wide, with more than 3% in Atlantic Canada."
+            },
+            "es": {
+              "titre": "La inflación en Canadá baja al 2,4 % en noviembre",
+              "resume": "Según Statistique Canada, el alza de los precios al consumo pasó del 3,1 % en octubre al 2,4 % en noviembre, sobre todo porque la gasolina subió mucho más despacio que antes. La inflación de los alimentos en supermercados se moderó al 1,5 %, pero las diferencias entre provincias siguen siendo grandes, con más del 3 % en el Atlántico."
+            }
+          }
+        },
+        {
+          "titre": "Ottawa dévoile un plan d'action contre les cyberattaques",
+          "resume": "Quatre ministres fédéraux, dont Gary Anandasangaree (Sécurité publique) et François-Philippe Champagne (Finances), ont présenté mardi à Niagara Falls un plan pour renforcer les cyberdéfenses du gouvernement et protéger les infrastructures essentielles. Une évaluation fédérale indique que la Chine et la Russie se préparent à mener des cyberopérations offensives en cas de conflit, et Ottawa invite les ménages à se préparer à des pannes numériques.",
+          "statut": "confirme",
+          "categories": [
+            "politique",
+            "innovation"
+          ],
+          "pays": [
+            "CA",
+            "CN",
+            "RU"
+          ],
+          "sources": [
+            {
+              "nom": "Gouvernement du Canada",
+              "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-announces-action-plan-to-strengthen-canadas-cyber-security-and-resilience.html"
+            },
+            {
+              "nom": "CP24 (La Presse Canadienne)",
+              "url": "https://www.cp24.com/news/canada/2026/12/15/feds-urge-canadians-to-keep-emergency-cash-amid-rise-in-cyberattacks/"
+            },
+            {
+              "nom": "La Presse",
+              "url": "https://www.lapresse.ca/actualites/national/2026-12-15/en-cas-de-conflit/la-chine-et-la-russie-prevoient-des-cyberattaques-contre-le-canada.php"
+            },
+            {
+              "nom": "CTV News",
+              "url": "https://ctvnews.ca/sci-tech/article/ottawa-wants-canadians-to-prepare-for-digital-disruptions-heres-a-checklist"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "أوتاوا تكشف عن خطة عمل لمواجهة الهجمات الإلكترونية",
+              "resume": "قدم أربعة وزراء فيدراليين، من بينهم غاري أنانداسانغاري (الأمن العام) وفرانسوا فيليب شامبين (المالية)، يوم الثلاثاء في نياغرا فولز خطة لتعزيز الدفاعات الإلكترونية للحكومة وحماية البنى التحتية الحيوية. ويشير تقييم فيدرالي إلى أن الصين وروسيا تستعدان لتنفيذ عمليات إلكترونية هجومية في حال نشوب نزاع، وتدعو أوتاوا الأسر إلى الاستعداد لانقطاعات رقمية."
+            },
+            "en": {
+              "titre": "Ottawa unveils action plan against cyberattacks",
+              "resume": "Four federal ministers, including Gary Anandasangaree (Public Safety) and François-Philippe Champagne (Finance), presented a plan on Tuesday in Niagara Falls to strengthen the government's cyber defences and protect critical infrastructure. A federal assessment says China and Russia are preparing to carry out offensive cyber operations in case of conflict, and Ottawa is urging households to prepare for digital outages."
+            },
+            "es": {
+              "titre": "Ottawa presenta un plan de acción contra los ciberataques",
+              "resume": "Cuatro ministros federales, entre ellos Gary Anandasangaree (Seguridad Pública) y François-Philippe Champagne (Finanzas), presentaron el martes en Niagara Falls un plan para reforzar las ciberdefensas del gobierno y proteger las infraestructuras esenciales. Una evaluación federal indica que China y Rusia se preparan para llevar a cabo ciberoperaciones ofensivas en caso de conflicto, y Ottawa invita a los hogares a prepararse para cortes digitales."
+            }
+          }
+        },
+        {
+          "titre": "La Chambre des représentants bloque encore le projet de loi sur la défense",
+          "resume": "Mardi, un vote de procédure pour lancer le débat sur la loi annuelle de défense (NDAA) a échoué 212 contre 216, une deuxième fois en une semaine. Les démocrates réclament des limites à l'utilisation des fonds militaires pour des opérations offensives en Iran, ce que le président Trump menace de rejeter par veto. Le Congrès risque de manquer l'échéance de fin d'année pour la première fois depuis 1961.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "US",
+            "IR"
+          ],
+          "sources": [
+            {
+              "nom": "ABC News",
+              "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/congress-looks-unlikely-to-pass-annual-defense-bill-this-year-leaving-chip-restrictions-and-other-business-provisions-in-limbo-231357923.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "مجلس النواب الأمريكي يعرقل مجددا مشروع قانون الدفاع",
+              "resume": "يوم الثلاثاء، فشل تصويت إجرائي لبدء النقاش حول قانون الدفاع السنوي بـ212 صوتا مقابل 216، للمرة الثانية خلال أسبوع. ويطالب الديمقراطيون بفرض قيود على استخدام الأموال العسكرية في عمليات هجومية في إيران، وهو ما يهدد الرئيس ترامب برفضه عبر حق النقض. ويواجه الكونغرس خطر تفويت موعد نهاية العام لأول مرة منذ 1961."
+            },
+            "en": {
+              "titre": "House blocks the defense bill again",
+              "resume": "On Tuesday, a procedural vote to open debate on the annual defense bill (NDAA) failed 212 to 216, a second time in a week. Democrats are demanding limits on the use of military funds for offensive operations in Iran, which President Trump threatens to veto. Congress risks missing the year-end deadline for the first time since 1961."
+            },
+            "es": {
+              "titre": "La Cámara de Representantes vuelve a bloquear la ley de defensa",
+              "resume": "El martes, una votación de procedimiento para abrir el debate sobre la ley anual de defensa (NDAA) fracasó por 212 votos contra 216, por segunda vez en una semana. Los demócratas exigen límites al uso de fondos militares para operaciones ofensivas en Irán, algo que el presidente Trump amenaza con vetar. El Congreso corre el riesgo de incumplir el plazo de fin de año por primera vez desde 1961."
+            }
+          }
+        },
+        {
+          "titre": "Minnesota : un agent de la patrouille frontalière accusé du meurtre d'Alex Pretti",
+          "resume": "Des procureurs du Minnesota ont déposé mardi des accusations de meurtre au deuxième degré contre Jesus Ochoa, agent de la patrouille frontalière américaine, pour la mort d'Alex Pretti, infirmier de 37 ans abattu à Minneapolis le 24 janvier lors d'une opération contre l'immigration. Un mandat d'arrêt national a été émis. Le gouvernement Trump soutient que les procureurs d'État n'ont pas compétence sur les agents fédéraux.",
+          "statut": "confirme",
+          "categories": [
+            "incidents",
+            "politique"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "ABC News",
+              "url": "https://abcnews.com/US/murder-charges-filed-agent-allegedly-shot-alex-pretti/story?id=138947056"
+            },
+            {
+              "nom": "Texas Tribune",
+              "url": "https://www.texastribune.org/2026/12/15/alex-pretti-border-patrol-ice-charges-shooting/"
+            },
+            {
+              "nom": "MPR News",
+              "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "مينيسوتا: توجيه تهمة قتل أليكس بريتي إلى عنصر في دوريات الحدود",
+              "resume": "وجه مدعون عامون في مينيسوتا يوم الثلاثاء تهم القتل من الدرجة الثانية إلى خيسوس أوتشوا، العنصر في دوريات الحدود الأمريكية، بسبب وفاة أليكس بريتي، الممرض البالغ 37 عاما الذي قتل بالرصاص في مينيابوليس في 24 يناير خلال عملية ضد الهجرة. وصدرت مذكرة توقيف على المستوى الوطني. وتؤكد إدارة ترامب أن المدعين العامين في الولايات لا يملكون صلاحية على العناصر الفيدراليين."
+            },
+            "en": {
+              "titre": "Minnesota: Border Patrol agent charged with murder of Alex Pretti",
+              "resume": "Minnesota prosecutors filed second-degree murder charges on Tuesday against Jesus Ochoa, a US Border Patrol agent, for the death of Alex Pretti, a 37-year-old nurse shot dead in Minneapolis on January 24 during an immigration operation. A nationwide arrest warrant has been issued. The Trump administration argues that state prosecutors lack jurisdiction over federal agents."
+            },
+            "es": {
+              "titre": "Minnesota: un agente de la Patrulla Fronteriza acusado del asesinato de Alex Pretti",
+              "resume": "Fiscales de Minnesota presentaron el martes cargos de asesinato en segundo grado contra Jesus Ochoa, agente de la Patrulla Fronteriza de Estados Unidos, por la muerte de Alex Pretti, enfermero de 37 años abatido a tiros en Minneapolis el 24 de enero durante una operación contra la inmigración. Se emitió una orden de arresto nacional. El gobierno de Trump sostiene que los fiscales estatales no tienen competencia sobre los agentes federales."
+            }
+          }
+        },
+        {
+          "titre": "Wall Street recule nettement, le Dow perd 786 points",
+          "resume": "Mardi 15 décembre, le Dow Jones a clôturé à 47 713,51 points (-786,04, -1,62 %), le S&P 500 à 6 893,46 (-1,30 %) et le Nasdaq à 23 106,43 (-0,87 %). Nvidia a perdu 3,56 % à 119,22 $US, sa plus basse clôture depuis mai 2025, tandis qu'Oracle a gagné près de 10 % après ses résultats trimestriels.",
+          "statut": "confirme",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "AP (via Seattle Times)",
+              "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-15-2026/"
+            },
+            {
+              "nom": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/world/2026/12/16/dow-falls-16-percent-on-ppi-pressure-nvidia-hits-year-low"
+            },
+            {
+              "nom": "Unbiased Headlines (synthèse CNBC, NPR, CNN)",
+              "url": "https://unbiasedheadlines.com/article/dow-falls-786-points-to-erase-2026-gains-as-nvidia-closes-at-lowest-level-since"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "وول ستريت تتراجع بشكل ملحوظ وداو جونز يخسر 786 نقطة",
+              "resume": "يوم الثلاثاء 15 ديسمبر، أغلق مؤشر داو جونز عند 47713.51 نقطة (-786.04، -1.62%)، ومؤشر ستاندرد آند بورز 500 عند 6893.46 (-1.30%)، وناسداك عند 23106.43 (-0.87%). وخسر سهم إنفيديا 3.56% إلى 119.22 دولارا، وهو أدنى إغلاق له منذ مايو 2025، بينما ارتفع سهم أوراكل بنحو 10% بعد نتائجه الفصلية."
+            },
+            "en": {
+              "titre": "Wall Street falls sharply, Dow loses 786 points",
+              "resume": "On Tuesday, December 15, the Dow Jones closed at 47,713.51 points (-786.04, -1.62%), the S&P 500 at 6,893.46 (-1.30%) and the Nasdaq at 23,106.43 (-0.87%). Nvidia lost 3.56% to US$119.22, its lowest close since May 2025, while Oracle gained nearly 10% after its quarterly results."
+            },
+            "es": {
+              "titre": "Wall Street cae con fuerza y el Dow pierde 786 puntos",
+              "resume": "El martes 15 de diciembre, el Dow Jones cerró en 47.713,51 puntos (-786,04, -1,62 %), el S&P 500 en 6.893,46 (-1,30 %) y el Nasdaq en 23.106,43 (-0,87 %). Nvidia perdió un 3,56 % hasta 119,22 dólares, su cierre más bajo desde mayo de 2025, mientras que Oracle ganó casi un 10 % tras sus resultados trimestrales."
+            }
+          }
+        },
+        {
+          "titre": "Porter : les pilotes donnent un avis de grève de 72 heures",
+          "resume": "L'Association des pilotes de ligne (ALPA), qui représente environ 920 pilotes de Porter Airlines, a déposé lundi soir un avis de grève de 72 heures. Un débrayage pourrait commencer dès jeudi vers 19 h (heure de l'Est), en pleine période des Fêtes. Les deux parties disent toujours négocier une première convention collective, et Porter assure qu'aucun vol n'a été annulé mardi.",
+          "statut": "confirme",
+          "categories": [
+            "aviation"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Global News",
+              "url": "https://globalnews.ca/news/12193154/porter-pilots-strike-flights-tuesday/"
+            },
+            {
+              "nom": "La Presse Canadienne (BNN Bloomberg)",
+              "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/15/a-porter-strike-would-affect-tens-of-thousands-of-travellers-daily/"
+            },
+            {
+              "nom": "Open Jaw",
+              "url": "https://openjaw.com/newsroom/airline/2026/12/14/porter-pilots-issue-72-hour-strike-notice/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بورتر: الطيارون يقدّمون إشعارا بالإضراب مدته 72 ساعة",
+              "resume": "قدّمت جمعية طياري الخطوط الجوية (ALPA)، التي تمثل نحو 920 طيارا في شركة Porter Airlines، مساء الاثنين إشعارا بالإضراب مدته 72 ساعة. وقد يبدأ الإضراب اعتبارا من يوم الخميس نحو الساعة 19:00 (بتوقيت شرق أمريكا)، في ذروة موسم الأعياد. ويقول الطرفان إنهما لا يزالان يتفاوضان على أول اتفاقية جماعية، وتؤكد Porter أنه لم يُلغَ أي رحلة يوم الثلاثاء."
+            },
+            "en": {
+              "titre": "Porter: pilots issue 72-hour strike notice",
+              "resume": "The Air Line Pilots Association (ALPA), which represents about 920 Porter Airlines pilots, issued a 72-hour strike notice on Monday evening. A walkout could begin as early as Thursday around 7 p.m. (Eastern time), in the middle of the holiday season. Both sides say they are still negotiating a first collective agreement, and Porter says no flights were cancelled on Tuesday."
+            },
+            "es": {
+              "titre": "Porter: los pilotos presentan un aviso de huelga de 72 horas",
+              "resume": "La Asociación de Pilotos de Línea (ALPA), que representa a unos 920 pilotos de Porter Airlines, presentó el lunes por la noche un aviso de huelga de 72 horas. Un paro podría comenzar desde el jueves hacia las 19:00 (hora del Este), en plena temporada de fiestas. Ambas partes dicen que siguen negociando un primer convenio colectivo, y Porter asegura que ningún vuelo fue cancelado el martes."
+            }
+          }
+        },
+        {
+          "titre": "Sahara : la MINURSO quitte ses derniers sites à l'ouest du mur",
+          "resume": "La mission de l'ONU au Sahara a retiré pendant la fin de semaine des 12 et 13 décembre ses 40 derniers observateurs militaires de quatre sites (Aousserd, Mahbès, Oum Dreyga et Es-Smara), selon un porte-parole de l'ONU cité par Le360. La mission est en liquidation depuis que son mandat n'a pas été renouvelé fin octobre, et la fin de la présence onusienne est visée pour le 31 janvier 2027.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "MA",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Le360",
+              "url": "https://fr.le360.ma/politique/sahara-la-minurso-evacue-lensemble-de-ses-quatre-sites-a-louest-du-mur-de-defense_R7LYNCUNYVAHPHUWR3JJTLNC6Y/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الصحراء: المينورسو تغادر آخر مواقعها غرب الجدار",
+              "resume": "سحبت بعثة الأمم المتحدة في الصحراء خلال نهاية الأسبوع، يومي 12 و13 دجنبر، آخر 40 مراقبا عسكريا من أربعة مواقع (أوسرد والمحبس وأم دريگة والسمارة)، حسب متحدث باسم الأمم المتحدة نقل عنه موقع Le360. والبعثة في طور التصفية منذ عدم تجديد ولايتها نهاية أكتوبر، ومن المرتقب أن ينتهي الوجود الأممي في 31 يناير 2027."
+            },
+            "en": {
+              "titre": "Sahara: MINURSO leaves its last sites west of the wall",
+              "resume": "The UN mission in the Sahara withdrew its last 40 military observers from four sites (Aousserd, Mahbès, Oum Dreyga and Es-Smara) over the weekend of December 12 and 13, according to a UN spokesperson quoted by Le360. The mission has been winding down since its mandate was not renewed at the end of October, and the UN presence is set to end on January 31, 2027."
+            },
+            "es": {
+              "titre": "Sáhara: la MINURSO abandona sus últimos sitios al oeste del muro",
+              "resume": "La misión de la ONU en el Sáhara retiró durante el fin de semana del 12 y 13 de diciembre a sus últimos 40 observadores militares de cuatro sitios (Aousserd, Mahbès, Oum Dreyga y Es-Smara), según un portavoz de la ONU citado por Le360. La misión está en liquidación desde que su mandato no fue renovado a finales de octubre, y el fin de la presencia de la ONU está previsto para el 31 de enero de 2027."
+            }
+          }
+        },
+        {
+          "titre": "Bank Al-Maghrib garde son taux à 2,25 % et repousse le ciblage de l'inflation",
+          "resume": "À sa dernière réunion de 2026, Bank Al-Maghrib a laissé son taux directeur à 2,25 % et prévoit une inflation de 0,7 % cette année. Le gouverneur Abdellatif Jouahri a annoncé que le passage au ciblage de l'inflation est reporté de janvier 2027 à janvier 2028, que le régime de change du dirham reste inchangé pour l'instant et que le projet de loi sur les cryptoactifs est attendu au Conseil de gouvernement le 24 décembre.",
+          "statut": "une_source",
+          "categories": [
+            "finance",
+            "economie"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Médias24",
+              "url": "https://medias24.com/2026/12/15/inflation-dirham-revolut-cryptoactifs-les-annonces-et-eclairages-de-jouahri-1803002/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بنك المغرب يبقي سعر الفائدة عند 2,25% ويؤجل استهداف التضخم",
+              "resume": "في آخر اجتماع له سنة 2026، أبقى بنك المغرب سعر الفائدة الرئيسي عند 2,25%، ويتوقع تضخما بنسبة 0,7% هذه السنة. وأعلن الوالي عبد اللطيف الجواهري أن الانتقال إلى استهداف التضخم تأجل من يناير 2027 إلى يناير 2028، وأن نظام صرف الدرهم يبقى دون تغيير في الوقت الراهن، وأن مشروع القانون المتعلق بالأصول المشفرة منتظر في مجلس الحكومة يوم 24 دجنبر."
+            },
+            "en": {
+              "titre": "Bank Al-Maghrib keeps its rate at 2.25% and delays inflation targeting",
+              "resume": "At its last meeting of 2026, Bank Al-Maghrib left its key rate at 2.25% and expects inflation of 0.7% this year. Governor Abdellatif Jouahri announced that the move to inflation targeting is postponed from January 2027 to January 2028, that the dirham exchange regime stays unchanged for now, and that the crypto-assets bill is expected before the Government Council on December 24."
+            },
+            "es": {
+              "titre": "Bank Al-Maghrib mantiene su tipo en 2,25 % y aplaza la fijación de metas de inflación",
+              "resume": "En su última reunión de 2026, Bank Al-Maghrib dejó su tipo de interés de referencia en 2,25 % y prevé una inflación del 0,7 % este año. El gobernador Abdellatif Jouahri anunció que el paso a las metas de inflación se aplaza de enero de 2027 a enero de 2028, que el régimen cambiario del dírham sigue sin cambios por ahora y que el proyecto de ley sobre criptoactivos se espera en el Consejo de Gobierno el 24 de diciembre."
+            }
+          }
+        },
+        {
+          "titre": "Début d'un vaste échange de prisonniers entre l'Ukraine et la Russie",
+          "resume": "Un échange de prisonniers de guerre d'une ampleur inédite a commencé le 15 décembre, sur le territoire du Bélarus : 500 Ukrainiens sont rentrés chez eux et Moscou dit avoir récupéré 500 des siens. Une deuxième journée d'échange est prévue le 16 décembre, et d'autres étapes doivent suivre dans les prochains jours selon Kyiv.",
+          "statut": "une_source",
+          "categories": [
+            "guerres"
+          ],
+          "pays": [
+            "UA",
+            "RU",
+            "BY",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (repris par Internazionale)",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/16/exclusive-zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war"
+            },
+            {
+              "nom": "Kyiv Independent",
+              "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بدء عملية تبادل أسرى واسعة بين أوكرانيا وروسيا",
+              "resume": "بدأت في 15 ديسمبر عملية تبادل لأسرى الحرب بحجم غير مسبوق على أراضي بيلاروس: عاد 500 أوكراني إلى بلادهم وقالت موسكو إنها استعادت 500 من أسراها. ومن المقرر إجراء يوم ثان من التبادل في 16 ديسمبر، على أن تليه مراحل أخرى في الأيام المقبلة بحسب كييف."
+            },
+            "en": {
+              "titre": "Large prisoner exchange begins between Ukraine and Russia",
+              "resume": "A prisoner-of-war exchange of unprecedented scale began on December 15 on Belarusian territory: 500 Ukrainians returned home and Moscow says it got 500 of its own back. A second day of exchange is planned for December 16, and further stages are to follow in the coming days, according to Kyiv."
+            },
+            "es": {
+              "titre": "Comienza un amplio intercambio de prisioneros entre Ucrania y Rusia",
+              "resume": "Un intercambio de prisioneros de guerra de una magnitud inédita comenzó el 15 de diciembre en territorio de Bielorrusia: 500 ucranianos regresaron a casa y Moscú dice haber recuperado a 500 de los suyos. Está prevista una segunda jornada de intercambio el 16 de diciembre, y otras etapas deben seguir en los próximos días, según Kiev."
+            }
+          }
+        },
+        {
+          "titre": "Gaza : les frappes se poursuivent malgré l'arrivée du gouvernement Eisenkot",
+          "resume": "Des tirs israéliens ont encore fait des morts à Gaza les 13 et 14 décembre, dont une fillette tuée près de Deir el-Balah, selon des sources médicales palestiniennes citées par Al Jazeera. Le nouveau gouvernement de Gadi Eisenkot, assermenté le 10 décembre, promet d'appliquer le plan américain pour Gaza, mais son ministre de la Défense a ordonné de maintenir les opérations militaires.",
+          "statut": "une_source",
+          "categories": [
+            "guerres",
+            "politique"
+          ],
+          "pays": [
+            "IL",
+            "PS",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+            },
+            {
+              "nom": "CGTN",
+              "url": "https://news.cgtn.com/news/2026-12-14/Gaza-ceasefire-under-strain-as-Israeli-government-signals-policy-shift-1SRiMi1Zj0c/p.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "غزة: الضربات مستمرة رغم وصول حكومة آيزنكوت",
+              "resume": "أسفرت نيران إسرائيلية مجددا عن قتلى في غزة يومي 13 و14 ديسمبر، من بينهم طفلة قُتلت قرب دير البلح، بحسب مصادر طبية فلسطينية نقلتها الجزيرة. وتتعهد الحكومة الجديدة برئاسة غادي آيزنكوت، التي أدت اليمين في 10 ديسمبر، بتطبيق الخطة الأمريكية لغزة، لكن وزير دفاعها أمر بمواصلة العمليات العسكرية."
+            },
+            "en": {
+              "titre": "Gaza: strikes continue despite the arrival of the Eisenkot government",
+              "resume": "Israeli fire again caused deaths in Gaza on December 13 and 14, including a girl killed near Deir el-Balah, according to Palestinian medical sources cited by Al Jazeera. The new government of Gadi Eisenkot, sworn in on December 10, promises to implement the US plan for Gaza, but its defence minister ordered military operations to continue."
+            },
+            "es": {
+              "titre": "Gaza: los ataques continúan pese a la llegada del gobierno de Eisenkot",
+              "resume": "Disparos israelíes volvieron a causar muertes en Gaza el 13 y el 14 de diciembre, entre ellas una niña muerta cerca de Deir el-Balah, según fuentes médicas palestinas citadas por Al Jazeera. El nuevo gobierno de Gadi Eisenkot, que juró el 10 de diciembre, promete aplicar el plan estadounidense para Gaza, pero su ministro de Defensa ordenó mantener las operaciones militares."
+            }
+          }
+        },
+        {
+          "titre": "Kyiv visée par des missiles balistiques en pleine journée d'échange de prisonniers",
+          "resume": "Des explosions ont été entendues à Kyiv vers 21 h 20 (heure locale) le 15 décembre, après une alerte aux missiles balistiques lancée par l'armée de l'air ukrainienne, a confirmé le maire Vitali Klitschko. Le Kyiv Independent fait état de sept morts, un bilan provisoire qui n'a pas encore été confirmé par d'autres grands médias au moment de la rédaction.",
+          "statut": "non_confirme",
+          "categories": [
+            "guerres",
+            "incidents"
+          ],
+          "pays": [
+            "UA",
+            "RU"
+          ],
+          "sources": [
+            {
+              "nom": "Kyiv Independent",
+              "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كييف تتعرض لصواريخ باليستية في يوم تبادل الأسرى",
+              "resume": "سُمعت انفجارات في كييف نحو الساعة 21:20 (بالتوقيت المحلي) في 15 ديسمبر، بعد إنذار من صواريخ باليستية أطلقه سلاح الجو الأوكراني، وهو ما أكده رئيس البلدية فيتالي كليتشكو. وتتحدث صحيفة كييف إندبندنت عن سبعة قتلى، وهي حصيلة مؤقتة لم تؤكدها وسائل إعلام كبرى أخرى حتى وقت التحرير."
+            },
+            "en": {
+              "titre": "Kyiv targeted by ballistic missiles on prisoner exchange day",
+              "resume": "Explosions were heard in Kyiv around 9:20 p.m. (local time) on December 15, after a ballistic missile alert issued by the Ukrainian Air Force, Mayor Vitali Klitschko confirmed. The Kyiv Independent reports seven dead, a provisional toll that had not yet been confirmed by other major media at the time of writing."
+            },
+            "es": {
+              "titre": "Kiev atacada con misiles balísticos en plena jornada de intercambio de prisioneros",
+              "resume": "Se oyeron explosiones en Kiev hacia las 21:20 (hora local) del 15 de diciembre, tras una alerta de misiles balísticos emitida por la fuerza aérea ucraniana, confirmó el alcalde Vitali Klitschko. El Kyiv Independent informa de siete muertos, un balance provisional que aún no había sido confirmado por otros grandes medios al momento de la redacción."
+            }
+          }
+        },
+        {
+          "titre": "Égypte : le FMI débloque 2,3 milliards de dollars",
+          "resume": "Le FMI a terminé les dernières revues de son programme d'aide à l'Égypte, ce qui permet au Caire de toucher environ 2,3 milliards de dollars (1,5 milliard au titre du prêt principal et 800 millions pour la résilience climatique). Les sommes versées atteignent ainsi environ 9,5 milliards de dollars au total. Le FMI salue un retour à la stabilité, tout en signalant une dette publique élevée et une inflation encore au-dessus de la cible.",
+          "statut": "confirme",
+          "categories": [
+            "economie",
+            "finance"
+          ],
+          "pays": [
+            "EG"
+          ],
+          "sources": [
+            {
+              "nom": "The National",
+              "url": "https://www.thenationalnews.com/business/2026/12/12/egypt-unlocks-another-23-billion-imf-loan-after-restoring-economic-stability/"
+            },
+            {
+              "nom": "Arab News",
+              "url": "https://www.arabnews.pk/business/egypt-gets-access-to-23bn-as-imf-completes-final-program-reviews-3009848"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "مصر: صندوق النقد الدولي يفرج عن 2,3 مليار دولار",
+              "resume": "أنهى صندوق النقد الدولي المراجعات الأخيرة لبرنامج دعمه لمصر، ما يتيح للقاهرة الحصول على نحو 2,3 مليار دولار (1,5 مليار في إطار القرض الرئيسي و800 مليون لتسهيل الصمود والاستدامة). وبذلك تبلغ المبالغ المصروفة نحو 9,5 مليار دولار إجمالا. ويشيد الصندوق بعودة الاستقرار، مع الإشارة إلى ارتفاع الدين العام وبقاء التضخم فوق المستوى المستهدف."
+            },
+            "en": {
+              "titre": "Egypt: IMF releases 2.3 billion dollars",
+              "resume": "The IMF has completed the final reviews of its support programme for Egypt, allowing Cairo to draw about 2.3 billion dollars (1.5 billion under the main loan and 800 million for climate resilience). Total disbursements thus reach about 9.5 billion dollars. The IMF welcomes a return to stability, while pointing to high public debt and inflation still above target."
+            },
+            "es": {
+              "titre": "Egipto: el FMI desbloquea 2.300 millones de dólares",
+              "resume": "El FMI terminó las últimas revisiones de su programa de ayuda a Egipto, lo que permite a El Cairo recibir unos 2.300 millones de dólares (1.500 millones del préstamo principal y 800 millones para la resiliencia climática). Las sumas desembolsadas alcanzan así unos 9.500 millones de dólares en total. El FMI celebra un regreso a la estabilidad, aunque señala una deuda pública elevada y una inflación todavía por encima del objetivo."
+            }
+          }
+        },
+        {
+          "titre": "Premier League : Hull City bat Tottenham 2-0 et grimpe au 6e rang",
+          "resume": "Lundi soir, le promu Hull City a battu Tottenham 2-0 grâce à un but contre son camp du gardien Antonin Kinsky (10e) et à un penalty d'Oli McBurnie (21e). Malgré environ 80 % de possession, les Spurs de Roberto De Zerbi glissent au 12e rang.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "GB"
+          ],
+          "sources": [
+            {
+              "nom": "Sky Sports",
+              "url": "https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league"
+            },
+            {
+              "nom": "Express & Star (PA)",
+              "url": "https://www.expressandstar.com/uk-sports/hull-move-up-to-sixth-with-victory-against-tottenham-9506080"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الإنجليزي: هال سيتي يهزم توتنهام 2-0 ويصعد إلى المركز السادس",
+              "resume": "مساء الاثنين، فاز هال سيتي الصاعد حديثا على توتنهام 2-0 بفضل هدف عكسي سجله الحارس أنتونين كينسكي (الدقيقة 10) وركلة جزاء نفذها أولي ماكبيرني (الدقيقة 21). ورغم استحواذ بنحو 80 في المائة، تراجع توتنهام بقيادة روبرتو دي زيربي إلى المركز الثاني عشر."
+            },
+            "en": {
+              "titre": "Premier League: Hull City beat Tottenham 2-0 and climb to 6th",
+              "resume": "On Monday night, promoted Hull City beat Tottenham 2-0 thanks to an own goal by goalkeeper Antonin Kinsky (10th minute) and an Oli McBurnie penalty (21st). Despite about 80% possession, Roberto De Zerbi's Spurs slipped to 12th."
+            },
+            "es": {
+              "titre": "Premier League: el Hull City vence 2-0 al Tottenham y sube al 6.º puesto",
+              "resume": "El lunes por la noche, el recién ascendido Hull City venció 2-0 al Tottenham gracias a un gol en propia puerta del portero Antonin Kinsky (minuto 10) y a un penalti de Oli McBurnie (minuto 21). Pese a tener cerca del 80 % de posesión, el Tottenham de Roberto De Zerbi cae al 12.º puesto."
+            }
+          }
+        },
+        {
+          "titre": "Liga : le Barça écrase Málaga 6-0, le Real répond avec un 5-0 contre Osasuna",
+          "resume": "Le FC Barcelone a gagné 6-0 à Málaga samedi (doublés de Fermín López et Gabriel Jesus), puis le Real Madrid de José Mourinho a battu Osasuna 5-0 dimanche avec des buts de Mbappé, Bernardo Silva, Arda Güler, Vinícius Júnior et Carlos Espí. Le Barça garde 8 points d'avance en tête.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "ES"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead"
+            },
+            {
+              "nom": "ESPN",
+              "url": "https://www.espn.in/football/report/_/gameId/401882769"
+            },
+            {
+              "nom": "Irish News (PA)",
+              "url": "https://www.irishnews.com/sport/soccer/real-madrid-make-light-work-of-osasuna-with-5-0-rout-SHWQL375CVIZ7CZYYSMGGMRNBA/"
+            },
+            {
+              "nom": "Real Madrid (site officiel)",
+              "url": "https://www.realmadrid.com/fr-FR/actualites/football/equipe-premiere/article/cronica-real-madrid-osasuna-j16-liga-13-12-2026"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "beIN SPORTS : ALL GOALS: Málaga vs Barcelona | LaLiga",
+              "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/all-goals-m%C3%A1laga-vs-barcelona-laliga-2026-12-12"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الإسباني: برشلونة يسحق مالقة 6-0 وريال مدريد يرد بخماسية على أوساسونا",
+              "resume": "فاز برشلونة على مالقة 6-0 يوم السبت (ثنائيتان لفيرمين لوبيز وغابرييل جيسوس)، ثم تغلب ريال مدريد بقيادة جوزيه مورينيو على أوساسونا 5-0 يوم الأحد بأهداف مبابي وبرناردو سيلفا وأردا غولر وفينيسيوس جونيور وكارلوس إسبي. ويحافظ برشلونة على فارق 8 نقاط في الصدارة."
+            },
+            "en": {
+              "titre": "La Liga: Barça crush Malaga 6-0, Real respond with 5-0 win over Osasuna",
+              "resume": "FC Barcelona won 6-0 at Malaga on Saturday (braces from Fermín López and Gabriel Jesus), then José Mourinho's Real Madrid beat Osasuna 5-0 on Sunday with goals from Mbappé, Bernardo Silva, Arda Güler, Vinícius Júnior and Carlos Espí. Barça keep an 8-point lead at the top."
+            },
+            "es": {
+              "titre": "LaLiga: el Barça golea 6-0 al Málaga y el Real responde con un 5-0 ante Osasuna",
+              "resume": "El FC Barcelona ganó 6-0 en Málaga el sábado (dobletes de Fermín López y Gabriel Jesus), y luego el Real Madrid de José Mourinho venció 5-0 a Osasuna el domingo con goles de Mbappé, Bernardo Silva, Arda Güler, Vinícius Júnior y Carlos Espí. El Barça mantiene 8 puntos de ventaja en el liderato."
+            }
+          }
+        },
+        {
+          "titre": "Botola Pro : le CODM prend la tête, le Raja battu et le Wydad accroché",
+          "resume": "Lors de la 10e journée, le COD Meknès a battu le Raja 3-2 et prend la tête avec 20 points, tandis que le Wydad a été tenu en échec 0-0 par le Maghreb de Fès. L'AS FAR a gagné 1-0 contre l'Union Touarga et la Renaissance de Berkane s'est imposée 3-1 à Tanger.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Le Matin",
+              "url": "https://lematin.ma/sports/botola-le-wydad-freine-par-le-mas-las-far-et-berkane-simposent/381002"
+            },
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/500184-botola-pro-le-raja-battu-par-le-codm-3-2.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "البطولة الاحترافية: النادي المكناسي يتصدر والرجاء ينهزم والوداد يتعادل",
+              "resume": "خلال الجولة العاشرة، فاز النادي المكناسي على الرجاء 3-2 وانتزع الصدارة برصيد 20 نقطة، بينما تعادل الوداد سلبا 0-0 مع المغرب الفاسي. وفاز الجيش الملكي على الاتحاد التوركي 1-0، وانتصرت نهضة بركان 3-1 في طنجة."
+            },
+            "en": {
+              "titre": "Botola Pro: CODM take the lead, Raja beaten and Wydad held",
+              "resume": "In the 10th round, COD Meknès beat Raja 3-2 to go top with 20 points, while Wydad were held to a 0-0 draw by Maghreb de Fès. AS FAR won 1-0 against Union Touarga and Renaissance de Berkane won 3-1 in Tangier."
+            },
+            "es": {
+              "titre": "Botola Pro: el CODM toma el liderato, el Raja pierde y el Wydad empata",
+              "resume": "En la 10.ª jornada, el COD Meknès venció 3-2 al Raja y se coloca líder con 20 puntos, mientras que el Wydad empató 0-0 con el Maghreb de Fès. El AS FAR ganó 1-0 a la Union Touarga y el Renaissance de Berkane se impuso 3-1 en Tánger."
+            }
+          }
+        },
+        {
+          "titre": "Le Maroc champion d'Afrique de cécifoot après sa victoire contre l'Égypte",
+          "resume": "La sélection marocaine de football pour aveugles a battu l'Égypte 2-0 mardi en finale du Championnat d'Afrique, à Alexandrie. Ce titre, son cinquième, la qualifie pour la Coupe du monde 2027 au Brésil et les Jeux paralympiques de Los Angeles 2028.",
+          "statut": "confirme",
+          "categories": [
+            "football",
+            "sport"
+          ],
+          "pays": [
+            "MA",
+            "EG"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://en.hespress.com/151235-morocco-win-african-blind-football-championship-qualify-for-2027-world-cup-and-2028-paralympics.html"
+            },
+            {
+              "nom": "Morocco World News",
+              "url": "https://www.moroccoworldnews.com/2026/12/351267/morocco-beat-egypt-to-win-african-blind-football-championship/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "المغرب بطلا لأفريقيا في كرة القدم للمكفوفين بعد فوزه على مصر",
+              "resume": "فاز المنتخب المغربي لكرة القدم للمكفوفين على مصر 2-0 يوم الثلاثاء في نهائي البطولة الأفريقية بالإسكندرية. ويؤهله هذا اللقب، وهو الخامس في تاريخه، إلى كأس العالم 2027 في البرازيل ودورة الألعاب البارالمبية لوس أنجلوس 2028."
+            },
+            "en": {
+              "titre": "Morocco crowned African blind football champions after beating Egypt",
+              "resume": "Morocco's blind football team beat Egypt 2-0 on Tuesday in the final of the African Championship in Alexandria. The title, its fifth, qualifies Morocco for the 2027 World Cup in Brazil and the Los Angeles 2028 Paralympic Games."
+            },
+            "es": {
+              "titre": "Marruecos, campeón de África de fútbol para ciegos tras vencer a Egipto",
+              "resume": "La selección marroquí de fútbol para ciegos venció 2-0 a Egipto el martes en la final del Campeonato de África, en Alejandría. Este título, el quinto, la clasifica para el Mundial 2027 en Brasil y los Juegos Paralímpicos de Los Ángeles 2028."
+            }
+          }
+        },
+        {
+          "titre": "LNH : le Canadien bat les Oilers 4-1, doublé de Dylan Larkin",
+          "resume": "Lundi au Centre Bell, le Canadien de Montréal a battu les Oilers d'Edmonton 4-1, avec deux buts de Dylan Larkin et des filets de Slafkovsky, Dobson et Kapanen; Jakub Dobes a fait 19 arrêts. Le Tricolore (17-12-6) signe un deuxième gain de suite et met fin à la série de sept victoires d'Edmonton.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "LNH (site officiel)",
+              "url": "https://www.nhl.com/fr/news/resume-oilers-canadiens-14-decembre-2026"
+            },
+            {
+              "nom": "ESPN",
+              "url": "https://www.espn.com.au/nhl/recap?gameId=401892928"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "Canadiens de Montréal : EDM vs MTL | Faits saillants du match",
+              "url": "https://www.nhl.com/fr/canadiens/video/edm-vs-mtl-faits-saillants-du-match-6409713438112"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "دوري الهوكي الأمريكي: كنديانز مونتريال يهزم أويلرز 4-1 بثنائية لديلان لاركن",
+              "resume": "مساء الاثنين في مركز بيل، فاز كنديانز مونتريال على إدمونتون أويلرز 4-1، بهدفين لديلان لاركن وأهداف لسلافكوفسكي ودوبسون وكابانن، فيما تصدى ياكوب دوبيس لـ19 تسديدة. وحقق الفريق (17-12-6) فوزه الثاني على التوالي وأنهى سلسلة إدمونتون من سبعة انتصارات."
+            },
+            "en": {
+              "titre": "NHL: Canadiens beat Oilers 4-1 behind Dylan Larkin's two goals",
+              "resume": "On Monday at the Bell Centre, the Montreal Canadiens beat the Edmonton Oilers 4-1, with two goals from Dylan Larkin and goals from Slafkovsky, Dobson and Kapanen; Jakub Dobes made 19 saves. Montreal (17-12-6) won a second straight game and ended Edmonton's seven-game winning streak."
+            },
+            "es": {
+              "titre": "NHL: los Canadiens vencen 4-1 a los Oilers con doblete de Dylan Larkin",
+              "resume": "El lunes en el Centre Bell, los Canadiens de Montreal vencieron 4-1 a los Edmonton Oilers, con dos goles de Dylan Larkin y tantos de Slafkovsky, Dobson y Kapanen; Jakub Dobes hizo 19 paradas. Montreal (17-12-6) suma su segunda victoria seguida y pone fin a la racha de siete triunfos de Edmonton."
+            }
+          }
+        },
+        {
+          "titre": "Records de chaleur en plein décembre au Québec",
+          "resume": "Lundi et mardi, Montréal, Québec, Sherbrooke, Gaspé et Rimouski ont battu leurs records de température pour ces dates, selon MétéoMédia et Environnement Canada. Mardi, Montréal a dépassé 15 °C (ancien record : 11,8 °C en 2006) et Rimouski a atteint 15 °C, contre un record de 10 °C. Le froid et la neige étaient attendus ensuite.",
+          "statut": "confirme",
+          "categories": [
+            "environnement"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "MétéoMédia",
+              "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/records-fracasses-decembre-2026-na-pas-fini-de-nous-surprendre"
+            },
+            {
+              "nom": "CBC",
+              "url": "https://www.cbc.ca/news/canada/montreal/quebec-warm-temperature-records-9.7462219"
+            },
+            {
+              "nom": "Cult MTL",
+              "url": "https://cultmtl.com/2026/12/montreal-broke-a-heat-record/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "أرقام قياسية للحرارة في عز ديسمبر في كيبيك",
+              "resume": "يومي الاثنين والثلاثاء، حطمت مونتريال وكيبيك وشيربروك وغاسبي وريموسكي أرقامها القياسية لدرجات الحرارة في هذين التاريخين، وفقا لميتيوميديا وهيئة البيئة الكندية. ويوم الثلاثاء، تجاوزت الحرارة في مونتريال 15 درجة مئوية (الرقم القياسي السابق: 11.8 درجة في 2006) وبلغت في ريموسكي 15 درجة، مقابل رقم قياسي قدره 10 درجات. وكان من المتوقع أن يعقب ذلك برد وثلوج."
+            },
+            "en": {
+              "titre": "December heat records in Quebec",
+              "resume": "On Monday and Tuesday, Montreal, Quebec City, Sherbrooke, Gaspé and Rimouski broke their temperature records for those dates, according to MétéoMédia and Environment Canada. On Tuesday, Montreal topped 15 °C (previous record: 11.8 °C in 2006) and Rimouski reached 15 °C, against a record of 10 °C. Cold and snow were expected to follow."
+            },
+            "es": {
+              "titre": "Récords de calor en pleno diciembre en Quebec",
+              "resume": "El lunes y el martes, Montreal, Quebec, Sherbrooke, Gaspé y Rimouski batieron sus récords de temperatura para esas fechas, según MétéoMédia y Environnement Canada. El martes, Montreal superó los 15 °C (récord anterior: 11,8 °C en 2006) y Rimouski alcanzó 15 °C, frente a un récord de 10 °C. Se esperaban después frío y nieve."
+            }
+          }
+        },
+        {
+          "titre": "Ventes de maisons en baisse de 8,3 % au Canada en novembre",
+          "resume": "L'Association canadienne de l'immeuble (ACI) rapporte que les ventes résidentielles ont reculé de 8,3 % en novembre par rapport à l'an dernier, et que les prix ont baissé de 2,9 % sur un an. La hausse des taux de la Banque du Canada freine la demande, selon l'ACI.",
+          "statut": "confirme",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "CBC",
+              "url": "https://www.cbc.ca/news/business/crea-november-2026-sales-slide-9.7461618"
+            },
+            {
+              "nom": "CTV News (La Presse Canadienne)",
+              "url": "https://www.ctvnews.ca/business/real-estate/article/november-home-sales-down-8-prices-fall-amid-interest-rate-hikes-crea/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "تراجع مبيعات المنازل في كندا بنسبة 8.3% في نوفمبر",
+              "resume": "أفادت الجمعية الكندية للعقارات بأن مبيعات المساكن تراجعت بنسبة 8.3% في نوفمبر مقارنة بالعام الماضي، وأن الأسعار انخفضت بنسبة 2.9% على أساس سنوي. ووفقا للجمعية، فإن رفع بنك كندا لأسعار الفائدة يكبح الطلب."
+            },
+            "en": {
+              "titre": "Canadian home sales down 8.3% in November",
+              "resume": "The Canadian Real Estate Association (CREA) reports that home sales fell 8.3% in November compared with last year, and that prices dropped 2.9% year over year. The Bank of Canada's rate hikes are curbing demand, according to CREA."
+            },
+            "es": {
+              "titre": "Las ventas de viviendas caen un 8,3 % en Canadá en noviembre",
+              "resume": "La Asociación Canadiense de Bienes Raíces (CREA) informa de que las ventas de viviendas retrocedieron un 8,3 % en noviembre respecto al año pasado, y de que los precios bajaron un 2,9 % interanual. El alza de tipos del Banco de Canadá frena la demanda, según la CREA."
+            }
+          }
+        },
+        {
+          "titre": "Ottawa verse 300 millions $ pour moderniser le Port de Québec",
+          "resume": "Les ministres fédéraux Steven MacKinnon et Joël Lightbound ont confirmé mardi un investissement de 300 millions $ pour la première phase de modernisation des quais du Port de Québec, dans les secteurs de Beauport et de l'Anse-au-Foulon. Le plan total est évalué à 1,7 milliard $ sur dix ans, et les travaux doivent commencer à l'été 2027. Ottawa présente le projet comme un moyen de diversifier les exportations hors des États-Unis.",
+          "statut": "confirme",
+          "categories": [
+            "economie",
+            "politique"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Port de Québec",
+              "url": "https://www.portquebec.ca/communique-de-presse/investissement-historique-de-300-millions-le-port-de-quebec-amorce-son-plan-de-modernisation-des-infrastructures-portuaires-grace-a-lappui-du-gouvernement-federal/"
+            },
+            {
+              "nom": "La Presse",
+              "url": "https://www.lapresse.ca/actualites/politique/2026-12-15/port-de-quebec/ottawa-injecte-300-millions-pour-moins-dependre-des-etats-unis.php"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "أوتاوا تخصص 300 مليون دولار لتحديث ميناء كيبيك",
+              "resume": "أكد الوزيران الفيدراليان ستيفن ماكينون وجويل لايتباوند يوم الثلاثاء استثمارا بقيمة 300 مليون دولار للمرحلة الأولى من تحديث أرصفة ميناء كيبيك، في قطاعي بوبور وأنس أو فولون. وتقدر الخطة الإجمالية بـ1.7 مليار دولار على مدى عشر سنوات، ومن المقرر أن تبدأ الأشغال في صيف 2027. وتقدم أوتاوا المشروع كوسيلة لتنويع الصادرات خارج الولايات المتحدة."
+            },
+            "en": {
+              "titre": "Ottawa commits $300 million to modernize the Port of Quebec",
+              "resume": "Federal ministers Steven MacKinnon and Joël Lightbound confirmed on Tuesday a $300 million investment for the first phase of modernizing the Port of Quebec's docks, in the Beauport and Anse-au-Foulon sectors. The full plan is estimated at $1.7 billion over ten years, and work is set to begin in summer 2027. Ottawa presents the project as a way to diversify exports away from the United States."
+            },
+            "es": {
+              "titre": "Ottawa destina 300 millones de dólares a modernizar el Puerto de Quebec",
+              "resume": "Los ministros federales Steven MacKinnon y Joël Lightbound confirmaron el martes una inversión de 300 millones de dólares para la primera fase de modernización de los muelles del Puerto de Quebec, en los sectores de Beauport y Anse-au-Foulon. El plan total se estima en 1.700 millones de dólares en diez años, y las obras deben comenzar en el verano de 2027. Ottawa presenta el proyecto como una forma de diversificar las exportaciones fuera de Estados Unidos."
+            }
+          }
+        },
+        {
+          "titre": "États-Unis : les prix de gros reculent, mais l'inflation de base accélère",
+          "resume": "L'indice des prix à la production a baissé de 0,1 % en novembre, en raison de la chute des prix de l'énergie. Hors alimentation et énergie, il a toutefois augmenté de 0,4 %, soit le double des prévisions, ce qui a ravivé les craintes d'autres hausses de taux de la Réserve fédérale.",
+          "statut": "confirme",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+            },
+            {
+              "nom": "Transport Topics",
+              "url": "https://www.ttnews.com/articles/ppi-november%202026"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الولايات المتحدة: تراجع أسعار الجملة لكن التضخم الأساسي يتسارع",
+              "resume": "انخفض مؤشر أسعار المنتجين بنسبة 0.1% في نوفمبر بسبب تراجع أسعار الطاقة. لكنه ارتفع بنسبة 0.4% باستثناء الغذاء والطاقة، أي ضعف التوقعات، مما أعاد إحياء المخاوف من زيادات جديدة في أسعار الفائدة من قبل الاحتياطي الفيدرالي."
+            },
+            "en": {
+              "titre": "US wholesale prices fall, but core inflation picks up",
+              "resume": "The producer price index fell 0.1% in November due to falling energy prices. Excluding food and energy, however, it rose 0.4%, double expectations, which revived fears of further Federal Reserve rate hikes."
+            },
+            "es": {
+              "titre": "Estados Unidos: bajan los precios mayoristas, pero la inflación subyacente se acelera",
+              "resume": "El índice de precios al productor bajó un 0,1 % en noviembre por la caída de los precios de la energía. Sin embargo, excluyendo alimentos y energía, subió un 0,4 %, el doble de lo previsto, lo que reavivó los temores de nuevas subidas de tipos de la Reserva Federal."
+            }
+          }
+        },
+        {
+          "titre": "Le pétrole tombe à son plus bas niveau en quatre mois",
+          "resume": "Le Brent a terminé mardi à 83,17 $US le baril (-1,61 $US, -1,9 %) et le WTI américain à 76,08 $US (-1,44 $US). Les craintes d'un ralentissement économique et d'une offre supérieure à la demande en 2027 ont pesé plus lourd que les risques liés au transport maritime au Moyen-Orient, selon Reuters.",
+          "statut": "confirme",
+          "categories": [
+            "finance",
+            "economie"
+          ],
+          "pays": [
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (via Yahoo Finance)",
+              "url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-four-month-202712970.html"
+            },
+            {
+              "nom": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html"
+            },
+            {
+              "nom": "SBS",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008894866"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "النفط يهبط إلى أدنى مستوى له منذ أربعة أشهر",
+              "resume": "أنهى خام برنت تعاملات الثلاثاء عند 83.17 دولارا للبرميل (-1.61 دولار، -1.9%)، وخام غرب تكساس الأمريكي عند 76.08 دولارا (-1.44 دولار). ووفقا لرويترز، طغت المخاوف من تباطؤ اقتصادي ومن تجاوز العرض للطلب في 2027 على المخاطر المرتبطة بالنقل البحري في الشرق الأوسط."
+            },
+            "en": {
+              "titre": "Oil falls to its lowest level in four months",
+              "resume": "Brent ended Tuesday at US$83.17 a barrel (-US$1.61, -1.9%) and US WTI at US$76.08 (-US$1.44). Fears of an economic slowdown and of supply exceeding demand in 2027 outweighed shipping risks in the Middle East, according to Reuters."
+            },
+            "es": {
+              "titre": "El petróleo cae a su nivel más bajo en cuatro meses",
+              "resume": "El Brent terminó el martes en 83,17 dólares por barril (-1,61 dólares, -1,9 %) y el WTI estadounidense en 76,08 dólares (-1,44 dólares). Los temores a una desaceleración económica y a que la oferta supere a la demanda en 2027 pesaron más que los riesgos del transporte marítimo en Oriente Medio, según Reuters."
+            }
+          }
+        },
+        {
+          "titre": "Le bitcoin glisse sous 45 000 $US, l'or rebondit",
+          "resume": "Le bitcoin est passé mardi sous la barre des 45 000 $US et a touché 43 628,88 $US sur Coinbase, sur fond de crainte de hausses de taux et de sorties de fonds des FNB au comptant. L'or a de son côté rebondi d'environ 1 % après sa chute de lundi, le contrat de février terminant près de 3 738 $US l'once.",
+          "statut": "confirme",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Bloomberg (via Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-45-000-050638150.html"
+            },
+            {
+              "nom": "Forbes",
+              "url": "https://www.forbes.com/sites/digital-assets/2026/12/15/bitcoin-plunges-below-45000-as-interest-rate-concerns-roil-tech-stocks/"
+            },
+            {
+              "nom": "Reuters (via Kitco)",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/gold-gains-1-us-yields-ease-ahead-inflation-data"
+            },
+            {
+              "nom": "The Nation",
+              "url": "https://www.nationthailand.com/business/trading-investment/40074690"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بيتكوين ينزلق تحت 45 ألف دولار والذهب ينتعش",
+              "resume": "هبط بيتكوين يوم الثلاثاء تحت عتبة 45 ألف دولار ولامس 43628.88 دولارا على منصة كوينبيس، في ظل مخاوف من رفع أسعار الفائدة وخروج أموال من صناديق المؤشرات الفورية. أما الذهب فانتعش بنحو 1% بعد تراجعه يوم الاثنين، إذ أنهى عقد فبراير قرب 3738 دولارا للأونصة."
+            },
+            "en": {
+              "titre": "Bitcoin slips below US$45,000, gold rebounds",
+              "resume": "Bitcoin fell below the US$45,000 mark on Tuesday and touched US$43,628.88 on Coinbase, amid fears of rate hikes and outflows from spot ETFs. Gold, for its part, rebounded about 1% after Monday's drop, with the February contract ending near US$3,738 an ounce."
+            },
+            "es": {
+              "titre": "El bitcóin cae por debajo de 45.000 dólares y el oro rebota",
+              "resume": "El bitcóin bajó el martes de la barrera de los 45.000 dólares y tocó 43.628,88 dólares en Coinbase, en medio del temor a subidas de tipos y de salidas de fondos de los ETF al contado. El oro, por su parte, rebotó alrededor de un 1 % tras su caída del lunes, y el contrato de febrero terminó cerca de 3.738 dólares la onza."
+            }
+          }
+        },
+        {
+          "titre": "Dollar fort avant les décisions de la BCE, de la Banque d'Angleterre et de la Banque du Japon",
+          "resume": "Le dollar américain évolue près de son plus haut niveau en 21 mois, l'euro étant tombé jusqu'à 1,072 $US et le yen ayant touché 162 par dollar. La BCE et la Banque d'Angleterre annoncent leurs décisions jeudi et la Banque du Japon en fin de semaine, après la hausse de la Réserve fédérale à 4 %-4,25 % le 9 décembre.",
+          "statut": "confirme",
+          "categories": [
+            "finance",
+            "economie"
+          ],
+          "pays": [
+            "US",
+            "GB",
+            "JP",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (via Investing.com)",
+              "url": "https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
+            },
+            {
+              "nom": "Reuters (via Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-firms-traders-await-slew-012651797.html"
+            },
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "دولار قوي قبل قرارات البنك المركزي الأوروبي وبنك إنجلترا وبنك اليابان",
+              "resume": "يتحرك الدولار الأمريكي قرب أعلى مستوى له منذ 21 شهرا، بعدما هبط اليورو إلى 1.072 دولار ولامس الين 162 مقابل الدولار. ويعلن البنك المركزي الأوروبي وبنك إنجلترا قراراتهما يوم الخميس وبنك اليابان في نهاية الأسبوع، بعد رفع الاحتياطي الفيدرالي الفائدة إلى نطاق 4%-4.25% في 9 ديسمبر."
+            },
+            "en": {
+              "titre": "Strong dollar ahead of ECB, Bank of England and Bank of Japan decisions",
+              "resume": "The US dollar is trading near its highest level in 21 months, with the euro having fallen as low as US$1.072 and the yen having touched 162 per dollar. The ECB and the Bank of England announce their decisions on Thursday and the Bank of Japan at the end of the week, after the Federal Reserve's hike to 4%-4.25% on December 9."
+            },
+            "es": {
+              "titre": "Dólar fuerte antes de las decisiones del BCE, el Banco de Inglaterra y el Banco de Japón",
+              "resume": "El dólar estadounidense cotiza cerca de su nivel más alto en 21 meses, después de que el euro cayera hasta 1,072 dólares y el yen tocara 162 por dólar. El BCE y el Banco de Inglaterra anuncian sus decisiones el jueves y el Banco de Japón al final de la semana, tras la subida de la Reserva Federal al 4 %-4,25 % el 9 de diciembre."
+            }
+          }
+        },
+        {
+          "titre": "Box-office nord-américain : « Zero A.D. » détrône « Hunger Games »",
+          "resume": "Le drame chrétien « Zero A.D.: The Birth of Christ », distribué par Angel Studios, a pris la tête du box-office aux États-Unis et au Canada le week-end dernier avec environ 14 millions de dollars. « The Hunger Games: Sunrise on the Reaping » glisse au 2e rang avec 13,2 millions, après trois semaines en tête. C'est la première fois qu'Angel Studios occupe la première place.",
+          "statut": "confirme",
+          "categories": [
+            "films"
+          ],
+          "pays": [
+            "US",
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "AFP (Kuwait Times)",
+              "url": "https://kuwaittimes.com/article/55533/lifestyle/movies-music/zero-ad-topples-hunger-games-at-n-america-box-office/"
+            },
+            {
+              "nom": "AP (Manila Bulletin)",
+              "url": "https://mb.com.ph/2026/12/14/zero-ad-ends-reign-of-hunger-games-at-box-office"
+            },
+            {
+              "nom": "AV Club",
+              "url": "https://www.avclub.com/weekend-box-office-zero-ad-birth-of-christ"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "شباك التذاكر في أمريكا الشمالية: «Zero A.D.» يزيح «Hunger Games» عن الصدارة",
+              "resume": "تصدّر الفيلم الدرامي المسيحي «Zero A.D.: The Birth of Christ»، من توزيع Angel Studios، شباك التذاكر في الولايات المتحدة وكندا في عطلة نهاية الأسبوع الماضية بنحو 14 مليون دولار. وتراجع فيلم «The Hunger Games: Sunrise on the Reaping» إلى المرتبة الثانية بـ13,2 مليون، بعد ثلاثة أسابيع في الصدارة. وهي المرة الأولى التي تحتل فيها Angel Studios المركز الأول."
+            },
+            "en": {
+              "titre": "North American box office: \"Zero A.D.\" dethrones \"Hunger Games\"",
+              "resume": "The Christian drama \"Zero A.D.: The Birth of Christ\", distributed by Angel Studios, topped the box office in the United States and Canada last weekend with about 14 million dollars. \"The Hunger Games: Sunrise on the Reaping\" slipped to 2nd place with 13.2 million, after three weeks on top. It is the first time Angel Studios has held the No. 1 spot."
+            },
+            "es": {
+              "titre": "Taquilla norteamericana: «Zero A.D.» destrona a «Hunger Games»",
+              "resume": "El drama cristiano «Zero A.D.: The Birth of Christ», distribuido por Angel Studios, encabezó la taquilla de Estados Unidos y Canadá el fin de semana pasado con unos 14 millones de dólares. «The Hunger Games: Sunrise on the Reaping» bajó al 2.º puesto con 13,2 millones, tras tres semanas en cabeza. Es la primera vez que Angel Studios ocupa el primer lugar."
+            }
+          }
+        },
+        {
+          "titre": "« Dunesday » : « Dune: Part Three » et « Avengers: Doomsday » sortent vendredi",
+          "resume": "Les deux superproductions les plus attendues de la fin d'année, « Dune: Part Three » de Denis Villeneuve et « Avengers: Doomsday » de Marvel, prennent l'affiche le vendredi 18 décembre. Les premières réactions de la critique sur « Dune: Part Three » sont surtout positives, mais partagées sur le rythme. Sony a déplacé « Jumanji: Open World » pour éviter cette concurrence.",
+          "statut": "confirme",
+          "categories": [
+            "films"
+          ],
+          "pays": [
+            "US",
+            "CA",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "AP (Manila Bulletin)",
+              "url": "https://mb.com.ph/2026/12/14/zero-ad-ends-reign-of-hunger-games-at-box-office"
+            },
+            {
+              "nom": "AV Club",
+              "url": "https://www.avclub.com/weekend-box-office-zero-ad-birth-of-christ"
+            },
+            {
+              "nom": "TheWrap",
+              "url": "https://www.thewrap.com/creative-content/movies/dune-part-3-reviews-world-premiere-reactions/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "«Dunesday»: «Dune: Part Three» و«Avengers: Doomsday» في دور العرض يوم الجمعة",
+              "resume": "يبدأ عرض الفيلمين الأكثر انتظارا في نهاية العام، «Dune: Part Three» لدوني فيلنوف و«Avengers: Doomsday» من مارفل، يوم الجمعة 18 ديسمبر. وجاءت ردود الفعل الأولى للنقاد على «Dune: Part Three» إيجابية في معظمها، لكنها منقسمة بشأن الإيقاع. وقد أجّلت Sony فيلم «Jumanji: Open World» لتفادي هذه المنافسة."
+            },
+            "en": {
+              "titre": "\"Dunesday\": \"Dune: Part Three\" and \"Avengers: Doomsday\" open Friday",
+              "resume": "The two most anticipated blockbusters of the year's end, Denis Villeneuve's \"Dune: Part Three\" and Marvel's \"Avengers: Doomsday\", open in theatres on Friday, December 18. Early critics' reactions to \"Dune: Part Three\" are mostly positive, but divided on its pacing. Sony moved \"Jumanji: Open World\" to avoid this competition."
+            },
+            "es": {
+              "titre": "«Dunesday»: «Dune: Part Three» y «Avengers: Doomsday» se estrenan el viernes",
+              "resume": "Las dos superproducciones más esperadas de fin de año, «Dune: Part Three» de Denis Villeneuve y «Avengers: Doomsday» de Marvel, llegan a los cines el viernes 18 de diciembre. Las primeras reacciones de la crítica sobre «Dune: Part Three» son mayormente positivas, aunque divididas sobre el ritmo. Sony cambió la fecha de «Jumanji: Open World» para evitar esta competencia."
+            }
+          }
+        },
+        {
+          "titre": "Bourse de Casablanca : le MASI recule de 0,9 %",
+          "resume": "Après un gain de 1,15 % lundi, la Bourse de Casablanca a fini mardi dans le rouge : le MASI a perdu 0,9 % à 16 224,99 points et le MASI 20 a cédé 0,78 % à 1 201,14 points. Lundi soir, l'indice principal affichait encore un recul d'environ 13 % depuis le début de l'année, selon Boursenews.",
+          "statut": "une_source",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/500558-bourse-de-casablanca-cloture-en-territoire-negatif-41.html"
+            },
+            {
+              "nom": "Boursenews",
+              "url": "https://boursenews.ma/article/marches/bourse-de-casablanca-cloture-du-14-decembre-2026"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بورصة الدار البيضاء: مؤشر مازي يتراجع بـ0,9%",
+              "resume": "بعد ارتفاع بنسبة 1,15% يوم الاثنين، أنهت بورصة الدار البيضاء تداولات الثلاثاء على انخفاض: فقد مؤشر مازي 0,9% ليستقر عند 16224,99 نقطة، وتراجع مؤشر مازي 20 بـ0,78% إلى 1201,14 نقطة. ومساء الاثنين، كان المؤشر الرئيسي لا يزال يسجل تراجعا بنحو 13% منذ بداية السنة، حسب Boursenews."
+            },
+            "en": {
+              "titre": "Casablanca Stock Exchange: MASI falls 0.9%",
+              "resume": "After a 1.15% gain on Monday, the Casablanca Stock Exchange closed lower on Tuesday: the MASI lost 0.9% to 16,224.99 points and the MASI 20 fell 0.78% to 1,201.14 points. On Monday evening, the main index was still down about 13% since the start of the year, according to Boursenews."
+            },
+            "es": {
+              "titre": "Bolsa de Casablanca: el MASI retrocede un 0,9 %",
+              "resume": "Tras una subida del 1,15 % el lunes, la Bolsa de Casablanca cerró el martes en rojo: el MASI perdió un 0,9 % hasta 16.224,99 puntos y el MASI 20 cedió un 0,78 % hasta 1.201,14 puntos. El lunes por la noche, el índice principal aún registraba una caída de alrededor del 13 % desde principios de año, según Boursenews."
+            }
+          }
+        },
+        {
+          "titre": "Barrages : huit grands chantiers à terminer en 2027",
+          "resume": "Selon le programme du ministère de l'Équipement et de l'Eau rapporté par Médias24, six nouveaux grands barrages (dont Kheng Grou à Figuig et Tamri au nord d'Agadir) et deux surélévations doivent être achevés en 2027, pour un coût total de 14,36 milliards de dirhams. Au 15 décembre, les barrages du pays étaient remplis à 64,92 %, contre environ 31 % un an plus tôt.",
+          "statut": "une_source",
+          "categories": [
+            "economie",
+            "environnement"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Médias24",
+              "url": "https://medias24.com/2026/12/15/barrages-huit-grands-chantiers-a-achever-en-2027-1803345/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "السدود: ثمانية أوراش كبرى يجب إتمامها في 2027",
+              "resume": "حسب برنامج وزارة التجهيز والماء الذي أورده موقع Médias24، من المقرر إتمام ستة سدود كبرى جديدة (من بينها سد خنگ گرو في فكيك وسد تامري شمال أكادير) وعمليتي تعلية في 2027، بكلفة إجمالية تبلغ 14,36 مليار درهم. وإلى غاية 15 دجنبر، بلغت نسبة ملء سدود البلاد 64,92%، مقابل نحو 31% قبل سنة."
+            },
+            "en": {
+              "titre": "Dams: eight major projects to finish in 2027",
+              "resume": "According to the Ministry of Equipment and Water programme reported by Médias24, six new large dams (including Kheng Grou in Figuig and Tamri north of Agadir) and two dam raisings are due to be completed in 2027, at a total cost of 14.36 billion dirhams. As of December 15, the country's dams were 64.92% full, compared with about 31% a year earlier."
+            },
+            "es": {
+              "titre": "Presas: ocho grandes obras por terminar en 2027",
+              "resume": "Según el programa del Ministerio de Equipamiento y Agua recogido por Médias24, seis nuevas grandes presas (entre ellas Kheng Grou en Figuig y Tamri al norte de Agadir) y dos recrecimientos deben terminarse en 2027, con un coste total de 14.360 millones de dírhams. A 15 de diciembre, las presas del país estaban llenas al 64,92 %, frente a cerca del 31 % un año antes."
+            }
+          }
+        },
+        {
+          "titre": "Une juge bloque des conditions imposées par Trump sur des subventions antiterroristes",
+          "resume": "Lundi, la juge fédérale Mary McElroy, au Rhode Island, a jugé illégales les conditions liées aux élections et à l'immigration que le département de la Sécurité intérieure imposait à des subventions de la FEMA. Ces conditions exigeaient notamment des bulletins de vote papier marqués à la main et une coopération aux arrestations d'immigrants. La poursuite avait été intentée par 25 États dirigés par des démocrates et le district de Columbia.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (via Hawaii Tribune-Herald)",
+              "url": "https://www.hawaiitribune-herald.com/2026/12/15/nation-world-news/us-judge-blocks-trump-administrations-election-immigration-conditions-on-counterterrorism-grants/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "قاضية تعرقل شروطا فرضها ترامب على منح مكافحة الإرهاب",
+              "resume": "يوم الاثنين، قضت القاضية الفيدرالية ماري ماكلروي في رود آيلاند بعدم قانونية الشروط المتعلقة بالانتخابات والهجرة التي فرضتها وزارة الأمن الداخلي على منح الوكالة الفيدرالية لإدارة الطوارئ. وكانت هذه الشروط تشترط خصوصا استخدام بطاقات اقتراع ورقية تملأ باليد والتعاون في اعتقالات المهاجرين. وكانت الدعوى قد رفعتها 25 ولاية يقودها ديمقراطيون إضافة إلى مقاطعة كولومبيا."
+            },
+            "en": {
+              "titre": "Judge blocks Trump conditions on counterterrorism grants",
+              "resume": "On Monday, federal judge Mary McElroy in Rhode Island ruled unlawful the election and immigration conditions that the Department of Homeland Security attached to FEMA grants. These conditions required, among other things, hand-marked paper ballots and cooperation with immigration arrests. The lawsuit was filed by 25 Democratic-led states and the District of Columbia."
+            },
+            "es": {
+              "titre": "Una jueza bloquea condiciones impuestas por Trump a subvenciones antiterroristas",
+              "resume": "El lunes, la jueza federal Mary McElroy, en Rhode Island, declaró ilegales las condiciones relacionadas con las elecciones y la inmigración que el Departamento de Seguridad Nacional imponía a subvenciones de la FEMA. Esas condiciones exigían, entre otras cosas, papeletas de voto en papel marcadas a mano y cooperación con los arrestos de inmigrantes. La demanda fue presentada por 25 estados gobernados por demócratas y el Distrito de Columbia."
+            }
+          }
+        },
+        {
+          "titre": "La Bourse de Toronto ferme en baisse de 0,5 %",
+          "resume": "L'indice S&P/TSX a clôturé mardi à 34 220,90 points, en baisse de 173,07 points (-0,50 %), tiré vers le bas par l'énergie et les banques, alors que Shopify a progressé. En fin de matinée, le dollar canadien s'échangeait à 69,39 cents US.",
+          "statut": "une_source",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "La Presse Canadienne",
+              "url": "https://www.thecanadianpressnews.ca/business/s-p-tsx-composite-finishes-in-negative-territory-u-s-markets-also-lower/article_3eb42488-cadd-57be-ae34-1b5231da201f.html"
+            },
+            {
+              "nom": "BNN Bloomberg (La Presse Canadienne)",
+              "url": "https://www.bnnbloomberg.ca/markets/2026/12/15/sptsx-composite-down-nearly-100-points-as-oil-moves-lower-us-stocks-mixed/"
+            },
+            {
+              "nom": "Canada News Media",
+              "url": "https://canadanewsmedia.ca/tsx-closes-down-173-points-as-energy-stocks-slide/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بورصة تورونتو تغلق على انخفاض بنسبة 0.5%",
+              "resume": "أغلق مؤشر S&P/TSX يوم الثلاثاء عند 34220.90 نقطة، منخفضا بـ173.07 نقطة (-0.50%)، متأثرا بقطاعي الطاقة والبنوك، في حين ارتفع سهم شوبيفاي. وفي أواخر الصباح، كان الدولار الكندي يتداول عند 69.39 سنتا أمريكيا."
+            },
+            "en": {
+              "titre": "Toronto stock market closes down 0.5%",
+              "resume": "The S&P/TSX index closed on Tuesday at 34,220.90 points, down 173.07 points (-0.50%), pulled lower by energy and banks, while Shopify gained. In late morning, the Canadian dollar was trading at 69.39 US cents."
+            },
+            "es": {
+              "titre": "La Bolsa de Toronto cierra con una baja del 0,5 %",
+              "resume": "El índice S&P/TSX cerró el martes en 34.220,90 puntos, con una baja de 173,07 puntos (-0,50 %), arrastrado por la energía y los bancos, mientras que Shopify subió. A última hora de la mañana, el dólar canadiense se cambiaba a 69,39 centavos de dólar estadounidense."
+            }
+          }
+        },
+        {
+          "titre": "Le renseignement britannique prévoit une escalade russe en 2027",
+          "resume": "Une évaluation déclassifiée du Joint Intelligence Committee britannique, rapportée par l'AP le 14 décembre, estime que la Russie va probablement intensifier la guerre et multiplier les attaques hybrides en Europe en 2027. Le document indique aussi que 120 missiles Zircon ont été tirés sur l'Ukraine en 2026 et que les attaques de missiles balistiques de courte portée ont augmenté de 42 %.",
+          "statut": "une_source",
+          "categories": [
+            "guerres",
+            "politique"
+          ],
+          "pays": [
+            "GB",
+            "RU",
+            "UA"
+          ],
+          "sources": [
+            {
+              "nom": "AP (repris par Anchorage Daily News)",
+              "url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الاستخبارات البريطانية تتوقع تصعيدا روسيا في 2027",
+              "resume": "يرى تقييم رُفعت عنه السرية صادر عن لجنة الاستخبارات المشتركة البريطانية، نقلته وكالة أسوشيتد برس في 14 ديسمبر، أن روسيا ستكثف على الأرجح الحرب وتضاعف الهجمات الهجينة في أوروبا في 2027. وتشير الوثيقة أيضا إلى إطلاق 120 صاروخا من طراز زيركون على أوكرانيا في 2026، وإلى ارتفاع هجمات الصواريخ الباليستية قصيرة المدى بنسبة 42 %."
+            },
+            "en": {
+              "titre": "British intelligence expects Russian escalation in 2027",
+              "resume": "A declassified assessment by the British Joint Intelligence Committee, reported by AP on December 14, says Russia is likely to intensify the war and step up hybrid attacks in Europe in 2027. The document also states that 120 Zircon missiles were fired at Ukraine in 2026 and that short-range ballistic missile attacks rose by 42%."
+            },
+            "es": {
+              "titre": "La inteligencia británica prevé una escalada rusa en 2027",
+              "resume": "Una evaluación desclasificada del Joint Intelligence Committee británico, difundida por AP el 14 de diciembre, estima que Rusia probablemente intensificará la guerra y multiplicará los ataques híbridos en Europa en 2027. El documento indica también que 120 misiles Zircon fueron disparados contra Ucrania en 2026 y que los ataques con misiles balísticos de corto alcance aumentaron un 42 %."
+            }
+          }
+        },
+        {
+          "titre": "Serie A : la Juventus de Spalletti s'incline 1-2 contre Monza à domicile",
+          "resume": "Lundi soir à Turin, la Juventus menait grâce à Nick Woltemade (35e), mais Monza a renversé le match avec un but de Touré (77e) et un but contre son camp de Federico Gatti (87e). La Juve, 7e, reste à neuf points de la 4e place.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "IT"
+          ],
+          "sources": [
+            {
+              "nom": "Corriere dello Sport",
+              "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/14-153306042/juve-monza_diretta_serie_a_segui_il_posticipo_del_luned_tra_spalletti_e_juric_live"
+            },
+            {
+              "nom": "Juventus (site officiel)",
+              "url": "https://www.juventus.com/en/news/articles/bianconeri-beaten-by-monza-at-the-allianz-stadium"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الإيطالي: يوفنتوس بقيادة سباليتي يخسر 1-2 أمام مونزا على أرضه",
+              "resume": "مساء الاثنين في تورينو، تقدم يوفنتوس بهدف نيك فولتيماده (الدقيقة 35)، لكن مونزا قلب النتيجة بهدف توريه (الدقيقة 77) وهدف عكسي سجله فيديريكو غاتي (الدقيقة 87). ويبقى يوفنتوس، صاحب المركز السابع، على بعد تسع نقاط من المركز الرابع."
+            },
+            "en": {
+              "titre": "Serie A: Spalletti's Juventus lose 1-2 to Monza at home",
+              "resume": "On Monday night in Turin, Juventus led through Nick Woltemade (35th minute), but Monza turned the game around with a goal from Touré (77th) and a Federico Gatti own goal (87th). Juve, in 7th, remain nine points off 4th place."
+            },
+            "es": {
+              "titre": "Serie A: la Juventus de Spalletti cae 1-2 ante el Monza en casa",
+              "resume": "El lunes por la noche en Turín, la Juventus ganaba gracias a Nick Woltemade (minuto 35), pero el Monza dio la vuelta al partido con un gol de Touré (minuto 77) y un gol en propia puerta de Federico Gatti (minuto 87). La Juve, 7.ª, sigue a nueve puntos del 4.º puesto."
+            }
+          }
+        },
+        {
+          "titre": "Botola : le derby Raja-Wydad fixé au 24 décembre, le clasico Wydad-AS FAR le 30",
+          "resume": "La Ligue a programmé le derby casablancais Raja-Wydad le jeudi 24 décembre à 18 h au Complexe Mohammed V, pour la 11e journée. Le Wydad y recevra ensuite l'AS FAR le 30 décembre, dans un match reporté de la 8e journée.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Le Matin",
+              "url": "https://lematin.ma/sports/botola-le-complexe-mohammed-v-en-ebullition-entre-derby-et-clasico/381240"
+            },
+            {
+              "nom": "Le Brief",
+              "url": "https://www.lebrief.ma/100176800-botola-pro-le-derby-casablancais-fixe-au-24-decembre/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "البطولة: ديربي الرجاء والوداد يوم 24 ديسمبر وكلاسيكو الوداد والجيش الملكي يوم 30",
+              "resume": "برمجت العصبة ديربي الدار البيضاء بين الرجاء والوداد يوم الخميس 24 ديسمبر على الساعة 18:00 بالمركب الرياضي محمد الخامس، برسم الجولة الحادية عشرة. ثم يستقبل الوداد الجيش الملكي يوم 30 ديسمبر في مباراة مؤجلة من الجولة الثامنة."
+            },
+            "en": {
+              "titre": "Botola: Raja-Wydad derby set for December 24, Wydad-AS FAR clasico on the 30th",
+              "resume": "The league has scheduled the Casablanca derby between Raja and Wydad for Thursday, December 24 at 6 p.m. at the Mohammed V Complex, in the 11th round. Wydad will then host AS FAR there on December 30, in a match postponed from the 8th round."
+            },
+            "es": {
+              "titre": "Botola: el derbi Raja-Wydad, fijado para el 24 de diciembre, y el clásico Wydad-AS FAR, el 30",
+              "resume": "La Liga ha programado el derbi de Casablanca entre el Raja y el Wydad para el jueves 24 de diciembre a las 18:00 en el Complejo Mohammed V, en la 11.ª jornada. El Wydad recibirá después allí al AS FAR el 30 de diciembre, en un partido aplazado de la 8.ª jornada."
+            }
+          }
+        },
+        {
+          "titre": "Bundesliga : Bilal El Khannouss buteur et passeur avec Stuttgart",
+          "resume": "Le Marocain Bilal El Khannouss a marqué un but et préparé l'ouverture du score lors de la victoire 2-1 de Stuttgart contre l'Union Berlin, le 12 décembre. Au Bayern, Ismael Saibari, opéré à la cheville début novembre, progresse et vise un retour fin janvier.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "DE",
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Bundesliga (site officiel)",
+              "url": "https://www.bundesliga.com/en/bundesliga/news/vfb-stuttgart-union-berlin-match-report-highlights-matchday-13-40389"
+            },
+            {
+              "nom": "Sport News Africa",
+              "url": "https://sportnewsafrica.com/actualites/bilal-el-khannouss-et-ibrahim-salah-marquent-en-europe/"
+            },
+            {
+              "nom": "Morocco World News",
+              "url": "https://www.moroccoworldnews.com/2026/12/350839/bayerns-ismael-saibari-makes-progress-toward-january-return/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "البوندسليغا: بلال الخنوس يسجل ويصنع مع شتوتغارت",
+              "resume": "سجل المغربي بلال الخنوس هدفا وصنع الهدف الأول في فوز شتوتغارت على أونيون برلين 2-1 يوم 12 ديسمبر. وفي بايرن ميونخ، يواصل إسماعيل صيباري، الذي خضع لعملية جراحية في الكاحل مطلع نوفمبر، تعافيه ويستهدف العودة في أواخر يناير."
+            },
+            "en": {
+              "titre": "Bundesliga: Bilal El Khannouss scores and assists for Stuttgart",
+              "resume": "Morocco's Bilal El Khannouss scored a goal and set up the opener in Stuttgart's 2-1 win over Union Berlin on December 12. At Bayern, Ismael Saibari, who had ankle surgery in early November, is making progress and is aiming for a return in late January."
+            },
+            "es": {
+              "titre": "Bundesliga: Bilal El Khannouss marca y asiste con el Stuttgart",
+              "resume": "El marroquí Bilal El Khannouss marcó un gol y dio la asistencia del primero en la victoria 2-1 del Stuttgart ante el Union Berlin, el 12 de diciembre. En el Bayern, Ismael Saibari, operado del tobillo a principios de noviembre, progresa y apunta a volver a finales de enero."
+            }
+          }
+        },
+        {
+          "titre": "Kickboxing : Tarik Khbabez reprend le titre mondial des mi-lourds du GLORY",
+          "resume": "Samedi à Arnhem (Pays-Bas), lors de GLORY Collision 10, Tarik Khbabez a battu Mohamed Touchassie par décision partagée après cinq rounds pour récupérer la ceinture des mi-lourds. Il revenait après 14 mois d'absence et devient triple champion du GLORY.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "MA",
+            "NL"
+          ],
+          "sources": [
+            {
+              "nom": "SNRT News",
+              "url": "https://snrtnews.com/fr/article/kick-boxing-tarik-khbabez-reconquiert-le-titre-mondial-des-mi-lourds-du-glory-164064"
+            },
+            {
+              "nom": "Morocco World News",
+              "url": "https://www.moroccoworldnews.com/2026/12/350925/moroccos-tarik-khbabez-reclaims-glory-light-heavyweight-world-title/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الكيك بوكسينغ: طارق خباز يستعيد لقب العالم لوزن خفيف الثقيل في غلوري",
+              "resume": "يوم السبت في أرنهيم (هولندا)، خلال نزالات غلوري كوليجن 10، فاز طارق خباز على محمد توشاسي بقرار منقسم بعد خمس جولات ليستعيد حزام وزن خفيف الثقيل. وكان عائدا بعد غياب دام 14 شهرا، ليصبح بطلا لغلوري للمرة الثالثة."
+            },
+            "en": {
+              "titre": "Kickboxing: Tarik Khbabez regains GLORY light heavyweight world title",
+              "resume": "On Saturday in Arnhem (Netherlands), at GLORY Collision 10, Tarik Khbabez beat Mohamed Touchassie by split decision after five rounds to win back the light heavyweight belt. He was returning after 14 months away and becomes a three-time GLORY champion."
+            },
+            "es": {
+              "titre": "Kickboxing: Tarik Khbabez recupera el título mundial del peso semipesado de GLORY",
+              "resume": "El sábado en Arnhem (Países Bajos), en GLORY Collision 10, Tarik Khbabez venció a Mohamed Touchassie por decisión dividida tras cinco asaltos para recuperar el cinturón del peso semipesado. Regresaba tras 14 meses de ausencia y se convierte en triple campeón de GLORY."
+            }
+          }
+        },
+        {
+          "titre": "Ski alpin : doublé de Lucas Pinheiro Braathen à Val d'Isère",
+          "resume": "Le Brésilien Lucas Pinheiro Braathen a remporté le slalom géant samedi puis le slalom dimanche à Val d'Isère, en Coupe du monde. Dimanche, les Français Antoine Azzolin et Victor Muffat-Jeandet ont complété le podium; Pinheiro Braathen mène le classement général avec 580 points.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "BR",
+            "FR",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Ouest-France",
+              "url": "https://www.ouest-france.fr/sport/ski-alpin/direct-ski-alpin-suivez-le-slalom-de-letape-de-la-coupe-du-monde-a-val-disere-avec-clement-noel-en-live-008ca673-aec6-44d8-82f0-238f9519565d"
+            },
+            {
+              "nom": "La Libre Belgique (Belga)",
+              "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/coupe-du-monde-de-ski-alpin-armand-marchant-6e-du-slalom-de-val-disere-enleve-par-lucas-pinheiro-braathen-XWKQ5UOGMBDYPCOTRU2T32R6JM/"
+            },
+            {
+              "nom": "The Star (Reuters)",
+              "url": "https://www.thestar.com.my/sport/others/2026/12/13/alpine-skiing-pinheiro-braathen-completes-val-d039isere-weekend-double-with-slalom-victory"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "التزلج الألبي: ثنائية للوكاس بينيرو براتن في فال ديزير",
+              "resume": "فاز البرازيلي لوكاس بينيرو براتن بسباق التعرج العملاق يوم السبت ثم بسباق التعرج يوم الأحد في فال ديزير ضمن كأس العالم. ويوم الأحد، أكمل الفرنسيان أنطوان أزولان وفيكتور موفا جاندي منصة التتويج، فيما يتصدر بينيرو براتن الترتيب العام برصيد 580 نقطة."
+            },
+            "en": {
+              "titre": "Alpine skiing: Lucas Pinheiro Braathen completes Val d'Isère double",
+              "resume": "Brazil's Lucas Pinheiro Braathen won the giant slalom on Saturday and then the slalom on Sunday at Val d'Isère in the World Cup. On Sunday, France's Antoine Azzolin and Victor Muffat-Jeandet completed the podium; Pinheiro Braathen leads the overall standings with 580 points."
+            },
+            "es": {
+              "titre": "Esquí alpino: doblete de Lucas Pinheiro Braathen en Val d'Isère",
+              "resume": "El brasileño Lucas Pinheiro Braathen ganó el eslalon gigante el sábado y luego el eslalon el domingo en Val d'Isère, en la Copa del Mundo. El domingo, los franceses Antoine Azzolin y Victor Muffat-Jeandet completaron el podio; Pinheiro Braathen lidera la clasificación general con 580 puntos."
+            }
+          }
+        },
+        {
+          "titre": "NFL : les Jaguars dominent les Steelers 27-9 lundi soir",
+          "resume": "Les Jaguars de Jacksonville ont battu les Steelers de Pittsburgh 27-9 au Monday Night Football, avec des touchés au sol de Bhayshul Tuten et J.K. Dobbins et une interception décisive de Travis Hunter. Jacksonville (9-4) mène sa division, tandis que Pittsburgh glisse à 8-5.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "ESPN",
+              "url": "https://www.espn.com/nfl/recap/_/gameId/401873123"
+            },
+            {
+              "nom": "NBC",
+              "url": "https://www.nbcmiami.com/news/sports/nfl/jaguars-steelers-score-trevor-lawrence/3900622/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "دوري كرة القدم الأمريكية: جاغوارز يتفوق على ستيلرز 27-9 مساء الاثنين",
+              "resume": "فاز جاكسونفيل جاغوارز على بيتسبرغ ستيلرز 27-9 في مباراة ليلة الاثنين، بفضل هبوطين أرضيين لبايشول توتن وجي كي دوبينز واعتراض حاسم لترافيس هانتر. ويتصدر جاكسونفيل (9-4) قسمه، فيما تراجع بيتسبرغ إلى 8-5."
+            },
+            "en": {
+              "titre": "NFL: Jaguars dominate Steelers 27-9 on Monday night",
+              "resume": "The Jacksonville Jaguars beat the Pittsburgh Steelers 27-9 on Monday Night Football, with rushing touchdowns from Bhayshul Tuten and J.K. Dobbins and a decisive interception by Travis Hunter. Jacksonville (9-4) lead their division, while Pittsburgh slip to 8-5."
+            },
+            "es": {
+              "titre": "NFL: los Jaguars dominan 27-9 a los Steelers el lunes por la noche",
+              "resume": "Los Jacksonville Jaguars vencieron 27-9 a los Pittsburgh Steelers en el Monday Night Football, con touchdowns por tierra de Bhayshul Tuten y J.K. Dobbins y una intercepción decisiva de Travis Hunter. Jacksonville (9-4) lidera su división, mientras que Pittsburgh baja a 8-5."
+            }
+          }
+        },
+        {
+          "titre": "Le film-concert de George Michael entre dans le top 10",
+          "resume": "Le film « George Michael: The Faith Tour », qui présente la tournée de 1988 du chanteur britannique mort en 2016, a pris le 10e rang du box-office nord-américain le week-end dernier pour ses débuts, avec environ 2,1 millions de dollars.",
+          "statut": "confirme",
+          "categories": [
+            "musique",
+            "films"
+          ],
+          "pays": [
+            "US",
+            "CA",
+            "GB"
+          ],
+          "sources": [
+            {
+              "nom": "AFP (Kuwait Times)",
+              "url": "https://kuwaittimes.com/article/55533/lifestyle/movies-music/zero-ad-topples-hunger-games-at-n-america-box-office/"
+            },
+            {
+              "nom": "AV Club",
+              "url": "https://www.avclub.com/weekend-box-office-zero-ad-birth-of-christ"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "فيلم الحفل الموسيقي لجورج مايكل يدخل قائمة العشرة الأوائل",
+              "resume": "احتل فيلم «George Michael: The Faith Tour»، الذي يعرض جولة عام 1988 للمغني البريطاني الراحل سنة 2016، المرتبة العاشرة في شباك التذاكر في أمريكا الشمالية في عطلة نهاية الأسبوع الماضية في أول عرض له، بنحو 2,1 مليون دولار."
+            },
+            "en": {
+              "titre": "George Michael concert film enters the top 10",
+              "resume": "The film \"George Michael: The Faith Tour\", which presents the 1988 tour of the British singer who died in 2016, took 10th place at the North American box office last weekend in its debut, with about 2.1 million dollars."
+            },
+            "es": {
+              "titre": "La película-concierto de George Michael entra en el top 10",
+              "resume": "La película «George Michael: The Faith Tour», que presenta la gira de 1988 del cantante británico fallecido en 2016, ocupó el 10.º puesto de la taquilla norteamericana el fin de semana pasado en su estreno, con unos 2,1 millones de dólares."
+            }
+          }
+        },
+        {
+          "titre": "Le rappeur Stormy attire 18 000 personnes à Casablanca",
+          "resume": "Le rappeur marocain Stormy a donné deux concerts les 11 et 12 décembre au Complexe sportif Mohammed V de Casablanca, devant environ 18 000 spectateurs au total, avec des invités comme Dizzy Dros et Manal. Ces deux soirées lancent une tournée nationale de plus de dix dates dans dix villes du pays.",
+          "statut": "une_source",
+          "categories": [
+            "musique"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Le Matin",
+              "url": "https://lematin.ma/culture/stormy-reunit-18000-spectateurs-a-casablanca-et-lance-sa-tournee-nationale/381055"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "مغني الراب ستورمي يستقطب 18 ألف شخص في الدار البيضاء",
+              "resume": "أحيا مغني الراب المغربي ستورمي حفلين يومي 11 و12 دجنبر في المركب الرياضي محمد الخامس بالدار البيضاء، أمام نحو 18 ألف متفرج إجمالا، بمشاركة ضيوف مثل ديزي دروس ومنال. وتشكل هاتان الأمسيتان انطلاقة جولة وطنية تضم أكثر من عشرة مواعيد في عشر مدن بالمملكة."
+            },
+            "en": {
+              "titre": "Rapper Stormy draws 18,000 people in Casablanca",
+              "resume": "Moroccan rapper Stormy played two concerts on December 11 and 12 at the Mohammed V sports complex in Casablanca, in front of about 18,000 spectators in total, with guests such as Dizzy Dros and Manal. The two nights kick off a national tour of more than ten dates in ten cities across the country."
+            },
+            "es": {
+              "titre": "El rapero Stormy reúne a 18.000 personas en Casablanca",
+              "resume": "El rapero marroquí Stormy dio dos conciertos el 11 y el 12 de diciembre en el Complejo Deportivo Mohammed V de Casablanca, ante unos 18.000 espectadores en total, con invitados como Dizzy Dros y Manal. Estas dos noches inauguran una gira nacional de más de diez fechas en diez ciudades del país."
+            }
+          }
+        },
+        {
+          "titre": "Algérie : Tebboune limoge le patron de l'agence de l'investissement",
+          "resume": "Le président algérien Abdelmadjid Tebboune a démis de ses fonctions Omar Rekkache, directeur général de l'Agence algérienne de promotion de l'investissement (AAPI), selon un communiqué de la présidence publié samedi. Le premier ministre doit nommer un directeur par intérim, et aucune raison n'a été donnée.",
+          "statut": "une_source",
+          "categories": [
+            "politique",
+            "economie"
+          ],
+          "pays": [
+            "DZ"
+          ],
+          "sources": [
+            {
+              "nom": "APS",
+              "url": "https://www.aps.dz/en/presidency-news/mxko7kdm-president-of-the-republic-dismisses-director-general-of-algerian-investment-promotion-agency"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الجزائر: تبون يقيل مدير وكالة الاستثمار",
+              "resume": "أنهى الرئيس الجزائري عبد المجيد تبون مهام عمر ركاش، المدير العام للوكالة الجزائرية لترقية الاستثمار، حسب بيان للرئاسة نشر يوم السبت. ومن المقرر أن يعين الوزير الأول مديرا بالنيابة، ولم يقدم أي سبب لهذا القرار."
+            },
+            "en": {
+              "titre": "Algeria: Tebboune fires the head of the investment agency",
+              "resume": "Algerian President Abdelmadjid Tebboune dismissed Omar Rekkache, director general of the Algerian Investment Promotion Agency (AAPI), according to a presidency statement released on Saturday. The prime minister is to appoint an interim director, and no reason was given."
+            },
+            "es": {
+              "titre": "Argelia: Tebboune destituye al director de la agencia de inversiones",
+              "resume": "El presidente argelino Abdelmadjid Tebboune destituyó a Omar Rekkache, director general de la Agencia Argelina de Promoción de la Inversión (AAPI), según un comunicado de la presidencia publicado el sábado. El primer ministro debe nombrar a un director interino, y no se dio ninguna razón."
+            }
+          }
+        },
+        {
+          "titre": "Mohamed Ouahbi : la CAN 2027 est la priorité des Lions de l'Atlas",
+          "resume": "Invité lundi de l'émission Planète Foot sur 2M, le sélectionneur du Maroc Mohamed Ouahbi a affirmé que la Coupe d'Afrique des nations 2027 est ce qui compte le plus pour lui en ce moment. Selon lui, un titre continental pourrait aider le Maroc à viser plus haut en Coupe du monde.",
+          "statut": "une_source",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Morocco World News",
+              "url": "https://www.moroccoworldnews.com/2026/12/351295/mohamed-ouahbi-winning-afcon-could-pave-moroccos-way-to-world-cup-glory/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "محمد وهبي: كأس أمم أفريقيا 2027 أولوية أسود الأطلس",
+              "resume": "أكد مدرب المنتخب المغربي محمد وهبي، ضيف برنامج بلانيت فوت على القناة الثانية يوم الاثنين، أن كأس أمم أفريقيا 2027 هي أهم ما يشغله حاليا. ويرى أن الفوز باللقب القاري قد يساعد المغرب على التطلع إلى أبعد في كأس العالم."
+            },
+            "en": {
+              "titre": "Mohamed Ouahbi: AFCON 2027 is the Atlas Lions' priority",
+              "resume": "Appearing Monday on the 2M programme Planète Foot, Morocco coach Mohamed Ouahbi said the 2027 Africa Cup of Nations is what matters most to him right now. In his view, a continental title could help Morocco aim higher at the World Cup."
+            },
+            "es": {
+              "titre": "Mohamed Ouahbi: la Copa África 2027 es la prioridad de los Leones del Atlas",
+              "resume": "Invitado el lunes al programa Planète Foot de 2M, el seleccionador de Marruecos, Mohamed Ouahbi, afirmó que la Copa Africana de Naciones 2027 es lo que más le importa en este momento. Según él, un título continental podría ayudar a Marruecos a aspirar a más en el Mundial."
+            }
+          }
+        },
+        {
+          "titre": "IU annonce un 6e album et une tournée mondiale",
+          "resume": "La chanteuse sud-coréenne IU sortira son sixième album studio le 4 janvier 2027 et partira en tournée mondiale, « A Known Person », à partir de Bangkok les 16 et 17 janvier. La tournée compte 10 arrêts en Asie et en Australie, et une série de vidéos promotionnelles commence le 16 décembre.",
+          "statut": "une_source",
+          "categories": [
+            "musique"
+          ],
+          "pays": [
+            "KR",
+            "TH",
+            "AU",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Star News Korea",
+              "url": "https://www.starnewskorea.com/en/music/2026/12/15/2026121508042936260"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "IU تعلن عن ألبومها السادس وجولة عالمية",
+              "resume": "ستصدر المغنية الكورية الجنوبية IU ألبومها السادس في 4 يناير 2027، وتنطلق في جولة عالمية بعنوان «A Known Person» بدءا من بانكوك يومي 16 و17 يناير. وتضم الجولة 10 محطات في آسيا وأستراليا، وتبدأ سلسلة من الفيديوهات الترويجية في 16 ديسمبر."
+            },
+            "en": {
+              "titre": "IU announces 6th album and a world tour",
+              "resume": "South Korean singer IU will release her sixth studio album on January 4, 2027, and will go on a world tour, \"A Known Person\", starting in Bangkok on January 16 and 17. The tour has 10 stops in Asia and Australia, and a series of promotional videos begins on December 16."
+            },
+            "es": {
+              "titre": "IU anuncia un 6.º álbum y una gira mundial",
+              "resume": "La cantante surcoreana IU lanzará su sexto álbum de estudio el 4 de enero de 2027 y saldrá de gira mundial, «A Known Person», a partir de Bangkok el 16 y 17 de enero. La gira incluye 10 paradas en Asia y Australia, y una serie de videos promocionales empieza el 16 de diciembre."
+            }
+          }
+        },
+        {
+          "titre": "Ariane 6 doit lancer un satellite météo européen jeudi",
+          "resume": "Une fusée Ariane 6 doit décoller de Kourou, en Guyane française, le jeudi 17 décembre (soir, heure de l'Est) avec MetOp-SG B1, un satellite météorologique d'EUMETSAT destiné à une orbite polaire. La semaine compte une dizaine de lancements prévus dans le monde, dont des missions de SpaceX et de la Chine.",
+          "statut": "une_source",
+          "categories": [
+            "innovation"
+          ],
+          "pays": [
+            "FR",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Astronomy",
+              "url": "https://www.astronomy.com/whats-launching-this-week/europes-next-weather-satellite-rides-ariane-6/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "أريان 6 تستعد لإطلاق قمر صناعي أوروبي للأرصاد الجوية يوم الخميس",
+              "resume": "من المقرر أن ينطلق صاروخ أريان 6 من كورو في غويانا الفرنسية يوم الخميس 17 ديسمبر (مساء بتوقيت شرق أمريكا) حاملا القمر الصناعي MetOp-SG B1 للأرصاد الجوية التابع لـEUMETSAT، والموجّه إلى مدار قطبي. ويشهد الأسبوع نحو عشر عمليات إطلاق مبرمجة حول العالم، منها مهام لـSpaceX والصين."
+            },
+            "en": {
+              "titre": "Ariane 6 set to launch a European weather satellite Thursday",
+              "resume": "An Ariane 6 rocket is scheduled to lift off from Kourou, French Guiana, on Thursday, December 17 (evening, Eastern time) with MetOp-SG B1, an EUMETSAT weather satellite bound for a polar orbit. The week has about ten launches planned worldwide, including SpaceX and Chinese missions."
+            },
+            "es": {
+              "titre": "Ariane 6 lanzará un satélite meteorológico europeo el jueves",
+              "resume": "Un cohete Ariane 6 debe despegar de Kourou, en la Guayana Francesa, el jueves 17 de diciembre (noche, hora del Este) con MetOp-SG B1, un satélite meteorológico de EUMETSAT destinado a una órbita polar. La semana cuenta con una decena de lanzamientos previstos en el mundo, entre ellos misiones de SpaceX y de China."
+            }
+          }
+        },
+        {
+          "titre": "Des nanofils qui conduisent mieux que le cuivre",
+          "resume": "Des chercheurs de Stanford, avec des collaborateurs dont le fabricant de puces TSMC, rapportent dans la revue Nature que des nanorubans d'un matériau appelé phosphure de niobium voient leur résistance électrique diminuer à très petite échelle. Cette propriété pourrait aider à fabriquer des puces électroniques plus performantes que celles câblées en cuivre.",
+          "statut": "une_source",
+          "categories": [
+            "innovation",
+            "science_sante"
+          ],
+          "pays": [
+            "US",
+            "TW"
+          ],
+          "sources": [
+            {
+              "nom": "ScienceDaily (Stanford)",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "أسلاك نانوية توصل الكهرباء أفضل من النحاس",
+              "resume": "أفاد باحثون من جامعة ستانفورد، بالتعاون مع جهات منها شركة الرقائق TSMC، في مجلة Nature بأن أشرطة نانوية من مادة تسمى فوسفيد النيوبيوم تنخفض مقاومتها الكهربائية على نطاق صغير جدا. وقد تساعد هذه الخاصية على صنع رقائق إلكترونية أكثر أداء من تلك الموصولة بالنحاس."
+            },
+            "en": {
+              "titre": "Nanowires that conduct better than copper",
+              "resume": "Stanford researchers, with collaborators including chipmaker TSMC, report in the journal Nature that nanoribbons of a material called niobium phosphide see their electrical resistance decrease at very small scales. This property could help build electronic chips that perform better than those wired with copper."
+            },
+            "es": {
+              "titre": "Nanohilos que conducen mejor que el cobre",
+              "resume": "Investigadores de Stanford, con colaboradores entre ellos el fabricante de chips TSMC, informan en la revista Nature que nanocintas de un material llamado fosfuro de niobio ven disminuir su resistencia eléctrica a muy pequeña escala. Esta propiedad podría ayudar a fabricar chips electrónicos más eficientes que los cableados con cobre."
+            }
+          }
+        },
+        {
+          "titre": "Une planète de la taille de la Terre cachée au-delà de Neptune?",
+          "resume": "Une étude publiée dans les Monthly Notices of the Royal Astronomical Society propose, à partir de simulations, l'existence d'une planète de 1,5 à 2 fois la masse de la Terre, très loin au-delà de Neptune. Elle n'a pas été observée : c'est une hypothèse que l'observatoire Vera C. Rubin pourrait aider à vérifier.",
+          "statut": "une_source",
+          "categories": [
+            "science_sante"
+          ],
+          "pays": [
+            "AU",
+            "JP",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "ScienceDaily (Royal Astronomical Society)",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كوكب بحجم الأرض مختبئ وراء نبتون؟",
+              "resume": "تقترح دراسة نُشرت في مجلة Monthly Notices of the Royal Astronomical Society، استنادا إلى عمليات محاكاة، وجود كوكب تتراوح كتلته بين 1,5 و2 مرة كتلة الأرض، بعيدا جدا وراء نبتون. ولم يُرصد هذا الكوكب: إنها فرضية قد يساعد مرصد Vera C. Rubin على التحقق منها."
+            },
+            "en": {
+              "titre": "An Earth-sized planet hiding beyond Neptune?",
+              "resume": "A study published in the Monthly Notices of the Royal Astronomical Society proposes, based on simulations, the existence of a planet 1.5 to 2 times the mass of Earth, very far beyond Neptune. It has not been observed: it is a hypothesis that the Vera C. Rubin Observatory could help test."
+            },
+            "es": {
+              "titre": "¿Un planeta del tamaño de la Tierra escondido más allá de Neptuno?",
+              "resume": "Un estudio publicado en Monthly Notices of the Royal Astronomical Society propone, a partir de simulaciones, la existencia de un planeta de 1,5 a 2 veces la masa de la Tierra, muy lejos más allá de Neptuno. No ha sido observado: es una hipótesis que el observatorio Vera C. Rubin podría ayudar a verificar."
+            }
+          }
+        },
+        {
+          "titre": "Un médicament contre le diabète réduit une inflammation liée au cœur",
+          "resume": "Une petite étude pilote de l'Université Vanderbilt, publiée dans la revue Circulation, montre que l'empagliflozine a fait baisser en deux semaines des marqueurs d'inflammation des vaisseaux sanguins chez 16 femmes obèses et prédiabétiques. L'étude est très petite et ne prouve pas encore un effet sur les maladies du cœur; un essai plus large est en cours.",
+          "statut": "une_source",
+          "categories": [
+            "science_sante"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "ScienceDaily (Vanderbilt University Medical Center)",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "دواء للسكري يخفض التهابا مرتبطا بالقلب",
+              "resume": "أظهرت دراسة تجريبية صغيرة من جامعة فاندربيلت، نُشرت في مجلة Circulation، أن دواء إمباغليفلوزين خفّض خلال أسبوعين مؤشرات التهاب الأوعية الدموية لدى 16 امرأة مصابة بالسمنة وما قبل السكري. والدراسة صغيرة جدا ولا تثبت بعد تأثيرا على أمراض القلب؛ وهناك تجربة أوسع جارية."
+            },
+            "en": {
+              "titre": "A diabetes drug reduces heart-related inflammation",
+              "resume": "A small pilot study from Vanderbilt University, published in the journal Circulation, shows that empagliflozin lowered markers of blood-vessel inflammation within two weeks in 16 women with obesity and prediabetes. The study is very small and does not yet prove an effect on heart disease; a larger trial is under way."
+            },
+            "es": {
+              "titre": "Un medicamento contra la diabetes reduce una inflamación ligada al corazón",
+              "resume": "Un pequeño estudio piloto de la Universidad Vanderbilt, publicado en la revista Circulation, muestra que la empagliflozina redujo en dos semanas marcadores de inflamación de los vasos sanguíneos en 16 mujeres con obesidad y prediabetes. El estudio es muy pequeño y aún no demuestra un efecto sobre las enfermedades del corazón; hay un ensayo más amplio en curso."
+            }
+          }
+        },
+        {
+          "titre": "Air Canada prévoit 2,8 millions de passagers pendant les Fêtes",
+          "resume": "Air Canada prévoit transporter plus de 2,84 millions de clients entre le 18 décembre et le 7 janvier, soit environ 135 000 par jour, sur 22 294 vols. Les destinations soleil les plus populaires sont Cancún, Fort Lauderdale et Punta Cana.",
+          "statut": "une_source",
+          "categories": [
+            "aviation"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Air Canada (communiqué, GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/15/3421503/0/en/air-canada-prepares-for-a-busy-holiday-season-bringing-comfort-and-joy-to-over-2-8-million-customers-travelling.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "إير كندا تتوقع 2,8 مليون مسافر خلال الأعياد",
+              "resume": "تتوقع إير كندا نقل أكثر من 2,84 مليون عميل بين 18 ديسمبر و7 يناير، أي نحو 135 ألفا يوميا، على متن 22294 رحلة. وأكثر الوجهات المشمسة شعبية هي كانكون وفورت لودرديل وبونتا كانا."
+            },
+            "en": {
+              "titre": "Air Canada expects 2.8 million passengers over the holidays",
+              "resume": "Air Canada expects to carry more than 2.84 million customers between December 18 and January 7, or about 135,000 per day, on 22,294 flights. The most popular sun destinations are Cancún, Fort Lauderdale and Punta Cana."
+            },
+            "es": {
+              "titre": "Air Canada prevé 2,8 millones de pasajeros durante las fiestas",
+              "resume": "Air Canada prevé transportar a más de 2,84 millones de clientes entre el 18 de diciembre y el 7 de enero, es decir, unos 135.000 al día, en 22.294 vuelos. Los destinos de sol más populares son Cancún, Fort Lauderdale y Punta Cana."
+            }
+          }
+        },
+        {
+          "titre": "Airbus investit 200 millions de dollars pour accélérer l'A350",
+          "resume": "Airbus agrandit son usine de Kinston, en Caroline du Nord, qui fabrique des sections de fuselage et des longerons d'aile de l'A350, avec un investissement d'environ 200 millions de dollars et quelque 300 emplois. L'avionneur vise une cadence de 12 A350 par mois d'ici 2028.",
+          "statut": "une_source",
+          "categories": [
+            "aviation",
+            "economie"
+          ],
+          "pays": [
+            "US",
+            "FR"
+          ],
+          "sources": [
+            {
+              "nom": "Leeham News",
+              "url": "https://leehamnews.com/2026/12/15/airbus-boosts-u-s-manufacturing-capacity-to-support-a350-program/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "إيرباص تستثمر 200 مليون دولار لتسريع إنتاج A350",
+              "resume": "توسّع إيرباص مصنعها في كينستون بولاية كارولاينا الشمالية، الذي يصنع أقساما من جسم الطائرة A350 وعوارض أجنحتها، باستثمار يقارب 200 مليون دولار ونحو 300 وظيفة. وتهدف الشركة إلى وتيرة إنتاج تبلغ 12 طائرة A350 شهريا بحلول عام 2028."
+            },
+            "en": {
+              "titre": "Airbus invests 200 million dollars to speed up the A350",
+              "resume": "Airbus is expanding its plant in Kinston, North Carolina, which makes A350 fuselage sections and wing spars, with an investment of about 200 million dollars and some 300 jobs. The planemaker is aiming for a rate of 12 A350s per month by 2028."
+            },
+            "es": {
+              "titre": "Airbus invierte 200 millones de dólares para acelerar el A350",
+              "resume": "Airbus amplía su planta de Kinston, en Carolina del Norte, que fabrica secciones de fuselaje y largueros de ala del A350, con una inversión de unos 200 millones de dólares y unos 300 empleos. El fabricante apunta a un ritmo de 12 A350 al mes para 2028."
+            }
+          }
+        },
+        {
+          "titre": "Xbox Game Pass : deux jeux ajoutés le 15 décembre",
+          "resume": "« Doki Doki Literature Club Plus! » arrive dans Xbox Game Pass Ultimate et PC, et « Luna Abyss » passe au niveau Premium, depuis le 15 décembre. Cinq autres nouveautés sont sorties le même jour sur Xbox, dont « Sanitarium Enhanced ».",
+          "statut": "une_source",
+          "categories": [
+            "jeux_video"
+          ],
+          "pays": [
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Pure Xbox",
+              "url": "https://www.purexbox.com/news/2026/12/two-games-are-available-today-across-various-tiers-of-xbox-game-pass-december-15"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "Xbox Game Pass: إضافة لعبتين في 15 ديسمبر",
+              "resume": "وصلت لعبة «Doki Doki Literature Club Plus!» إلى Xbox Game Pass Ultimate وPC، وانتقلت «Luna Abyss» إلى مستوى Premium، ابتداء من 15 ديسمبر. وصدرت خمس ألعاب جديدة أخرى على Xbox في اليوم نفسه، من بينها «Sanitarium Enhanced»."
+            },
+            "en": {
+              "titre": "Xbox Game Pass: two games added on December 15",
+              "resume": "\"Doki Doki Literature Club Plus!\" arrives in Xbox Game Pass Ultimate and PC, and \"Luna Abyss\" moves to the Premium tier, as of December 15. Five other new releases came out the same day on Xbox, including \"Sanitarium Enhanced\"."
+            },
+            "es": {
+              "titre": "Xbox Game Pass: dos juegos añadidos el 15 de diciembre",
+              "resume": "«Doki Doki Literature Club Plus!» llega a Xbox Game Pass Ultimate y PC, y «Luna Abyss» pasa al nivel Premium, desde el 15 de diciembre. Otras cinco novedades salieron el mismo día en Xbox, entre ellas «Sanitarium Enhanced»."
+            }
+          }
+        },
+        {
+          "titre": "« Manor Lords » dévoile sa prochaine mise à jour",
+          "resume": "Le studio Slavic Magic et l'éditeur Hooded Horse ont présenté le 15 décembre la prochaine mise à jour du jeu de stratégie médiévale « Manor Lords », avant la version 1.0. Elle refait la diplomatie (traités et alliances avec l'IA), ajoute une nouvelle carte et modifie le commerce, les remparts et les sièges.",
+          "statut": "une_source",
+          "categories": [
+            "jeux_video"
+          ],
+          "pays": [
+            "PL",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Steam (annonce officielle)",
+              "url": "https://store.steampowered.com/news/app/1363080/view/654873763323578422?l=english"
+            },
+            {
+              "nom": "Simulation Daily",
+              "url": "https://simulationdaily.com/news/today-in-gaming-news-december-15-2026/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "«Manor Lords» تكشف عن تحديثها المقبل",
+              "resume": "قدّم استوديو Slavic Magic والناشر Hooded Horse في 15 ديسمبر التحديث المقبل للعبة الاستراتيجية الوسيطية «Manor Lords»، قبل الإصدار 1.0. ويعيد التحديث تصميم الدبلوماسية (معاهدات وتحالفات مع الذكاء الاصطناعي)، ويضيف خريطة جديدة، ويعدّل التجارة والأسوار والحصارات."
+            },
+            "en": {
+              "titre": "\"Manor Lords\" unveils its next update",
+              "resume": "Studio Slavic Magic and publisher Hooded Horse presented on December 15 the next update of the medieval strategy game \"Manor Lords\", ahead of version 1.0. It reworks diplomacy (treaties and alliances with the AI), adds a new map and changes trade, town walls and sieges."
+            },
+            "es": {
+              "titre": "«Manor Lords» presenta su próxima actualización",
+              "resume": "El estudio Slavic Magic y la editora Hooded Horse presentaron el 15 de diciembre la próxima actualización del juego de estrategia medieval «Manor Lords», antes de la versión 1.0. Rehace la diplomacia (tratados y alianzas con la IA), añade un nuevo mapa y modifica el comercio, las murallas y los asedios."
+            }
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "intro": "Premier numéro. Utilise ⚙️ pour choisir tes sujets et tes pays.",
       "items": [
