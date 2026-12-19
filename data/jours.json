@@ -1,6 +1,2360 @@
 {
   "jours": [
     {
+      "date": "2026-12-19",
+      "intro": "L'ONU se prépare à nommer une secrétaire générale par intérim et approuve le départ des Casques bleus du Liban. Au Maroc : TMSA devient l'actionnaire majoritaire de Marsa Maroc et une nouvelle alerte neige est lancée. Aussi : départ canon pour « Avengers: Doomsday », Wall Street en hausse, première Coupe MLS pour Vancouver et suspension de la ministre québécoise Anne Nguyen.",
+      "traductions": {
+        "ar": {
+          "intro": "الأمم المتحدة تستعد لتعيين أمينة عامة بالنيابة وتوافق على انسحاب قوات حفظ السلام من لبنان. في المغرب: TMSA تصبح المساهم الأكبر في مرسى ماروك وإنذار جديد بتساقط الثلوج. وأيضا: انطلاقة قوية لفيلم « Avengers: Doomsday »، ووول ستريت في ارتفاع، وأول كأس MLS لفانكوفر، وتعليق مهام الوزيرة الكيبيكية آن نغوين."
+        },
+        "en": {
+          "intro": "The UN is preparing to appoint an interim secretary-general and approves the departure of peacekeepers from Lebanon. In Morocco: TMSA becomes the majority shareholder of Marsa Maroc and a new snow alert is issued. Also: a blockbuster start for « Avengers: Doomsday », Wall Street up, a first MLS Cup for Vancouver and the suspension of Quebec minister Anne Nguyen."
+        },
+        "es": {
+          "intro": "La ONU se prepara para nombrar a una secretaria general interina y aprueba la salida de los cascos azules del Líbano. En Marruecos: TMSA se convierte en el accionista mayoritario de Marsa Maroc y se lanza una nueva alerta por nieve. Además: arranque arrollador de « Avengers: Doomsday », Wall Street al alza, primera Copa MLS para Vancouver y suspensión de la ministra quebequense Anne Nguyen."
+        }
+      },
+      "items": [
+        {
+          "titre": "ONU : faute d'accord sur le successeur de Guterres, une secrétaire générale par intérim",
+          "resume": "Après 11 votes ratés depuis juillet, le Conseil de sécurité de l'ONU s'apprête à nommer une dirigeante par intérim pour remplacer António Guterres, dont le mandat finit le 31 décembre. Selon des diplomates, la Guyanienne Catherine Pollard, haute fonctionnaire de l'ONU depuis 1989, serait choisie lundi pour deux mois renouvelables, puis l'Assemblée générale devra approuver. Ce serait une première depuis 1961.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "MONDE",
+            "US",
+            "RU",
+            "CN",
+            "FR",
+            "GB"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+            },
+            {
+              "nom": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/"
+            },
+            {
+              "nom": "The Irish Times",
+              "url": "https://www.irishtimes.com/world/us/2026/12/17/un-may-appoint-first-caretaker-secretary-general-in-65-years-as-security-council-remains-deadlocked/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الأمم المتحدة: تعذّر الاتفاق على خليفة غوتيريش وتعيين أمينة عامة بالنيابة",
+              "resume": "بعد 11 تصويتا فاشلا منذ يوليو، يستعد مجلس الأمن الدولي لتعيين قائدة بالنيابة لخلافة أنطونيو غوتيريش، الذي تنتهي ولايته في 31 ديسمبر. ووفقا لدبلوماسيين، سيتم يوم الاثنين اختيار الغيانية كاثرين بولارد، الموظفة الرفيعة في الأمم المتحدة منذ 1989، لمدة شهرين قابلة للتجديد، على أن توافق الجمعية العامة بعد ذلك. وسيكون ذلك سابقة منذ عام 1961."
+            },
+            "en": {
+              "titre": "UN: with no deal on Guterres's successor, an interim secretary-general",
+              "resume": "After 11 failed votes since July, the UN Security Council is preparing to name an interim leader to replace António Guterres, whose term ends on December 31. According to diplomats, Guyana's Catherine Pollard, a senior UN official since 1989, would be chosen on Monday for two renewable months, after which the General Assembly must approve. It would be a first since 1961."
+            },
+            "es": {
+              "titre": "ONU: sin acuerdo sobre el sucesor de Guterres, una secretaria general interina",
+              "resume": "Tras 11 votaciones fallidas desde julio, el Consejo de Seguridad de la ONU se prepara para nombrar a una dirigente interina que reemplace a António Guterres, cuyo mandato termina el 31 de diciembre. Según diplomáticos, la guyanesa Catherine Pollard, alta funcionaria de la ONU desde 1989, sería elegida el lunes por dos meses renovables, y luego la Asamblea General deberá aprobarlo. Sería la primera vez desde 1961."
+            }
+          }
+        },
+        {
+          "titre": "Liban : l'ONU adopte le plan de retrait de la FINUL, présente depuis 1978",
+          "resume": "Le Conseil de sécurité de l'ONU a adopté vendredi une résolution française qui encadre le départ de la FINUL, dont le mandat prend fin le 31 décembre. Ses quelque 7 500 Casques bleus partiront graduellement d'ici la fin de 2027, tout en continuant d'aider au déminage et de soutenir la marine libanaise. Israël a salué le vote, alors que le Hezbollah juge le texte « extrêmement dangereux ».",
+          "statut": "confirme",
+          "categories": [
+            "politique",
+            "guerres"
+          ],
+          "pays": [
+            "LB",
+            "IL",
+            "FR",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Al-Monitor",
+              "url": "https://www.al-monitor.com/originals/2026/12/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council"
+            },
+            {
+              "nom": "The Times of Israel",
+              "url": "https://www.timesofisrael.com/liveblog_entry/security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/"
+            },
+            {
+              "nom": "The Jerusalem Post",
+              "url": "https://www.jpost.com/middle-east/article-918665"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "لبنان: الأمم المتحدة تعتمد خطة انسحاب اليونيفيل الموجودة منذ 1978",
+              "resume": "اعتمد مجلس الأمن الدولي يوم الجمعة قرارا فرنسيا ينظّم رحيل قوة اليونيفيل، التي تنتهي ولايتها في 31 ديسمبر. وسيغادر جنود حفظ السلام البالغ عددهم نحو 7500 تدريجيا بحلول نهاية 2027، مع مواصلة المساعدة في إزالة الألغام ودعم البحرية اللبنانية. ورحّبت إسرائيل بالتصويت، في حين اعتبر حزب الله النص « بالغ الخطورة »."
+            },
+            "en": {
+              "titre": "Lebanon: UN adopts withdrawal plan for UNIFIL, present since 1978",
+              "resume": "The UN Security Council on Friday adopted a French resolution setting the terms for the departure of UNIFIL, whose mandate ends on December 31. Its roughly 7,500 peacekeepers will leave gradually by the end of 2027, while still helping with demining and supporting the Lebanese navy. Israel welcomed the vote, while Hezbollah called the text \"extremely dangerous\"."
+            },
+            "es": {
+              "titre": "Líbano: la ONU adopta el plan de retirada de la FINUL, presente desde 1978",
+              "resume": "El Consejo de Seguridad de la ONU adoptó el viernes una resolución francesa que regula la salida de la FINUL, cuyo mandato termina el 31 de diciembre. Sus cerca de 7.500 cascos azules se irán gradualmente antes de finales de 2027, mientras siguen ayudando en el desminado y apoyando a la marina libanesa. Israel celebró la votación, mientras que Hezbolá calificó el texto de \"extremadamente peligroso\"."
+            }
+          }
+        },
+        {
+          "titre": "« Avengers: Doomsday » en route vers le plus gros premier week-end de l'histoire",
+          "resume": "Après un record de 75 M$ US en avant-premières jeudi, « Avengers: Doomsday » aurait récolté environ 100 M$ US vendredi en Amérique du Nord, selon les estimations de Deadline. Le film de Marvel vise maintenant de 360 à 380 M$ US pour son premier week-end, ce qui égalerait ou battrait le record de 360 M$ US de « Spider-Man: Brand New Day ». Les chiffres définitifs seront connus lundi.",
+          "statut": "confirme",
+          "categories": [
+            "films"
+          ],
+          "pays": [
+            "US",
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Deadline",
+              "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+            },
+            {
+              "nom": "Forbes",
+              "url": "https://www.forbes.com/sites/timlammers/2026/12/18/avengers-doomsday-eyes-as-much-as-380-million-in-opening-weekend/"
+            },
+            {
+              "nom": "Dark Horizons",
+              "url": "https://www.darkhorizons.com/avengers-dune-box-office-estimates-are-in/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "«أفنجرز: دومزداي» في طريقه إلى أكبر عطلة افتتاحية في التاريخ",
+              "resume": "بعد رقم قياسي بلغ 75 مليون دولار أمريكي في العروض الأولى يوم الخميس، يكون فيلم «أفنجرز: دومزداي» قد حقق نحو 100 مليون دولار أمريكي يوم الجمعة في أمريكا الشمالية، وفق تقديرات موقع ديدلاين. ويستهدف فيلم مارفل الآن ما بين 360 و380 مليون دولار أمريكي في عطلته الأولى، ما سيعادل أو يتجاوز الرقم القياسي البالغ 360 مليون دولار أمريكي لفيلم «سبايدر مان: براند نيو داي». وستُعرف الأرقام النهائية يوم الاثنين."
+            },
+            "en": {
+              "titre": "\"Avengers: Doomsday\" heads for the biggest opening weekend in history",
+              "resume": "After a record $75 million US in previews on Thursday, \"Avengers: Doomsday\" reportedly took in about $100 million US on Friday in North America, according to Deadline estimates. The Marvel film is now aiming for $360 million to $380 million US in its first weekend, which would match or beat the $360 million US record of \"Spider-Man: Brand New Day\". Final figures will be known Monday."
+            },
+            "es": {
+              "titre": "\"Avengers: Doomsday\" va camino del mayor fin de semana de estreno de la historia",
+              "resume": "Tras un récord de 75 millones de dólares estadounidenses en preestrenos el jueves, \"Avengers: Doomsday\" habría recaudado unos 100 millones de dólares estadounidenses el viernes en Norteamérica, según las estimaciones de Deadline. La película de Marvel apunta ahora a entre 360 y 380 millones de dólares estadounidenses en su primer fin de semana, lo que igualaría o superaría el récord de 360 millones de dólares estadounidenses de \"Spider-Man: Brand New Day\". Las cifras definitivas se conocerán el lunes."
+            }
+          }
+        },
+        {
+          "titre": "Ports : TMSA prend plus de 50 % du capital de Marsa Maroc",
+          "resume": "L'État a annoncé vendredi une réorganisation de ses participations dans trois sociétés portuaires au profit de TMSA Holding, le groupe de Tanger Med. TMSA passe de 35 % à plus de 50 % du capital de Marsa Maroc, notamment grâce à un bloc de 3,35 % acheté en bourse jeudi à 812,3 dirhams l'action (près de 2 milliards de dirhams). Sa part dans Tanger Med Port Authority monte de 57,8 % à 70,2 % et celle dans Nador West Med de 14,6 % à 33,1 %, l'État y restant le principal actionnaire.",
+          "statut": "confirme",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Médias24",
+              "url": "https://medias24.com/2026/12/18/letat-reorganise-ses-participations-tmsa-depasse-desormais-les-50-du-capital-de-marsa-maroc-1804639"
+            },
+            {
+              "nom": "Hespress FR",
+              "url": "https://fr.hespress.com/500934-letat-et-tmsa-holding-reorganisent-lactionnariat-dans-marsa-maroc-tanger-med-et-nador-west-med.html"
+            },
+            {
+              "nom": "TelQuel",
+              "url": "https://telquel.ma/instant-t/2026/12/18/marsa-maroc-plus-de-la-moitie-du-capital-desormais-detenue-par-tmsa_2023571"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الموانئ: TMSA تستحوذ على أكثر من 50 في المائة من رأسمال مرسى المغرب",
+              "resume": "أعلنت الدولة يوم الجمعة إعادة تنظيم مساهماتها في ثلاث شركات مينائية لفائدة TMSA Holding، مجموعة طنجة المتوسط. وارتفعت حصة TMSA في رأسمال مرسى المغرب من 35 في المائة إلى أكثر من 50 في المائة، لا سيما بفضل كتلة بنسبة 3,35 في المائة اشترتها في البورصة يوم الخميس بسعر 812,3 درهما للسهم (قرابة 2 مليار درهم). وارتفعت حصتها في سلطة ميناء طنجة المتوسط من 57,8 في المائة إلى 70,2 في المائة، وفي الناظور غرب المتوسط من 14,6 في المائة إلى 33,1 في المائة، مع بقاء الدولة المساهم الرئيسي فيها."
+            },
+            "en": {
+              "titre": "Ports: TMSA takes more than 50% of Marsa Maroc's capital",
+              "resume": "The Moroccan state announced on Friday a reorganization of its stakes in three port companies in favour of TMSA Holding, the Tanger Med group. TMSA goes from 35% to more than 50% of Marsa Maroc's capital, notably through a 3.35% block bought on the stock exchange on Thursday at 812.3 dirhams per share (nearly 2 billion dirhams). Its stake in Tanger Med Port Authority rises from 57.8% to 70.2% and its stake in Nador West Med from 14.6% to 33.1%, with the state remaining the main shareholder there."
+            },
+            "es": {
+              "titre": "Puertos: TMSA toma más del 50 % del capital de Marsa Maroc",
+              "resume": "El Estado marroquí anunció el viernes una reorganización de sus participaciones en tres sociedades portuarias en favor de TMSA Holding, el grupo de Tanger Med. TMSA pasa del 35 % a más del 50 % del capital de Marsa Maroc, en particular gracias a un bloque del 3,35 % comprado en bolsa el jueves a 812,3 dírhams por acción (casi 2.000 millones de dírhams). Su participación en Tanger Med Port Authority sube del 57,8 % al 70,2 % y la de Nador West Med del 14,6 % al 33,1 %, donde el Estado sigue siendo el principal accionista."
+            }
+          }
+        },
+        {
+          "titre": "Wall Street termine la semaine en hausse : le S&P 500 repasse au-dessus de 7 300 points",
+          "resume": "Les marchés américains ont aligné une troisième séance de gains vendredi. Le Dow Jones a pris 600,84 points (+1,2 %) à 49 574,63, le S&P 500 a gagné 1,5 % à 7 301,33 et le Nasdaq a avancé de 1,9 % à 24 888,18. Sur la semaine, le Nasdaq grimpe de 5,5 % et le S&P 500 de 3,3 %, malgré une chute de 6,2 % de l'action de Micron.",
+          "statut": "confirme",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "US",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "AP (WRAL)",
+              "url": "https://www.wral.com/news/ap/d4b68-how-major-us-stock-indexes-fared-friday-12-18-2026/"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "وول ستريت تختتم الأسبوع على ارتفاع: مؤشر ستاندرد آند بورز 500 يعود فوق 7300 نقطة",
+              "resume": "سجلت الأسواق الأمريكية جلسة ثالثة من المكاسب يوم الجمعة. فقد ارتفع مؤشر داو جونز 600,84 نقطة (+1,2 %) إلى 49574,63، وصعد ستاندرد آند بورز 500 بنسبة 1,5 % إلى 7301,33، وتقدم ناسداك بنسبة 1,9 % إلى 24888,18. وعلى مدى الأسبوع، ارتفع ناسداك 5,5 % وستاندرد آند بورز 500 بنسبة 3,3 %، رغم تراجع سهم ميكرون بنسبة 6,2 %."
+            },
+            "en": {
+              "titre": "Wall Street ends the week higher: the S&P 500 climbs back above 7,300 points",
+              "resume": "US markets posted a third straight session of gains on Friday. The Dow Jones rose 600.84 points (+1.2%) to 49,574.63, the S&P 500 gained 1.5% to 7,301.33 and the Nasdaq advanced 1.9% to 24,888.18. For the week, the Nasdaq rose 5.5% and the S&P 500 3.3%, despite a 6.2% drop in Micron shares."
+            },
+            "es": {
+              "titre": "Wall Street cierra la semana al alza: el S&P 500 vuelve a superar los 7.300 puntos",
+              "resume": "Los mercados estadounidenses encadenaron una tercera sesión de ganancias el viernes. El Dow Jones subió 600,84 puntos (+1,2 %) hasta 49.574,63, el S&P 500 ganó un 1,5 % hasta 7.301,33 y el Nasdaq avanzó un 1,9 % hasta 24.888,18. En la semana, el Nasdaq sube un 5,5 % y el S&P 500 un 3,3 %, pese a una caída del 6,2 % de la acción de Micron."
+            }
+          }
+        },
+        {
+          "titre": "Québec : Anne Nguyen suspendue du Conseil des ministres, le DGEQ ouvre une enquête",
+          "resume": "Le premier ministre Paul St-Pierre Plamondon a suspendu vendredi Anne Nguyen de ses fonctions de ministre déléguée à l'Intelligence artificielle et au Numérique, le temps de faire la lumière sur des doutes entourant son CV. Le Directeur général des élections du Québec a ouvert une enquête pour vérifier si de fausses déclarations ont été faites; si elle est reconnue coupable de manœuvre électorale frauduleuse, son élection pourrait être annulée. Alain Therrien, président du Conseil du trésor, reprend ses dossiers, et la députée de Prévost affirme n'avoir « jamais menti » sur son CV.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Radio-Canada",
+              "url": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon"
+            },
+            {
+              "nom": "Le Devoir",
+              "url": "https://www.ledevoir.com/politique/quebec/1033526/anne-nguyen-suspendue-conseil-ministres-enquete-dgeq-curriculum-vitae"
+            },
+            {
+              "nom": "Le Canada Français (La Presse canadienne)",
+              "url": "https://www.canadafrancais.com/nouvelles-nationales/le-dgeq-ouvre-une-enquete-sur-anne-nguyen/"
+            },
+            {
+              "nom": "CTV News",
+              "url": "https://www.ctvnews.ca/montreal/politics/article/anne-nguyen-suspended-until-allegations-she-embellished-her-resume-are-resolved/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كيبك: تعليق عضوية آن نغوين في مجلس الوزراء، والمدير العام للانتخابات يفتح تحقيقا",
+              "resume": "علّق رئيس الوزراء بول سان بيير بلاموندون يوم الجمعة مهام آن نغوين بصفتها الوزيرة المنتدبة للذكاء الاصطناعي والرقمنة، ريثما يتم توضيح الشكوك المحيطة بسيرتها الذاتية. وفتح المدير العام للانتخابات في كيبك تحقيقا للتحقق مما إذا كانت قد أُدلي بتصريحات كاذبة؛ وإذا ثبتت إدانتها بمناورة انتخابية احتيالية، فقد يُلغى انتخابها. ويتولى ألان تيريان، رئيس مجلس الخزينة، ملفاتها، فيما تؤكد نائبة دائرة بريفو أنها «لم تكذب أبدا» في سيرتها الذاتية."
+            },
+            "en": {
+              "titre": "Quebec: Anne Nguyen suspended from cabinet as the DGEQ opens an investigation",
+              "resume": "Premier Paul St-Pierre Plamondon on Friday suspended Anne Nguyen from her duties as minister delegate for Artificial Intelligence and Digital Affairs while doubts about her CV are cleared up. Quebec's chief electoral officer (DGEQ) opened an investigation to determine whether false statements were made; if she is found guilty of fraudulent electoral manoeuvring, her election could be annulled. Alain Therrien, president of the Treasury Board, takes over her files, and the MNA for Prévost says she has \"never lied\" on her CV."
+            },
+            "es": {
+              "titre": "Quebec: Anne Nguyen suspendida del Consejo de Ministros, el DGEQ abre una investigación",
+              "resume": "El primer ministro Paul St-Pierre Plamondon suspendió el viernes a Anne Nguyen de sus funciones de ministra delegada de Inteligencia Artificial y Asuntos Digitales, mientras se aclaran las dudas sobre su currículum. El Director General de Elecciones de Quebec abrió una investigación para verificar si se hicieron declaraciones falsas; si se la declara culpable de maniobra electoral fraudulenta, su elección podría anularse. Alain Therrien, presidente del Consejo del Tesoro, asume sus expedientes, y la diputada de Prévost afirma que \"nunca mintió\" en su currículum."
+            }
+          }
+        },
+        {
+          "titre": "MLS : les Whitecaps de Vancouver remportent leur première Coupe MLS",
+          "resume": "Les Whitecaps de Vancouver ont gagné vendredi soir la première Coupe MLS de leur histoire en battant le Revolution de la Nouvelle-Angleterre 1-0 au BC Place, devant 54 620 spectateurs. Le défenseur uruguayen Mathías Laborda, entré en première demie à la place d'Edier Ocampo, blessé, a marqué le seul but à la 63e minute et a été nommé joueur du match. Le Revolution perd sa sixième finale de la Coupe MLS.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "CA",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "ESPN",
+              "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution"
+            },
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer"
+            },
+            {
+              "nom": "The Boston Globe",
+              "url": "https://www.bostonglobe.com/2026/12/18/sports/mls-cup-final-revolution-whitecaps-game-score/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الأمريكي: فانكوفر وايتكابس يحرز أول كأس MLS في تاريخه",
+              "resume": "فاز فانكوفر وايتكابس مساء الجمعة بأول كأس MLS في تاريخه بعد تغلبه على نيو إنغلاند ريفولوشن 1-0 على ملعب بي سي بليس، أمام 54 620 متفرجا. وسجل المدافع الأوروغوياني ماتياس لابوردا، الذي دخل في الشوط الأول بدلا من إدير أوكامبو المصاب، الهدف الوحيد في الدقيقة 63 واختير أفضل لاعب في المباراة. وخسر ريفولوشن سادس نهائي له في كأس MLS."
+            },
+            "en": {
+              "titre": "MLS: Vancouver Whitecaps win their first MLS Cup",
+              "resume": "The Vancouver Whitecaps won the first MLS Cup in their history on Friday night, beating the New England Revolution 1-0 at BC Place in front of 54,620 fans. Uruguayan defender Mathías Laborda, who came on in the first half for the injured Edier Ocampo, scored the only goal in the 63rd minute and was named player of the match. The Revolution lost their sixth MLS Cup final."
+            },
+            "es": {
+              "titre": "MLS: los Vancouver Whitecaps ganan su primera Copa MLS",
+              "resume": "Los Vancouver Whitecaps ganaron el viernes por la noche la primera Copa MLS de su historia al vencer 1-0 al New England Revolution en el BC Place, ante 54.620 espectadores. El defensa uruguayo Mathías Laborda, que entró en la primera parte en lugar del lesionado Edier Ocampo, marcó el único gol en el minuto 63 y fue elegido jugador del partido. El Revolution pierde su sexta final de la Copa MLS."
+            }
+          }
+        },
+        {
+          "titre": "Trump réclame la loi de défense pour « finir le travail » en Iran",
+          "resume": "Vendredi à Mar-a-Lago, en Floride, Donald Trump a demandé au Congrès d'adopter la loi annuelle sur la défense pour « finir le travail » avec l'Iran, qu'il a qualifié de « nation en échec » sans armée. Le texte a été rejeté trois fois cette semaine à la Chambre des représentants, notamment parce que des démocrates veulent limiter les fonds pour les opérations offensives contre l'Iran. Trump n'a annoncé aucune nouvelle action militaire.",
+          "statut": "confirme",
+          "categories": [
+            "politique",
+            "guerres"
+          ],
+          "pays": [
+            "US",
+            "IR"
+          ],
+          "sources": [
+            {
+              "nom": "Iran International",
+              "url": "https://www.iranintl.com/en/202612188854"
+            },
+            {
+              "nom": "The Jerusalem Post",
+              "url": "https://www.jpost.com/international/article-918672"
+            },
+            {
+              "nom": "Federal News Network",
+              "url": "https://federalnewsnetwork.com/congress/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ترامب يطالب بقانون الدفاع « لإنهاء المهمة » في إيران",
+              "resume": "طالب دونالد ترامب يوم الجمعة في مارالاغو بولاية فلوريدا الكونغرس بإقرار قانون الدفاع السنوي « لإنهاء المهمة » مع إيران، التي وصفها بأنها « دولة فاشلة » بلا جيش. وقد رُفض النص ثلاث مرات هذا الأسبوع في مجلس النواب، خصوصا لأن ديمقراطيين يريدون تقييد تمويل العمليات الهجومية ضد إيران. ولم يعلن ترامب أي عمل عسكري جديد."
+            },
+            "en": {
+              "titre": "Trump demands defense bill to \"finish the job\" in Iran",
+              "resume": "On Friday at Mar-a-Lago, Florida, Donald Trump asked Congress to pass the annual defense bill so the United States can \"finish the job\" with Iran, which he called a \"failed nation\" with no military. The bill was rejected three times this week in the House of Representatives, partly because Democrats want to limit funding for offensive operations against Iran. Trump announced no new military action."
+            },
+            "es": {
+              "titre": "Trump exige la ley de defensa para \"terminar el trabajo\" en Irán",
+              "resume": "El viernes en Mar-a-Lago, Florida, Donald Trump pidió al Congreso aprobar la ley anual de defensa para \"terminar el trabajo\" con Irán, al que calificó de \"nación fallida\" sin ejército. El texto fue rechazado tres veces esta semana en la Cámara de Representantes, en parte porque los demócratas quieren limitar los fondos para operaciones ofensivas contra Irán. Trump no anunció ninguna nueva acción militar."
+            }
+          }
+        },
+        {
+          "titre": "Anthropic dépasse les 2 000 milliards $US en Bourse à la veille de son entrée dans le Nasdaq-100",
+          "resume": "L'action d'Anthropic, le créateur de l'assistant Claude, a bondi d'environ 12,8 % vendredi pour clôturer au record de 155,07 $US. Sa valeur boursière atteint ainsi environ 2 070 milliards $US, un premier passage au-dessus des 2 000 milliards depuis son entrée en Bourse du 19 novembre, qui avait levé quelque 81 milliards $US. Le titre doit faire son entrée dans l'indice Nasdaq-100 à l'ouverture lundi.",
+          "statut": "confirme",
+          "categories": [
+            "innovation",
+            "finance"
+          ],
+          "pays": [
+            "US",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Yahoo Finance (New York Post)",
+              "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html"
+            },
+            {
+              "nom": "Business Today",
+              "url": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "أنثروبيك تتجاوز 2000 مليار دولار في البورصة عشية دخولها مؤشر ناسداك 100",
+              "resume": "قفز سهم أنثروبيك، الشركة المطورة للمساعد Claude، بنحو 12,8 % يوم الجمعة ليغلق عند مستوى قياسي بلغ 155,07 دولارا. وبذلك بلغت قيمتها السوقية نحو 2070 مليار دولار، لتتجاوز عتبة 2000 مليار لأول مرة منذ طرحها في البورصة في 19 نوفمبر، الذي جمع نحو 81 مليار دولار. ومن المقرر أن يدخل السهم مؤشر ناسداك 100 عند الافتتاح يوم الاثنين."
+            },
+            "en": {
+              "titre": "Anthropic tops 2,000 billion US dollars in market value on the eve of joining the Nasdaq-100",
+              "resume": "Shares of Anthropic, the maker of the Claude assistant, jumped about 12.8% on Friday to close at a record 155.07 US dollars. Its market value thus reached about 2,070 billion US dollars, the first time above 2,000 billion since its November 19 stock market debut, which raised some 81 billion US dollars. The stock is set to join the Nasdaq-100 index at Monday's open."
+            },
+            "es": {
+              "titre": "Anthropic supera los 2.000 millones de millones de dólares en bolsa en vísperas de entrar en el Nasdaq-100",
+              "resume": "La acción de Anthropic, creadora del asistente Claude, se disparó cerca de un 12,8 % el viernes y cerró en un récord de 155,07 dólares. Su valor bursátil alcanza así unos 2.070 millones de millones de dólares, la primera vez por encima de los 2.000 millones de millones desde su salida a bolsa del 19 de noviembre, que recaudó unos 81.000 millones de dólares. El título debe entrar en el índice Nasdaq-100 en la apertura del lunes."
+            }
+          }
+        },
+        {
+          "titre": "Nouvelle alerte orange : jusqu'à 20 cm de neige et rafales de 85 km/h dimanche",
+          "resume": "La Direction générale de la météorologie a émis vendredi une nouvelle alerte orange pour dimanche : il pourrait tomber de 15 à 20 cm de neige au-dessus de 1 800 mètres à Midelt, Boulemane et Ifrane, et de 5 à 15 cm à Taza, Béni Mellal, Séfrou, Al Hoceïma, Guercif et Azilal. Des rafales de 75 à 85 km/h sont aussi prévues dans 11 provinces, dont Ouarzazate, Nador, Figuig et Tinghir. Samedi, des pluies et quelques flocons étaient attendus sur le Rif et le Moyen Atlas, avec une mer très agitée la nuit au nord de Tan-Tan.",
+          "statut": "confirme",
+          "categories": [
+            "environnement"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "TelQuel",
+              "url": "https://telquel.ma/instant-t/2026/12/18/neige-et-fortes-rafales-de-vent-dimanche-dans-certaines-provinces-du-maroc_2023743"
+            },
+            {
+              "nom": "Médias24",
+              "url": "https://medias24.com/2026/12/18/chutes-de-neige-et-fortes-rafales-de-vent-dans-plusieurs-provinces-ce-dimanche-1804817"
+            },
+            {
+              "nom": "Le360 (MAP)",
+              "url": "https://fr.le360.ma/societe/meteo-un-samedi-19-decembre-pluvieux-dans-plusieurs-regions-quelques-flocons-sur-le-rif-et-le-moyen_RP2C66G5WBFNLJ3CCEUQP26WAE/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "إنذار برتقالي جديد: ما يصل إلى 20 سم من الثلوج وهبات رياح بسرعة 85 كلم/س يوم الأحد",
+              "resume": "أصدرت المديرية العامة للأرصاد الجوية يوم الجمعة إنذارا برتقاليا جديدا ليوم الأحد: قد تتساقط ثلوج بسمك 15 إلى 20 سم فوق 1800 متر في ميدلت وبولمان وإفران، ومن 5 إلى 15 سم في تازة وبني ملال وصفرو والحسيمة وجرسيف وأزيلال. كما يُرتقب هبوب رياح بسرعة 75 إلى 85 كلم/س في 11 إقليما، من بينها ورزازات والناظور وفجيج وتنغير. ويوم السبت، كان من المنتظر تساقط أمطار وبعض الندف الثلجية على الريف والأطلس المتوسط، مع بحر هائج جدا ليلا شمال طانطان."
+            },
+            "en": {
+              "titre": "New orange alert: up to 20 cm of snow and 85 km/h gusts on Sunday",
+              "resume": "Morocco's General Directorate of Meteorology issued a new orange alert on Friday for Sunday: 15 to 20 cm of snow could fall above 1,800 metres in Midelt, Boulemane and Ifrane, and 5 to 15 cm in Taza, Beni Mellal, Sefrou, Al Hoceima, Guercif and Azilal. Gusts of 75 to 85 km/h are also expected in 11 provinces, including Ouarzazate, Nador, Figuig and Tinghir. On Saturday, rain and a few snowflakes were expected over the Rif and the Middle Atlas, with very rough seas at night north of Tan-Tan."
+            },
+            "es": {
+              "titre": "Nueva alerta naranja: hasta 20 cm de nieve y rachas de 85 km/h el domingo",
+              "resume": "La Dirección General de Meteorología emitió el viernes una nueva alerta naranja para el domingo: podrían caer de 15 a 20 cm de nieve por encima de 1.800 metros en Midelt, Boulemane e Ifrane, y de 5 a 15 cm en Taza, Beni Mellal, Sefrou, Alhucemas, Guercif y Azilal. También se prevén rachas de 75 a 85 km/h en 11 provincias, entre ellas Uarzazat, Nador, Figuig y Tinghir. El sábado se esperaban lluvias y algunos copos sobre el Rif y el Atlas Medio, con mar muy agitado por la noche al norte de Tan-Tan."
+            }
+          }
+        },
+        {
+          "titre": "Mort de l'actrice québécoise Geneviève Bujold à 84 ans",
+          "resume": "L'actrice née à Montréal Geneviève Bujold est morte vendredi chez elle, à Los Angeles, à 84 ans, a annoncé sa famille, sans préciser la cause. Révélée au monde par « Anne des mille jours » (1969), qui lui a valu une nomination aux Oscars et un Golden Globe, elle a aussi brillé dans « Kamouraska » de Claude Jutra et « Faux-semblants » de David Cronenberg. Elle avait reçu en 2018 le Prix du Gouverneur général pour l'ensemble de sa carrière.",
+          "statut": "confirme",
+          "categories": [
+            "people",
+            "films"
+          ],
+          "pays": [
+            "CA",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Radio-Canada",
+              "url": "https://ici.radio-canada.ca/article/info/1938607/genevieve-bujold-mort-deces-actrice"
+            },
+            {
+              "nom": "Deadline (via Yahoo)",
+              "url": "https://yahoo.com/entertainment/celebrity/deaths-obituaries/articles/genevi-ve-bujold-dies-anne-185321105.html"
+            },
+            {
+              "nom": "USA Today (via Yahoo)",
+              "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/genevi-ve-bujold-oscar-nominated-234459643.html"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "Radio-Canada (archives) : Geneviève Bujold à la première du film « Anne des mille jours » en 1970",
+              "url": "https://ici.radio-canada.ca/videos/1-10839636/genevieve-bujold-a-premiere-film-anne-mille-jours-en-1970"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "وفاة الممثلة الكيبيكية جنفييف بوجولد عن 84 عاما",
+              "resume": "توفيت الممثلة المولودة في مونتريال جنفييف بوجولد يوم الجمعة في منزلها بلوس أنجلوس عن 84 عاما، حسبما أعلنت عائلتها، دون الكشف عن السبب. وقد عرفها العالم من خلال فيلم «آن الألف يوم» (1969) الذي نالت عنه ترشيحا لجائزة الأوسكار وجائزة غولدن غلوب، كما تألقت في «كاموراسكا» لكلود جوترا و«Dead Ringers» لديفيد كروننبرغ. وكانت قد حصلت سنة 2018 على جائزة الحاكم العام عن مجمل مسيرتها."
+            },
+            "en": {
+              "titre": "Quebec actress Geneviève Bujold dies at 84",
+              "resume": "Montreal-born actress Geneviève Bujold died Friday at her home in Los Angeles at age 84, her family announced, without giving a cause. Brought to worldwide attention by \"Anne of the Thousand Days\" (1969), which earned her an Oscar nomination and a Golden Globe, she also shone in Claude Jutra's \"Kamouraska\" and David Cronenberg's \"Dead Ringers\". In 2018 she received the Governor General's award for lifetime achievement."
+            },
+            "es": {
+              "titre": "Muere la actriz quebequense Geneviève Bujold a los 84 años",
+              "resume": "La actriz nacida en Montreal Geneviève Bujold murió el viernes en su casa de Los Ángeles, a los 84 años, según anunció su familia, sin precisar la causa. Conocida en todo el mundo por \"Ana de los mil días\" (1969), que le valió una nominación al Óscar y un Globo de Oro, también brilló en \"Kamouraska\" de Claude Jutra y \"Inseparables\" de David Cronenberg. En 2018 había recibido el premio del Gobernador General por el conjunto de su carrera."
+            }
+          }
+        },
+        {
+          "titre": "Ukraine : Valeri Zaloujny remet sa démission comme ambassadeur à Londres",
+          "resume": "L'ancien commandant en chef de l'armée ukrainienne Valeri Zaloujny a rédigé vendredi une lettre de démission de son poste d'ambassadeur au Royaume-Uni, selon sa conseillère Oksana Torop. La présidence affirme ne pas avoir reçu la lettre et dit que Volodymyr Zelensky ne lui a pas parlé récemment. Aucune raison n'a été donnée, mais Zaloujny est vu comme un rival potentiel de Zelensky : un sondage de novembre lui accorde 18,6 % au premier tour d'une présidentielle, contre 31 % pour le président.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "UA",
+            "GB"
+          ],
+          "sources": [
+            {
+              "nom": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/"
+            },
+            {
+              "nom": "Kyiv Post",
+              "url": "https://www.kyivpost.com/post/93398"
+            },
+            {
+              "nom": "Ukrainska Pravda",
+              "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068421/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "أوكرانيا: فاليري زالوجني يقدّم استقالته من منصب السفير في لندن",
+              "resume": "كتب القائد العام السابق للجيش الأوكراني فاليري زالوجني يوم الجمعة رسالة استقالة من منصبه سفيرا لدى المملكة المتحدة، وفق مستشارته أوكسانا توروب. وتقول الرئاسة إنها لم تتلقَّ الرسالة وإن فولوديمير زيلينسكي لم يتحدث إليه مؤخرا. ولم يُقدَّم أي سبب، لكن زالوجني يُعدّ منافسا محتملا لزيلينسكي: إذ يمنحه استطلاع في نوفمبر 18,6 % في الجولة الأولى من انتخابات رئاسية، مقابل 31 % للرئيس."
+            },
+            "en": {
+              "titre": "Ukraine: Valerii Zaluzhnyi tenders resignation as ambassador in London",
+              "resume": "Former Ukrainian army commander-in-chief Valerii Zaluzhnyi wrote a letter of resignation on Friday from his post as ambassador to the United Kingdom, according to his adviser Oksana Torop. The presidency says it has not received the letter and that Volodymyr Zelensky has not spoken with him recently. No reason was given, but Zaluzhnyi is seen as a potential rival to Zelensky: a November poll gives him 18.6% in the first round of a presidential election, against 31% for the president."
+            },
+            "es": {
+              "titre": "Ucrania: Valeri Zaluzhni presenta su dimisión como embajador en Londres",
+              "resume": "El excomandante en jefe del ejército ucraniano Valeri Zaluzhni redactó el viernes una carta de dimisión de su puesto de embajador en el Reino Unido, según su asesora Oksana Torop. La presidencia afirma no haber recibido la carta y dice que Volodímir Zelenski no ha hablado con él recientemente. No se dio ningún motivo, pero Zaluzhni es visto como un posible rival de Zelenski: una encuesta de noviembre le otorga un 18,6 % en la primera vuelta de una elección presidencial, frente al 31 % del presidente."
+            }
+          }
+        },
+        {
+          "titre": "Mer Noire : des drones frappent trois navires au large de la Roumanie",
+          "resume": "Trois navires commerciaux ont été touchés par des drones vendredi au large de Sulina, sur la côte roumaine de la mer Noire, près de la frontière ukrainienne. Un incendie s'est déclaré sur le pétrolier Oris Sofi, qui se rendait au port ukrainien d'Izmaïl, et son capitaine blessé a été secouru après avoir été porté disparu. Bucarest, qui a dépêché deux F-16, dénonce une « escalade irresponsable » liée à la guerre de la Russie contre l'Ukraine, sans dire d'où venaient les drones.",
+          "statut": "confirme",
+          "categories": [
+            "guerres"
+          ],
+          "pays": [
+            "RO",
+            "UA",
+            "RU"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+            },
+            {
+              "nom": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "البحر الأسود: طائرات مسيّرة تضرب ثلاث سفن قبالة رومانيا",
+              "resume": "أُصيبت ثلاث سفن تجارية بطائرات مسيّرة يوم الجمعة قبالة سولينا، على الساحل الروماني للبحر الأسود، قرب الحدود الأوكرانية. واندلع حريق على متن الناقلة أوريس صوفي، التي كانت متجهة إلى ميناء إسماعيل الأوكراني، وأُنقذ قبطانها المصاب بعد أن أُعلن عنه مفقودا. وتندد بوخارست، التي أرسلت طائرتين من طراز إف-16، بـ« تصعيد غير مسؤول » مرتبط بحرب روسيا على أوكرانيا، دون أن تحدد مصدر الطائرات المسيّرة."
+            },
+            "en": {
+              "titre": "Black Sea: drones hit three ships off Romania",
+              "resume": "Three commercial ships were hit by drones on Friday off Sulina, on Romania's Black Sea coast near the Ukrainian border. A fire broke out on the tanker Oris Sofi, which was heading to the Ukrainian port of Izmail, and its injured captain was rescued after being reported missing. Bucharest, which sent two F-16s, denounced an \"irresponsible escalation\" linked to Russia's war against Ukraine, without saying where the drones came from."
+            },
+            "es": {
+              "titre": "Mar Negro: drones atacan tres barcos frente a Rumanía",
+              "resume": "Tres barcos comerciales fueron alcanzados por drones el viernes frente a Sulina, en la costa rumana del mar Negro, cerca de la frontera ucraniana. Se declaró un incendio en el petrolero Oris Sofi, que se dirigía al puerto ucraniano de Izmaíl, y su capitán herido fue rescatado tras haber sido dado por desaparecido. Bucarest, que envió dos F-16, denuncia una \"escalada irresponsable\" ligada a la guerra de Rusia contra Ucrania, sin decir de dónde venían los drones."
+            }
+          }
+        },
+        {
+          "titre": "Trump dit qu'il rencontrera Kim Jong-un « l'an prochain »",
+          "resume": "En recevant le président sud-coréen Lee Jae-myung vendredi à Mar-a-Lago, Donald Trump a affirmé qu'une rencontre avec le dirigeant nord-coréen Kim Jong-un serait probablement organisée en 2027, sans préciser le lieu. Il a aussi dénoncé un déficit commercial d'environ 90 milliards de dollars avec la Corée du Sud et répété que les troupes américaines (environ 28 500 militaires) pourraient partir si la situation n'est pas « réglée ». Lee a confirmé qu'il n'y a aucun dialogue entre les deux Corées.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "US",
+            "KR",
+            "KP"
+          ],
+          "sources": [
+            {
+              "nom": "Euronews",
+              "url": "https://euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year"
+            },
+            {
+              "nom": "The Korea Times",
+              "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-says-he-may-meet-kim-jong-un-next-year"
+            },
+            {
+              "nom": "The Jerusalem Post",
+              "url": "https://www.jpost.com/international/article-918672"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ترامب يقول إنه سيلتقي كيم جونغ أون « العام المقبل »",
+              "resume": "خلال استقباله الرئيس الكوري الجنوبي لي جاي-ميونغ يوم الجمعة في مارالاغو، أكد دونالد ترامب أن لقاء مع الزعيم الكوري الشمالي كيم جونغ أون سيُنظَّم على الأرجح في 2027، دون تحديد المكان. كما انتقد عجزا تجاريا بنحو 90 مليار دولار مع كوريا الجنوبية، وكرر أن القوات الأمريكية (نحو 28500 عسكري) قد تغادر إذا لم « تُسوَّ » المسألة. وأكد لي أنه لا يوجد أي حوار بين الكوريتين."
+            },
+            "en": {
+              "titre": "Trump says he will meet Kim Jong-un \"next year\"",
+              "resume": "Hosting South Korean President Lee Jae-myung on Friday at Mar-a-Lago, Donald Trump said a meeting with North Korean leader Kim Jong-un would probably be arranged in 2027, without saying where. He also criticized a trade deficit of about 90 billion dollars with South Korea and repeated that US troops (about 28,500 personnel) could leave if the issue is not \"settled\". Lee confirmed there is no dialogue at all between the two Koreas."
+            },
+            "es": {
+              "titre": "Trump dice que se reunirá con Kim Jong-un \"el próximo año\"",
+              "resume": "Al recibir el viernes en Mar-a-Lago al presidente surcoreano Lee Jae-myung, Donald Trump afirmó que probablemente se organizará en 2027 una reunión con el líder norcoreano Kim Jong-un, sin precisar el lugar. También criticó un déficit comercial de unos 90.000 millones de dólares con Corea del Sur y repitió que las tropas estadounidenses (unos 28.500 militares) podrían irse si la situación no se \"resuelve\". Lee confirmó que no hay ningún diálogo entre las dos Coreas."
+            }
+          }
+        },
+        {
+          "titre": "Inde : le bilan de l'explosion dans la mine de charbon de Chinakuri passe à 42 morts",
+          "resume": "Le nombre de morts après l'explosion survenue dimanche dans la mine de charbon Chinakuri No. 3, près d'Asansol au Bengale-Occidental, a atteint 42 vendredi, selon l'AP et Reuters. Les secours ont dû être interrompus vendredi en raison de nouveaux dégâts au système de ventilation, et l'espoir de retrouver des survivants s'amenuise. Trois employés de l'entreprise privée qui exploite la mine ont été arrêtés; une accumulation de méthane serait en cause selon les premiers rapports.",
+          "statut": "confirme",
+          "categories": [
+            "incidents"
+          ],
+          "pays": [
+            "IN"
+          ],
+          "sources": [
+            {
+              "nom": "AP (KSAT)",
+              "url": "https://www.ksat.com/news/world/2026/12/18/death-toll-at-explosion-hit-coal-mine-in-eastern-india-rises-to-42/"
+            },
+            {
+              "nom": "Reuters (Daily Maverick)",
+              "url": "https://www.dailymaverick.co.za/article/2026-12-18-india-coal-mine-blast-kills-42-few-hopes-left-for-trapped-workers/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الهند: حصيلة انفجار منجم الفحم في تشيناكوري ترتفع إلى 42 قتيلا",
+              "resume": "بلغ عدد القتلى جراء الانفجار الذي وقع يوم الأحد في منجم الفحم تشيناكوري رقم 3، قرب أسانسول في ولاية البنغال الغربية، 42 قتيلا يوم الجمعة، حسب وكالتي أسوشيتد برس ورويترز. واضطرت فرق الإنقاذ إلى تعليق عملها يوم الجمعة بسبب أضرار جديدة في نظام التهوية، فيما يتضاءل الأمل في العثور على ناجين. واعتقل ثلاثة موظفين من الشركة الخاصة التي تشغل المنجم، ويرجح أن يكون تراكم غاز الميثان هو السبب حسب التقارير الأولية."
+            },
+            "en": {
+              "titre": "India: death toll from the Chinakuri coal mine explosion rises to 42",
+              "resume": "The death toll from Sunday's explosion at the Chinakuri No. 3 coal mine, near Asansol in West Bengal, reached 42 on Friday, according to AP and Reuters. Rescue work had to be halted on Friday because of new damage to the ventilation system, and hopes of finding survivors are fading. Three employees of the private company that operates the mine have been arrested; a buildup of methane is suspected according to early reports."
+            },
+            "es": {
+              "titre": "India: el balance de la explosión en la mina de carbón de Chinakuri sube a 42 muertos",
+              "resume": "El número de muertos tras la explosión ocurrida el domingo en la mina de carbón Chinakuri No. 3, cerca de Asansol, en Bengala Occidental, llegó a 42 el viernes, según AP y Reuters. Los rescates tuvieron que interrumpirse el viernes por nuevos daños en el sistema de ventilación, y la esperanza de encontrar sobrevivientes se desvanece. Tres empleados de la empresa privada que opera la mina fueron detenidos; según los primeros informes, una acumulación de metano sería la causa."
+            }
+          }
+        },
+        {
+          "titre": "Le Maroc emprunte 567 M$ au Fonds monétaire arabe",
+          "resume": "Le ministre des Finances, Fouzi Lekjaa, a signé vendredi à Rabat un prêt de 567 millions de dollars (environ 5,8 milliards de dirhams) avec le Fonds monétaire arabe. Il s'agit du quatrième prêt de ce type, destiné à soutenir la balance des paiements et des réformes dans les finances publiques, le secteur financier et le climat des affaires. Au total, le Maroc a emprunté plus de 3 milliards de dollars à ce fonds.",
+          "statut": "confirme",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress FR",
+              "url": "https://fr.hespress.com/500945-pret-de-567-m-du-fma-pour-accompagner-des-reformes-au-maroc.html"
+            },
+            {
+              "nom": "TelQuel",
+              "url": "https://telquel.ma/instant-t/2026/12/18/le-maroc-emprunte-58-milliards-de-dirhams-au-fonds-monetaire-arabe_2023735"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "المغرب يقترض 567 مليون دولار من صندوق النقد العربي",
+              "resume": "وقّع وزير المالية فوزي لقجع يوم الجمعة في الرباط قرضا بقيمة 567 مليون دولار (نحو 5,8 مليار درهم) مع صندوق النقد العربي. ويتعلق الأمر بالقرض الرابع من هذا النوع، والموجّه لدعم ميزان الأداءات وإصلاحات في المالية العمومية والقطاع المالي ومناخ الأعمال. وفي المجموع، اقترض المغرب أكثر من 3 مليارات دولار من هذا الصندوق."
+            },
+            "en": {
+              "titre": "Morocco borrows $567M from the Arab Monetary Fund",
+              "resume": "Finance Minister Fouzi Lekjaa signed a $567 million loan (about 5.8 billion dirhams) with the Arab Monetary Fund in Rabat on Friday. It is the fourth loan of this kind, meant to support the balance of payments and reforms in public finances, the financial sector and the business climate. In total, Morocco has borrowed more than $3 billion from the fund."
+            },
+            "es": {
+              "titre": "Marruecos pide prestados 567 M$ al Fondo Monetario Árabe",
+              "resume": "El ministro de Finanzas, Fouzi Lekjaa, firmó el viernes en Rabat un préstamo de 567 millones de dólares (unos 5.800 millones de dírhams) con el Fondo Monetario Árabe. Es el cuarto préstamo de este tipo, destinado a apoyar la balanza de pagos y reformas en las finanzas públicas, el sector financiero y el clima de negocios. En total, Marruecos ha tomado prestados más de 3.000 millones de dólares de este fondo."
+            }
+          }
+        },
+        {
+          "titre": "Les ventes au détail reculent de 1 % en octobre au Canada",
+          "resume": "Statistique Canada a annoncé vendredi que les ventes au détail ont baissé de 1,0 % en octobre, à 74,4 milliards $, un recul moins fort que la baisse de 1,5 % attendue par les économistes. Les ventes ont diminué dans sept sous-secteurs sur neuf, surtout chez les concessionnaires de véhicules (-2,5 %), et de 0,9 % au Québec. Une estimation préliminaire indique un nouveau repli de 0,2 % en novembre.",
+          "statut": "confirme",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Statistique Canada",
+              "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm"
+            },
+            {
+              "nom": "CTV News (La Presse canadienne)",
+              "url": "https://www.ctvnews.ca/business/article/statistics-canada-reports-retail-sales-down-one-per-cent-at-744-billion-in-october/"
+            },
+            {
+              "nom": "KELO (Reuters)",
+              "url": "https://kelo.com/2026/12/18/canadian-retail-sales-fall-by-less-than-expected-in-october/"
+            },
+            {
+              "nom": "Retail Insider",
+              "url": "https://retail-insider.com/retail-insider/2026/12/canadian-retail-sales-fall-1-in-october-as-weakness-broadens/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "مبيعات التجزئة تتراجع بنسبة 1% في أكتوبر في كندا",
+              "resume": "أعلنت هيئة الإحصاء الكندية يوم الجمعة أن مبيعات التجزئة انخفضت بنسبة 1,0% في أكتوبر إلى 74,4 مليار دولار، وهو تراجع أقل حدة من الانخفاض البالغ 1,5% الذي توقعه الاقتصاديون. وتراجعت المبيعات في سبعة قطاعات فرعية من أصل تسعة، لا سيما لدى وكلاء السيارات (-2,5%)، وبنسبة 0,9% في كيبك. ويشير تقدير أولي إلى تراجع جديد بنسبة 0,2% في نوفمبر."
+            },
+            "en": {
+              "titre": "Canadian retail sales fall 1% in October",
+              "resume": "Statistics Canada said on Friday that retail sales fell 1.0% in October to $74.4 billion, a smaller drop than the 1.5% decline expected by economists. Sales fell in seven of nine subsectors, led by motor vehicle dealers (-2.5%), and were down 0.9% in Quebec. A preliminary estimate points to a further 0.2% decline in November."
+            },
+            "es": {
+              "titre": "Las ventas minoristas caen un 1 % en octubre en Canadá",
+              "resume": "Statistics Canada anunció el viernes que las ventas minoristas bajaron un 1,0 % en octubre, hasta 74.400 millones de dólares, una caída menor que el descenso del 1,5 % previsto por los economistas. Las ventas disminuyeron en siete de nueve subsectores, sobre todo en los concesionarios de vehículos (-2,5 %), y un 0,9 % en Quebec. Una estimación preliminar indica un nuevo retroceso del 0,2 % en noviembre."
+            }
+          }
+        },
+        {
+          "titre": "Serie A : la Lazio de Belahyane gagne 6-2 à Frosinone, l'Inter écrase Lecce 5-1",
+          "resume": "Avec le Marocain Reda Belahyane titulaire au milieu, la Lazio de Gennaro Gattuso a battu Frosinone 6-2 vendredi, grâce notamment à un doublé de Nicolò Rovella (46e et 55e). Toujours invaincue en championnat, la Lazio mène la Serie A avec 42 points. En soirée, l'Inter a gagné 5-1 à Lecce avec un doublé de Nicolò Barella et grimpe au 2e rang avec 37 points.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "IT",
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/la-lazio-e-inarrestabile-6-2-a-frosinone-e-resta-in-fuga_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html"
+            },
+            {
+              "nom": "Adnkronos",
+              "url": "https://www.adnkronos.com/sport/diretta-lecce-inter-oggi-serie-a-risultato-live_4MVF6ShrIRZYrdm8NlTQft"
+            },
+            {
+              "nom": "Le360 Sport",
+              "url": "https://sport.le360.ma/football/serie-a/serie-a-la-lazio-de-belahyane-ecrase-frosinone-et-senvole_NVPTT5RZXFBYXBRNB5BOVNJ4BY/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الإيطالي: لاتسيو بلحيان يفوز 6-2 في فروزينوني وإنتر يكتسح ليتشي 5-1",
+              "resume": "بمشاركة المغربي رضا بلحيان أساسيا في وسط الميدان، فاز لاتسيو بقيادة جينارو غاتوزو على فروزينوني 6-2 يوم الجمعة، بفضل ثنائية لنيكولو روفيلا (الدقيقتان 46 و55). ويتصدر لاتسيو، الذي لم يخسر بعد في الدوري، ترتيب الدوري الإيطالي برصيد 42 نقطة. وفي المساء، فاز إنتر 5-1 في ليتشي بثنائية لنيكولو باريلا وارتقى إلى المركز الثاني برصيد 37 نقطة."
+            },
+            "en": {
+              "titre": "Serie A: Belahyane's Lazio win 6-2 at Frosinone, Inter crush Lecce 5-1",
+              "resume": "With Morocco's Reda Belahyane starting in midfield, Gennaro Gattuso's Lazio beat Frosinone 6-2 on Friday, helped by a Nicolò Rovella double (46th and 55th minutes). Still unbeaten in the league, Lazio lead Serie A with 42 points. In the evening, Inter won 5-1 at Lecce with a Nicolò Barella double and climbed to 2nd place with 37 points."
+            },
+            "es": {
+              "titre": "Serie A: la Lazio de Belahyane gana 6-2 en Frosinone y el Inter arrolla al Lecce 5-1",
+              "resume": "Con el marroquí Reda Belahyane como titular en el centro del campo, la Lazio de Gennaro Gattuso venció 6-2 al Frosinone el viernes, gracias sobre todo a un doblete de Nicolò Rovella (minutos 46 y 55). Todavía invicta en el campeonato, la Lazio lidera la Serie A con 42 puntos. Por la noche, el Inter ganó 5-1 en Lecce con un doblete de Nicolò Barella y sube al 2.º puesto con 37 puntos."
+            }
+          }
+        },
+        {
+          "titre": "Bourse de Casablanca : le MASI glisse de 0,08 % vendredi, SMI chute de près de 10 %",
+          "resume": "Le MASI, principal indice de la Bourse de Casablanca, a terminé la séance de vendredi en léger recul de 0,08 %, à 16 153,36 points. Les échanges ont atteint 546,19 millions de dirhams. Med Paper (+7,01 %) et SNEP (+7 %) ont mené les hausses, alors que SMI (-9,99 %) et Involys (-6,29 %) ont le plus reculé.",
+          "statut": "confirme",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Médias24",
+              "url": "https://medias24.com/2026/12/18/bourse-de-casablanca-le-masi-termine-la-semaine-sur-un-leger-repli-de-008-1805019"
+            },
+            {
+              "nom": "Hespress FR",
+              "url": "https://fr.hespress.com/501005-bourse-de-casablanca-cloture-sur-une-note-negative-16.html"
+            },
+            {
+              "nom": "Infomédiaire",
+              "url": "https://www.infomediaire.net/bourse-casablanca-masi-leger-recul-vendredi/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بورصة الدار البيضاء: مؤشر مازي يتراجع بنسبة 0,08 في المائة يوم الجمعة وسهم SMI يهوي بنحو 10 في المائة",
+              "resume": "أنهى مؤشر مازي، المؤشر الرئيسي لبورصة الدار البيضاء، جلسة يوم الجمعة على تراجع طفيف بنسبة 0,08 في المائة، عند 16153,36 نقطة. وبلغ حجم التداولات 546,19 مليون درهم. وتصدّرت Med Paper (+7,01 في المائة) وSNEP (+7 في المائة) قائمة الارتفاعات، فيما سجّلت SMI (-9,99 في المائة) وInvolys (-6,29 في المائة) أكبر التراجعات."
+            },
+            "en": {
+              "titre": "Casablanca Stock Exchange: MASI slips 0.08% on Friday, SMI drops nearly 10%",
+              "resume": "The MASI, the Casablanca Stock Exchange's main index, ended Friday's session down slightly by 0.08% at 16,153.36 points. Trading reached 546.19 million dirhams. Med Paper (+7.01%) and SNEP (+7%) led the gainers, while SMI (-9.99%) and Involys (-6.29%) fell the most."
+            },
+            "es": {
+              "titre": "Bolsa de Casablanca: el MASI cede un 0,08 % el viernes, SMI cae casi un 10 %",
+              "resume": "El MASI, principal índice de la Bolsa de Casablanca, terminó la sesión del viernes con un ligero retroceso del 0,08 %, en 16.153,36 puntos. Los intercambios alcanzaron 546,19 millones de dírhams. Med Paper (+7,01 %) y SNEP (+7 %) encabezaron las subidas, mientras que SMI (-9,99 %) e Involys (-6,29 %) fueron los que más cayeron."
+            }
+          }
+        },
+        {
+          "titre": "La Bourse de Toronto gagne près de 250 points, BlackBerry bondit",
+          "resume": "L'indice composé S&P/TSX a clôturé vendredi à 34 779,31 points, en hausse de 0,72 % (près de 250 points), dans la foulée d'une remontée à Wall Street. BlackBerry a mené les gains avec un bond de 8,68 %, tandis que Curaleaf a chuté de 24,53 %. Le dollar canadien s'échangeait autour de 69,3 cents US, et l'or a reculé de plus de 1,7 %.",
+          "statut": "confirme",
+          "categories": [
+            "finance",
+            "economie"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-072-5095664"
+            },
+            {
+              "nom": "BNN Bloomberg (La Presse canadienne)",
+              "url": "https://www.bnnbloomberg.ca/markets/2026/12/18/sptsx-composite-up-more-than-300-points-us-stock-markets-also-rally/"
+            },
+            {
+              "nom": "Business Upturn",
+              "url": "https://businessupturn.com/usa/money/canada-markets/tsx-composite-rises-to-close-fridays-session-at-34-779-31/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بورصة تورونتو تربح نحو 250 نقطة وسهم بلاكبيري يقفز",
+              "resume": "أغلق مؤشر S&P/TSX المركب يوم الجمعة عند 34779,31 نقطة، مرتفعا بنسبة 0,72% (نحو 250 نقطة)، على إثر انتعاش في وول ستريت. وتصدرت بلاكبيري المكاسب بقفزة بلغت 8,68%، بينما هوى سهم كوراليف بنسبة 24,53%. وتم تداول الدولار الكندي عند نحو 69,3 سنتا أمريكيا، وتراجع الذهب بأكثر من 1,7%."
+            },
+            "en": {
+              "titre": "Toronto stock market gains nearly 250 points, BlackBerry jumps",
+              "resume": "The S&P/TSX composite index closed Friday at 34,779.31, up 0.72% (nearly 250 points), following a rally on Wall Street. BlackBerry led the gains with a jump of 8.68%, while Curaleaf fell 24.53%. The Canadian dollar traded around 69.3 cents US, and gold fell more than 1.7%."
+            },
+            "es": {
+              "titre": "La Bolsa de Toronto gana casi 250 puntos y BlackBerry se dispara",
+              "resume": "El índice compuesto S&P/TSX cerró el viernes en 34.779,31 puntos, con una subida del 0,72 % (casi 250 puntos), tras una recuperación en Wall Street. BlackBerry encabezó las ganancias con un salto del 8,68 %, mientras que Curaleaf se desplomó un 24,53 %. El dólar canadiense se cotizaba en torno a 69,3 centavos de dólar estadounidense, y el oro retrocedió más de un 1,7 %."
+            }
+          }
+        },
+        {
+          "titre": "Équateur : au moins 11 morts et 12 disparus dans des inondations liées à El Niño",
+          "resume": "Des pluies torrentielles ont provoqué vendredi des inondations meurtrières dans la province de Manabí, dans l'ouest de l'Équateur. Au moins neuf personnes, dont deux enfants, sont mortes à San Vicente, où quatre ravins ont débordé, et deux autres à Manta; 12 personnes sont portées disparues. Le pays est en urgence nationale depuis la semaine dernière et compte 74 morts liés à El Niño depuis la fin août.",
+          "statut": "confirme",
+          "categories": [
+            "incidents",
+            "environnement"
+          ],
+          "pays": [
+            "EC"
+          ],
+          "sources": [
+            {
+              "nom": "DW (Yahoo Noticias)",
+              "url": "https://es-us.noticias.yahoo.com/once-muertos-dejan-inundaciones-asociadas-051200354.html"
+            },
+            {
+              "nom": "EFE (Infobae)",
+              "url": "https://www.infobae.com/america/agencias/2026/12/18/al-menos-ocho-muertos-y-catorce-desaparecidos-dejan-fuertes-lluvias-de-el-nino-en-ecuador/"
+            },
+            {
+              "nom": "Kuwait Times",
+              "url": "https://kuwaittimes.com/article/55784/world/floods-leave-11-dead-12-missing-in-ecuador/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الإكوادور: 11 قتيلا على الأقل و12 مفقودا في فيضانات مرتبطة بظاهرة النينيو",
+              "resume": "تسببت أمطار غزيرة يوم الجمعة في فيضانات مميتة في إقليم مانابي غرب الإكوادور. فقد لقي تسعة أشخاص على الأقل، بينهم طفلان، حتفهم في سان فيسنتي حيث فاضت أربعة وديان، وتوفي شخصان آخران في مانتا، فيما لا يزال 12 شخصا في عداد المفقودين. وتعيش البلاد حالة طوارئ وطنية منذ الأسبوع الماضي، وسجلت 74 وفاة مرتبطة بظاهرة النينيو منذ نهاية أغسطس."
+            },
+            "en": {
+              "titre": "Ecuador: at least 11 dead and 12 missing in floods linked to El Niño",
+              "resume": "Torrential rain caused deadly flooding on Friday in Manabí province, in western Ecuador. At least nine people, including two children, died in San Vicente, where four ravines overflowed, and two others in Manta; 12 people are missing. The country has been under a national emergency since last week and has recorded 74 deaths linked to El Niño since late August."
+            },
+            "es": {
+              "titre": "Ecuador: al menos 11 muertos y 12 desaparecidos en inundaciones ligadas a El Niño",
+              "resume": "Lluvias torrenciales provocaron el viernes inundaciones mortales en la provincia de Manabí, en el oeste de Ecuador. Al menos nueve personas, entre ellas dos niños, murieron en San Vicente, donde se desbordaron cuatro quebradas, y otras dos en Manta; 12 personas están desaparecidas. El país está en emergencia nacional desde la semana pasada y suma 74 muertos ligados a El Niño desde finales de agosto."
+            }
+          }
+        },
+        {
+          "titre": "États-Unis : une juge déclare illégale la détention de migrants à Guantánamo",
+          "resume": "La juge fédérale Sparkle Sooknanan a statué vendredi que l'administration Trump n'a pas le droit de détenir des personnes arrêtées par le service de l'immigration (ICE) sur la base de Guantánamo, à Cuba, et a annulé cette politique. Selon elle, la loi sur l'immigration ne le permet pas et le gouvernement n'a pas justifié ce choix, alors que l'ICE a de nombreux centres aux États-Unis. Le département de la Sécurité intérieure a vivement critiqué la décision.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "US",
+            "CU"
+          ],
+          "sources": [
+            {
+              "nom": "CBS News (via Yahoo)",
+              "url": "https://www.yahoo.com/news/us/articles/judge-rules-holding-ice-detainees-183536699.html"
+            },
+            {
+              "nom": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/policy/immigration/4839942/judge-trump-administration-illegal-immigrants-guantanamo-bay/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الولايات المتحدة: قاضية تعلن عدم قانونية احتجاز المهاجرين في غوانتانامو",
+              "resume": "قضت القاضية الفيدرالية سباركل سوكنانان يوم الجمعة بأن إدارة ترامب لا يحق لها احتجاز أشخاص أوقفتهم إدارة الهجرة (ICE) في قاعدة غوانتانامو بكوبا، وألغت هذه السياسة. وترى أن قانون الهجرة لا يسمح بذلك وأن الحكومة لم تبرر هذا الخيار، في حين تملك إدارة الهجرة مراكز عديدة داخل الولايات المتحدة. وانتقدت وزارة الأمن الداخلي القرار بشدة."
+            },
+            "en": {
+              "titre": "United States: judge rules detention of migrants at Guantánamo illegal",
+              "resume": "Federal judge Sparkle Sooknanan ruled on Friday that the Trump administration has no right to hold people arrested by immigration enforcement (ICE) at the Guantánamo base in Cuba, and struck down the policy. In her view, immigration law does not allow it and the government did not justify the choice, even though ICE has many centers in the United States. The Department of Homeland Security sharply criticized the ruling."
+            },
+            "es": {
+              "titre": "Estados Unidos: una jueza declara ilegal la detención de migrantes en Guantánamo",
+              "resume": "La jueza federal Sparkle Sooknanan dictaminó el viernes que el gobierno de Trump no tiene derecho a detener a personas arrestadas por el servicio de inmigración (ICE) en la base de Guantánamo, en Cuba, y anuló esa política. Según ella, la ley de inmigración no lo permite y el gobierno no justificó esa elección, pese a que el ICE tiene numerosos centros en Estados Unidos. El Departamento de Seguridad Nacional criticó duramente la decisión."
+            }
+          }
+        },
+        {
+          "titre": "Cuba : Washington impose de nouvelles sanctions, l'économie s'effondre de 12 %",
+          "resume": "Le département d'État américain a annoncé vendredi des sanctions contre 11 entités et 5 personnes liées à Cuba, dont la banque Havin, basée à Londres, des sociétés financières et une filiale de la compagnie pétrolière publique accusée de faciliter l'implication russe. Le gouvernement cubain prévoit une chute de son PIB de 12 % en 2026, avec 73 % des hôtels fermés. La Havane accuse Washington de vouloir affamer la population.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "CU",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كوبا: واشنطن تفرض عقوبات جديدة والاقتصاد ينهار بنسبة 12 %",
+              "resume": "أعلنت وزارة الخارجية الأمريكية يوم الجمعة عقوبات على 11 كيانا و5 أشخاص مرتبطين بكوبا، من بينهم بنك هافين ومقره لندن، وشركات مالية، وفرع لشركة النفط الحكومية متهم بتسهيل التدخل الروسي. وتتوقع الحكومة الكوبية تراجع ناتجها المحلي الإجمالي بنسبة 12 % في 2026، مع إغلاق 73 % من الفنادق. وتتهم هافانا واشنطن بالسعي إلى تجويع السكان."
+            },
+            "en": {
+              "titre": "Cuba: Washington imposes new sanctions as economy collapses by 12%",
+              "resume": "The US State Department on Friday announced sanctions on 11 entities and 5 people linked to Cuba, including London-based Havin Bank, financial firms and a subsidiary of the state oil company accused of facilitating Russian involvement. The Cuban government expects its GDP to fall by 12% in 2026, with 73% of hotels closed. Havana accuses Washington of trying to starve the population."
+            },
+            "es": {
+              "titre": "Cuba: Washington impone nuevas sanciones y la economía se desploma un 12 %",
+              "resume": "El Departamento de Estado de EE. UU. anunció el viernes sanciones contra 11 entidades y 5 personas vinculadas a Cuba, entre ellas el banco Havin, con sede en Londres, empresas financieras y una filial de la petrolera estatal acusada de facilitar la implicación rusa. El gobierno cubano prevé una caída de su PIB del 12 % en 2026, con el 73 % de los hoteles cerrados. La Habana acusa a Washington de querer hacer pasar hambre a la población."
+            }
+          }
+        },
+        {
+          "titre": "Tomates et clémentines : Londres ouvre davantage son marché, la CGEM salue l'accord",
+          "resume": "Le Royaume-Uni et le Maroc ont conclu un accord de principe qui fera passer le quota de tomates marocaines exemptées de droits de douane de 47 510 à 140 000 tonnes et celui des concombres de 2 288 à 9 000 tonnes, sur trois ans. Les clémentines entreront sans droits ni quota toute l'année. En échange, le Maroc ouvre ses portes au lait en poudre, aux fèves sèches et aux aliments pour animaux britanniques; la CGEM a estimé vendredi que les exportateurs marocains économiseront près de 50 millions de dirhams.",
+          "statut": "confirme",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "MA",
+            "GB"
+          ],
+          "sources": [
+            {
+              "nom": "Gouvernement du Royaume-Uni (GOV.UK)",
+              "url": "https://gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco"
+            },
+            {
+              "nom": "Médias24",
+              "url": "https://medias24.com/2026/12/18/maroc-royaume-uni-50-millions-deconomies-1805097"
+            },
+            {
+              "nom": "Bladi.net",
+              "url": "https://www.bladi.net/maroc-devance-espagne-marche-britannique-tomate-quota-va-presque-tripler,125649.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الطماطم والكليمنتين: لندن توسّع فتح سوقها والاتحاد العام لمقاولات المغرب يرحّب بالاتفاق",
+              "resume": "توصلت المملكة المتحدة والمغرب إلى اتفاق مبدئي سيرفع حصة الطماطم المغربية المعفاة من الرسوم الجمركية من 47510 إلى 140000 طن، وحصة الخيار من 2288 إلى 9000 طن، على مدى ثلاث سنوات. وستدخل الكليمنتين دون رسوم ولا حصص طوال السنة. وفي المقابل، يفتح المغرب أبوابه أمام الحليب المجفف والفول الجاف والأعلاف البريطانية؛ وقدّر الاتحاد العام لمقاولات المغرب يوم الجمعة أن المصدرين المغاربة سيوفرون قرابة 50 مليون درهم."
+            },
+            "en": {
+              "titre": "Tomatoes and clementines: London opens its market further, CGEM welcomes the deal",
+              "resume": "The United Kingdom and Morocco have reached an agreement in principle that will raise the tariff-free quota for Moroccan tomatoes from 47,510 to 140,000 tonnes and for cucumbers from 2,288 to 9,000 tonnes, over three years. Clementines will enter free of duties and quotas all year round. In return, Morocco opens its doors to British milk powder, dried broad beans and animal feed; the CGEM estimated on Friday that Moroccan exporters will save nearly 50 million dirhams."
+            },
+            "es": {
+              "titre": "Tomates y clementinas: Londres abre más su mercado y la CGEM celebra el acuerdo",
+              "resume": "El Reino Unido y Marruecos alcanzaron un acuerdo de principio que elevará la cuota de tomates marroquíes exentos de aranceles de 47.510 a 140.000 toneladas y la de pepinos de 2.288 a 9.000 toneladas, en tres años. Las clementinas entrarán sin aranceles ni cuotas todo el año. A cambio, Marruecos abre sus puertas a la leche en polvo, las habas secas y los piensos británicos; la CGEM estimó el viernes que los exportadores marroquíes ahorrarán cerca de 50 millones de dírhams."
+            }
+          }
+        },
+        {
+          "titre": "Grandes affiches samedi : Liverpool-Tottenham, Leipzig-Dortmund, Roma-Juventus et Barça-Real Sociedad",
+          "resume": "Samedi, Liverpool (4e) reçoit Tottenham (12e) à Anfield à 17 h 30 (heure de Londres), sans Virgil van Dijk, blessé au genou. À la même heure, le meneur de la Bundesliga, le Borussia Dortmund, se rend chez le RB Leipzig. En soirée, la Roma accueille la Juventus à 19 h 45 (GMT), puis le FC Barcelone reçoit la Real Sociedad à 20 h (GMT).",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "GB",
+            "DE",
+            "IT",
+            "ES",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Sports Mole",
+              "url": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html"
+            },
+            {
+              "nom": "Football Muse",
+              "url": "https://footballmuse.com/features/football-games-you-wont-want-to-miss-this-weekend-liverpool-spurs-arsenal-man-united"
+            },
+            {
+              "nom": "Kicker",
+              "url": "https://www.kicker.de/bundesliga/spieltag"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "قمم السبت: ليفربول وتوتنهام، لايبزيغ ودورتموند، روما ويوفنتوس، وبرشلونة وريال سوسيداد",
+              "resume": "يستقبل ليفربول (الرابع) يوم السبت توتنهام (الثاني عشر) على ملعب أنفيلد في الساعة 17:30 (بتوقيت لندن)، في غياب فيرجيل فان دايك المصاب في الركبة. وفي التوقيت نفسه، يحل بوروسيا دورتموند، متصدر الدوري الألماني، ضيفا على لايبزيغ. وفي المساء، يستقبل روما يوفنتوس في الساعة 19:45 (بتوقيت غرينتش)، ثم يستضيف برشلونة ريال سوسيداد في الساعة 20:00 (بتوقيت غرينتش)."
+            },
+            "en": {
+              "titre": "Big games Saturday: Liverpool-Tottenham, Leipzig-Dortmund, Roma-Juventus and Barça-Real Sociedad",
+              "resume": "On Saturday, Liverpool (4th) host Tottenham (12th) at Anfield at 5:30 p.m. (London time), without Virgil van Dijk, who has a knee injury. At the same time, Bundesliga leaders Borussia Dortmund visit RB Leipzig. In the evening, Roma host Juventus at 7:45 p.m. (GMT), then FC Barcelona welcome Real Sociedad at 8 p.m. (GMT)."
+            },
+            "es": {
+              "titre": "Grandes partidos el sábado: Liverpool-Tottenham, Leipzig-Dortmund, Roma-Juventus y Barça-Real Sociedad",
+              "resume": "El sábado, el Liverpool (4.º) recibe al Tottenham (12.º) en Anfield a las 17:30 (hora de Londres), sin Virgil van Dijk, lesionado en la rodilla. A la misma hora, el líder de la Bundesliga, el Borussia Dortmund, visita al RB Leipzig. Por la noche, la Roma recibe a la Juventus a las 19:45 (GMT) y después el FC Barcelona acoge a la Real Sociedad a las 20:00 (GMT)."
+            }
+          }
+        },
+        {
+          "titre": "Botola Pro : le FUS bat le Difaâ d'El Jadida 2-0 en ouverture de la 11e journée",
+          "resume": "Le FUS de Rabat a battu le Difaâ d'El Jadida 2-0 vendredi soir au stade Moulay El Hassan, en ouverture de la 11e journée de la Botola Pro. Anderson Cruz (56e) et Mountassir Lahtimi, sur penalty (64e), ont marqué les buts. Le FUS grimpe au 7e rang avec 13 points, alors que le Difaâ glisse au 12e rang avec 11 points; la journée se poursuit samedi avec Ittihad de Tanger contre l'Union Touarga.",
+          "statut": "une_source",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Le360 Sport",
+              "url": "https://sport.le360.ma/football/botola/botola-pro-le-fus-de-rabat-simpose-face-au-difaa-el-jadida_JSMPUUAT6ZETNGC3HGRU4OAHKA/"
+            },
+            {
+              "nom": "Afreeque",
+              "url": "https://afreeque.com/fr/football/competition/botola-pro-maroc/journee-11"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "البطولة الاحترافية: الفتح يهزم الدفاع الحسني الجديدي 2-0 في افتتاح الجولة 11",
+              "resume": "فاز الفتح الرباطي على الدفاع الحسني الجديدي 2-0 مساء الجمعة على ملعب مولاي الحسن، في افتتاح الجولة 11 من البطولة الاحترافية. وسجل الهدفين أندرسون كروز (الدقيقة 56) ومنتصر لحتيمي من ضربة جزاء (الدقيقة 64). وارتقى الفتح إلى المركز السابع برصيد 13 نقطة، فيما تراجع الدفاع إلى المركز الثاني عشر برصيد 11 نقطة؛ وتتواصل الجولة يوم السبت بمباراة اتحاد طنجة والاتحاد التوركي."
+            },
+            "en": {
+              "titre": "Botola Pro: FUS beat Difaâ El Jadida 2-0 to open the 11th round",
+              "resume": "FUS Rabat beat Difaâ El Jadida 2-0 on Friday night at the Moulay El Hassan stadium, opening the 11th round of the Botola Pro. Anderson Cruz (56th minute) and Mountassir Lahtimi, from a penalty (64th), scored the goals. FUS climb to 7th place with 13 points, while Difaâ slip to 12th with 11 points; the round continues on Saturday with Ittihad Tanger against Union Touarga."
+            },
+            "es": {
+              "titre": "Botola Pro: el FUS vence 2-0 al Difaâ El Jadida en el inicio de la 11.ª jornada",
+              "resume": "El FUS de Rabat venció 2-0 al Difaâ El Jadida el viernes por la noche en el estadio Moulay El Hassan, en el partido inaugural de la 11.ª jornada de la Botola Pro. Anderson Cruz (minuto 56) y Mountassir Lahtimi, de penalti (64), marcaron los goles. El FUS sube al 7.º puesto con 13 puntos, mientras que el Difaâ baja al 12.º con 11 puntos; la jornada continúa el sábado con el Ittihad de Tánger contra el Union Touarga."
+            }
+          }
+        },
+        {
+          "titre": "Coupe de la CAF : l'AS FAR reçoit Azam samedi, le Raja défie Al Ahly dimanche au Caire",
+          "resume": "L'AS FAR, 2e du groupe B avec 3 points, reçoit le club tanzanien Azam samedi à 19 h (GMT) au stade Prince Moulay Abdallah de Rabat, pour la 3e journée de la Coupe de la Confédération. Dimanche à 16 h (GMT), le Raja, 3e du groupe A avec un seul point et toujours sans victoire, affronte au Caire Al Ahly, qui mène le groupe avec 6 points.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "MA",
+            "EG",
+            "TZ"
+          ],
+          "sources": [
+            {
+              "nom": "Le360 Sport",
+              "url": "https://sport.le360.ma/football/coupe-caf/al-ahly-raja-les-aigles-sentrainent-au-stade-international-du-caire_A2MAGSLJONEC7D736VYOHEKD7A/"
+            },
+            {
+              "nom": "Sport News Africa",
+              "url": "https://sportnewsafrica.com/actualites/calendrier-coupe-de-la-confederation-caf-programme-et-horaires-du-week-end-18-20-decembre-2026/"
+            },
+            {
+              "nom": "Foot Mercato",
+              "url": "https://www.footmercato.net/live/360151650553117453-al-ahly-vs-raja-casablanca"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كأس الكونفدرالية: الجيش الملكي يستقبل عزام السبت، والرجاء يواجه الأهلي الأحد في القاهرة",
+              "resume": "يستقبل الجيش الملكي، ثاني المجموعة الثانية برصيد 3 نقاط، نادي عزام التنزاني يوم السبت في الساعة 19:00 (بتوقيت غرينتش) على ملعب الأمير مولاي عبد الله بالرباط، لحساب الجولة الثالثة من كأس الكونفدرالية. ويوم الأحد في الساعة 16:00 (بتوقيت غرينتش)، يواجه الرجاء، ثالث المجموعة الأولى بنقطة واحدة ودون أي فوز حتى الآن، الأهلي في القاهرة، وهو متصدر المجموعة برصيد 6 نقاط."
+            },
+            "en": {
+              "titre": "CAF Confederation Cup: AS FAR host Azam on Saturday, Raja face Al Ahly in Cairo on Sunday",
+              "resume": "AS FAR, 2nd in Group B with 3 points, host Tanzanian club Azam on Saturday at 7 p.m. (GMT) at the Prince Moulay Abdallah stadium in Rabat, in the 3rd round of the Confederation Cup. On Sunday at 4 p.m. (GMT), Raja, 3rd in Group A with a single point and still without a win, face Al Ahly in Cairo, who lead the group with 6 points."
+            },
+            "es": {
+              "titre": "Copa Confederación CAF: el AS FAR recibe al Azam el sábado y el Raja desafía al Al Ahly el domingo en El Cairo",
+              "resume": "El AS FAR, 2.º del grupo B con 3 puntos, recibe al club tanzano Azam el sábado a las 19:00 (GMT) en el estadio Príncipe Moulay Abdallah de Rabat, en la 3.ª jornada de la Copa Confederación. El domingo a las 16:00 (GMT), el Raja, 3.º del grupo A con un solo punto y todavía sin ganar, se enfrenta en El Cairo al Al Ahly, que lidera el grupo con 6 puntos."
+            }
+          }
+        },
+        {
+          "titre": "Royaume-Uni : « Step Into Christmas » d'Elton John et CMAT numéro 1, 53 ans après sa sortie",
+          "resume": "La nouvelle version de « Step Into Christmas » d'Elton John, enregistrée avec l'Irlandaise CMAT, a pris vendredi la tête du palmarès britannique des singles, devant « Last Christmas » de Wham! et Mariah Carey. Sortie en 1973, la chanson bat le record du plus long chemin vers le numéro 1, détenu par Kate Bush (37 ans). C'est le 11e numéro 1 d'Elton John et le premier de CMAT; le numéro 1 de Noël sera dévoilé le 25 décembre sur BBC Radio 1.",
+          "statut": "confirme",
+          "categories": [
+            "musique",
+            "people"
+          ],
+          "pays": [
+            "GB",
+            "IE"
+          ],
+          "sources": [
+            {
+              "nom": "Official Charts",
+              "url": "https://www.officialcharts.com/chart-news/elton-john-cmat-step-into-christmas-number-1/"
+            },
+            {
+              "nom": "PinkNews",
+              "url": "https://www.thepinknews.com/2026/12/18/elton-john-christmas-number-one/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "المملكة المتحدة: «Step Into Christmas» لإلتون جون وCMAT في المركز الأول بعد 53 عاما من صدورها",
+              "resume": "تصدرت النسخة الجديدة من أغنية «Step Into Christmas» لإلتون جون، المسجلة مع الإيرلندية CMAT، يوم الجمعة قائمة الأغاني الفردية البريطانية، متقدمة على «Last Christmas» لفرقة Wham! وماريا كاري. وبعدما صدرت سنة 1973، تحطم الأغنية الرقم القياسي لأطول طريق نحو المركز الأول، الذي كانت تحمله كيت بوش (37 عاما). وهي المرة الحادية عشرة التي يحتل فيها إلتون جون المركز الأول والأولى بالنسبة لـCMAT، وسيُكشف عن أغنية عيد الميلاد الأولى يوم 25 دجنبر على إذاعة BBC Radio 1."
+            },
+            "en": {
+              "titre": "UK: Elton John and CMAT's \"Step Into Christmas\" hits number 1, 53 years after its release",
+              "resume": "The new version of Elton John's \"Step Into Christmas\", recorded with Irish singer CMAT, topped the UK singles chart on Friday, ahead of Wham!'s \"Last Christmas\" and Mariah Carey. Released in 1973, the song breaks the record for the longest journey to number 1, held by Kate Bush (37 years). It is Elton John's 11th number 1 and CMAT's first; the Christmas number 1 will be revealed on December 25 on BBC Radio 1."
+            },
+            "es": {
+              "titre": "Reino Unido: \"Step Into Christmas\" de Elton John y CMAT, número 1 53 años después de su lanzamiento",
+              "resume": "La nueva versión de \"Step Into Christmas\" de Elton John, grabada con la irlandesa CMAT, encabezó el viernes la lista británica de sencillos, por delante de \"Last Christmas\" de Wham! y de Mariah Carey. Lanzada en 1973, la canción bate el récord del camino más largo hacia el número 1, que tenía Kate Bush (37 años). Es el 11.º número 1 de Elton John y el primero de CMAT; el número 1 de Navidad se revelará el 25 de diciembre en BBC Radio 1."
+            }
+          }
+        },
+        {
+          "titre": "« Dunesday » : « Dune: Part Three » vise 85 M$ US et un week-end record pour les cinémas",
+          "resume": "Le duel « Avengers: Doomsday » contre « Dune: Part Three », surnommé « Dunesday » par les cinéphiles, profite aussi au film de Denis Villeneuve : environ 40 M$ US jusqu'à vendredi, avant-premières comprises, et une projection de 85 M$ US pour le week-end, du jamais vu pour la série. Selon les premières estimations rapportées par Dark Horizons, les cinq premiers films du box-office nord-américain totaliseraient environ 485 M$ US, ce qui serait le meilleur week-end de l'histoire.",
+          "statut": "une_source",
+          "categories": [
+            "tendances",
+            "films"
+          ],
+          "pays": [
+            "US",
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Dark Horizons",
+              "url": "https://www.darkhorizons.com/avengers-dune-box-office-estimates-are-in/"
+            },
+            {
+              "nom": "Forbes",
+              "url": "https://www.forbes.com/sites/timlammers/2026/12/18/avengers-doomsday-eyes-as-much-as-380-million-in-opening-weekend/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "«دونزداي»: «Dune: Part Three» يستهدف 85 مليون دولار أمريكي وعطلة قياسية لدور السينما",
+              "resume": "تستفيد مواجهة «أفنجرز: دومزداي» و«Dune: Part Three»، التي يطلق عليها عشاق السينما اسم «دونزداي»، فيلمَ دوني فيلنوف أيضا: نحو 40 مليون دولار أمريكي حتى يوم الجمعة، بما في ذلك العروض الأولى، وتوقعات بـ85 مليون دولار أمريكي خلال عطلة نهاية الأسبوع، وهو أمر غير مسبوق في السلسلة. ووفق التقديرات الأولى التي نقلها موقع دارك هورايزنز، ستبلغ إيرادات الأفلام الخمسة الأولى في شباك التذاكر بأمريكا الشمالية نحو 485 مليون دولار أمريكي، ما سيجعلها أفضل عطلة نهاية أسبوع في التاريخ."
+            },
+            "en": {
+              "titre": "\"Dunesday\": \"Dune: Part Three\" aims for $85 million US and a record weekend for theatres",
+              "resume": "The \"Avengers: Doomsday\" versus \"Dune: Part Three\" showdown, nicknamed \"Dunesday\" by moviegoers, is also paying off for Denis Villeneuve's film: about $40 million US through Friday, previews included, and a projection of $85 million US for the weekend, a first for the series. According to early estimates reported by Dark Horizons, the top five films at the North American box office would total about $485 million US, which would be the best weekend in history."
+            },
+            "es": {
+              "titre": "\"Dunesday\": \"Dune: Part Three\" apunta a 85 millones de dólares estadounidenses y a un fin de semana récord para los cines",
+              "resume": "El duelo entre \"Avengers: Doomsday\" y \"Dune: Part Three\", apodado \"Dunesday\" por los cinéfilos, también beneficia a la película de Denis Villeneuve: unos 40 millones de dólares estadounidenses hasta el viernes, preestrenos incluidos, y una proyección de 85 millones de dólares estadounidenses para el fin de semana, algo nunca visto en la saga. Según las primeras estimaciones publicadas por Dark Horizons, las cinco primeras películas de la taquilla norteamericana sumarían unos 485 millones de dólares estadounidenses, lo que sería el mejor fin de semana de la historia."
+            }
+          }
+        },
+        {
+          "titre": "Bourses européennes en hausse, le Brent à 90 $US et le bitcoin sous 45 000 $US",
+          "resume": "Le CAC 40 a gagné 0,99 % vendredi à 8 154,31 points, mais recule de 0,92 % sur la semaine; le DAX a pris 1,21 % et le FTSE 100 0,84 %. À New York, le Brent a terminé à 90,02 $US le baril (+36 cents) et le WTI à 81,25 $US (-26 cents), tandis que l'euro cédait 0,38 % à 1,0682 dollar. Le bitcoin est repassé sous 45 000 $US vendredi, autour de 44 700 $US.",
+          "statut": "confirme",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "FR",
+            "DE",
+            "GB",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (Boursorama)",
+              "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662"
+            },
+            {
+              "nom": "Bloomberg (Rigzone)",
+              "url": "https://www.rigzone.com/news/wire/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article/"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/crypto/article/crypto-stocks-slide-as-bitcoin-falls-back-below-45000-145958420.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ارتفاع البورصات الأوروبية وبرنت عند 90 دولارا والبيتكوين دون 45000 دولار",
+              "resume": "ربح مؤشر كاك 40 نسبة 0,99 % يوم الجمعة ليصل إلى 8154,31 نقطة، لكنه تراجع 0,92 % على مدى الأسبوع، فيما ارتفع داكس 1,21 % وفوتسي 100 بنسبة 0,84 %. وفي نيويورك، أنهى خام برنت التداول عند 90,02 دولارا للبرميل (+36 سنتا) وخام غرب تكساس عند 81,25 دولارا (-26 سنتا)، بينما تراجع اليورو 0,38 % إلى 1,0682 دولار. وعاد البيتكوين دون 45000 دولار يوم الجمعة، عند نحو 44700 دولار."
+            },
+            "en": {
+              "titre": "European stocks rise, Brent at 90 US dollars and bitcoin below 45,000 US dollars",
+              "resume": "The CAC 40 gained 0.99% on Friday to 8,154.31 points, but fell 0.92% for the week; the DAX rose 1.21% and the FTSE 100 0.84%. In New York, Brent settled at 90.02 US dollars a barrel (+36 cents) and WTI at 81.25 US dollars (-26 cents), while the euro lost 0.38% to 1.0682 dollars. Bitcoin fell back below 45,000 US dollars on Friday, at around 44,700 US dollars."
+            },
+            "es": {
+              "titre": "Bolsas europeas al alza, el Brent a 90 dólares y el bitcoin por debajo de 45.000 dólares",
+              "resume": "El CAC 40 ganó un 0,99 % el viernes hasta 8.154,31 puntos, pero retrocede un 0,92 % en la semana; el DAX subió un 1,21 % y el FTSE 100 un 0,84 %. En Nueva York, el Brent cerró a 90,02 dólares el barril (+36 centavos) y el WTI a 81,25 dólares (-26 centavos), mientras el euro cedía un 0,38 % hasta 1,0682 dólares. El bitcoin volvió a bajar de 45.000 dólares el viernes, en torno a 44.700 dólares."
+            }
+          }
+        },
+        {
+          "titre": "Obésité : feu vert américain pour Glemway, le nouveau médicament de Novo Nordisk",
+          "resume": "La Food and Drug Administration (FDA) a approuvé jeudi Glemway (CagriSema), une injection hebdomadaire de Novo Nordisk qui combine le sémaglutide et la cagrilintide, la première de ce type contre l'obésité. Dans l'essai principal, les patients ont perdu en moyenne environ 23 % de leur poids en 68 semaines, contre 2,3 % avec un placebo. Le médicament sera offert par certains services de télémédecine dès la fin décembre, puis en pharmacie en janvier.",
+          "statut": "confirme",
+          "categories": [
+            "science_sante",
+            "economie"
+          ],
+          "pays": [
+            "US",
+            "DK"
+          ],
+          "sources": [
+            {
+              "nom": "ABC News",
+              "url": "https://abcnews.com/Health/fda-approves-novo-nordisks-generation-combination-glp-1/story?id=139015329"
+            },
+            {
+              "nom": "Endpoints News",
+              "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/"
+            },
+            {
+              "nom": "Novo Nordisk",
+              "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "السمنة: ضوء أخضر أمريكي لدواء Glemway الجديد من نوفو نورديسك",
+              "resume": "وافقت إدارة الغذاء والدواء الأمريكية (FDA) يوم الخميس على Glemway (CagriSema)، وهو حقنة أسبوعية من نوفو نورديسك تجمع بين السيماغلوتيد والكاغريلينتيد، والأولى من نوعها لعلاج السمنة. وفي التجربة الرئيسية، فقد المرضى في المتوسط نحو 23 % من وزنهم خلال 68 أسبوعا، مقابل 2,3 % مع العلاج الوهمي. وسيتوفر الدواء عبر بعض خدمات الطب عن بعد بدءا من نهاية ديسمبر، ثم في الصيدليات في يناير."
+            },
+            "en": {
+              "titre": "Obesity: US green light for Glemway, Novo Nordisk's new drug",
+              "resume": "The Food and Drug Administration (FDA) on Thursday approved Glemway (CagriSema), a weekly injection from Novo Nordisk that combines semaglutide and cagrilintide, the first of its kind against obesity. In the main trial, patients lost on average about 23% of their weight over 68 weeks, compared with 2.3% on placebo. The drug will be offered by some telehealth services from late December, then in pharmacies in January."
+            },
+            "es": {
+              "titre": "Obesidad: luz verde estadounidense para Glemway, el nuevo medicamento de Novo Nordisk",
+              "resume": "La Food and Drug Administration (FDA) aprobó el jueves Glemway (CagriSema), una inyección semanal de Novo Nordisk que combina semaglutida y cagrilintida, la primera de este tipo contra la obesidad. En el ensayo principal, los pacientes perdieron en promedio cerca del 23 % de su peso en 68 semanas, frente al 2,3 % con placebo. El medicamento se ofrecerá a través de algunos servicios de telemedicina desde finales de diciembre y luego en farmacias en enero."
+            }
+          }
+        },
+        {
+          "titre": "Rougeole aux États-Unis : 22 morts et plus de 9 200 cas en 2026",
+          "resume": "Les Centers for Disease Control and Prevention (CDC) ont recensé 22 décès liés à la rougeole en 2026, contre 17 une semaine plus tôt, selon les données publiées vendredi. Le pays compte 9 210 cas confirmés dans 47 juridictions, soit 1 382 de plus en une semaine, la pire flambée depuis plus de 30 ans. Environ 97 % des malades n'étaient pas vaccinés ou avaient un statut vaccinal inconnu.",
+          "statut": "confirme",
+          "categories": [
+            "science_sante"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo News)",
+              "url": "https://www.yahoo.com/news/us/articles/us-cdc-reports-22-measles-151729105.html"
+            },
+            {
+              "nom": "Contagion Live",
+              "url": "https://www.contagionlive.com/view/measles-update-december-18-2026"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الحصبة في الولايات المتحدة: 22 وفاة وأكثر من 9200 إصابة في 2026",
+              "resume": "أحصت المراكز الأمريكية لمكافحة الأمراض والوقاية منها (CDC) 22 وفاة مرتبطة بالحصبة في 2026، مقابل 17 قبل أسبوع، حسب البيانات المنشورة يوم الجمعة. وتسجل البلاد 9210 إصابات مؤكدة في 47 ولاية قضائية، أي بزيادة 1382 إصابة في أسبوع واحد، وهي أسوأ موجة منذ أكثر من 30 عاما. ونحو 97 % من المصابين لم يكونوا ملقحين أو كانت حالتهم التلقيحية مجهولة."
+            },
+            "en": {
+              "titre": "Measles in the United States: 22 deaths and more than 9,200 cases in 2026",
+              "resume": "The Centers for Disease Control and Prevention (CDC) recorded 22 measles-related deaths in 2026, up from 17 a week earlier, according to data released Friday. The country has 9,210 confirmed cases in 47 jurisdictions, 1,382 more in one week, the worst outbreak in more than 30 years. About 97% of patients were unvaccinated or had an unknown vaccination status."
+            },
+            "es": {
+              "titre": "Sarampión en Estados Unidos: 22 muertos y más de 9.200 casos en 2026",
+              "resume": "Los Centros para el Control y la Prevención de Enfermedades (CDC) contabilizaron 22 muertes relacionadas con el sarampión en 2026, frente a 17 una semana antes, según los datos publicados el viernes. El país suma 9.210 casos confirmados en 47 jurisdicciones, 1.382 más en una semana, el peor brote en más de 30 años. Alrededor del 97 % de los enfermos no estaban vacunados o tenían un estado de vacunación desconocido."
+            }
+          }
+        },
+        {
+          "titre": "Algérie-UE : à Bruxelles, Attaf réclame la révision de l'accord d'association",
+          "resume": "En visite officielle en Belgique, le ministre algérien des Affaires étrangères, Ahmed Attaf, a rencontré jeudi le commissaire européen au Commerce, Maroš Šefčovič. Alger veut réviser l'accord d'association en vigueur depuis 2005 et relancer le Conseil d'association, qui ne s'est pas réuni depuis 2020. Les deux parties ont convenu de poursuivre les consultations techniques et politiques, sur fond de forte baisse des quotas d'acier algérien admis dans l'UE.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "DZ",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "TSA Algérie",
+              "url": "https://www.tsa-algerie.com/algerie-ue-a-bruxelles-ahmed-attaf-remet-laccord-dassociation-sur-la-table/"
+            },
+            {
+              "nom": "APS",
+              "url": "https://www.aps.dz/fr/algerie/actualite-nationale/mxrz6pow-attaf-s-entretient-a-bruxelles-avec-le-commissaire-europeen-au-commerce-a-la-securite-economique-aux-relations-interinstitutionnelles-et-a-la-transparence"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الجزائر والاتحاد الأوروبي: في بروكسل، عطاف يطالب بمراجعة اتفاق الشراكة",
+              "resume": "في زيارة رسمية إلى بلجيكا، التقى وزير الخارجية الجزائري أحمد عطاف يوم الخميس المفوض الأوروبي للتجارة ماروش شيفتشوفيتش. وتريد الجزائر مراجعة اتفاق الشراكة الساري منذ 2005 وإعادة تفعيل مجلس الشراكة، الذي لم يجتمع منذ 2020. واتفق الطرفان على مواصلة المشاورات التقنية والسياسية، في ظل انخفاض كبير في حصص الصلب الجزائري المسموح بدخولها إلى الاتحاد الأوروبي."
+            },
+            "en": {
+              "titre": "Algeria-EU: in Brussels, Attaf calls for a revision of the association agreement",
+              "resume": "On an official visit to Belgium, Algerian Foreign Minister Ahmed Attaf met EU Trade Commissioner Maroš Šefčovič on Thursday. Algiers wants to revise the association agreement in force since 2005 and revive the Association Council, which has not met since 2020. Both sides agreed to continue technical and political consultations, against the backdrop of a sharp cut in quotas for Algerian steel allowed into the EU."
+            },
+            "es": {
+              "titre": "Argelia-UE: en Bruselas, Attaf reclama la revisión del acuerdo de asociación",
+              "resume": "En visita oficial a Bélgica, el ministro argelino de Asuntos Exteriores, Ahmed Attaf, se reunió el jueves con el comisario europeo de Comercio, Maroš Šefčovič. Argel quiere revisar el acuerdo de asociación vigente desde 2005 y reactivar el Consejo de Asociación, que no se reúne desde 2020. Ambas partes acordaron proseguir las consultas técnicas y políticas, en un contexto de fuerte reducción de las cuotas de acero argelino admitidas en la UE."
+            }
+          }
+        },
+        {
+          "titre": "Égypte : la Banque africaine de développement prête 500 M$",
+          "resume": "La Banque africaine de développement a annoncé vendredi un prêt concessionnel de 500 millions de dollars à l'Égypte, approuvé le 15 décembre, pour soutenir le budget sur deux ans. Le programme vise notamment à faire passer les recettes fiscales de 12,1 % à 14,5 % du PIB et la part des énergies renouvelables dans la capacité électrique de 13 % à 35 % d'ici 2028-2029. Il prévoit aussi la création de 6 000 emplois.",
+          "statut": "confirme",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "EG"
+          ],
+          "sources": [
+            {
+              "nom": "Banque africaine de développement",
+              "url": "https://www.afdb.org/en/news-and-events/press-releases/egypt-african-development-bank-approves-500-99527"
+            },
+            {
+              "nom": "IntelliNews",
+              "url": "https://www.intellinews.com/african-development-bank-approves-500mn-loan-to-support-egypts-economic-reforms/"
+            },
+            {
+              "nom": "The Rio Times",
+              "url": "https://www.riotimesonline.com/afdb-lends-egypt-500-million-budget-support/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "مصر: البنك الإفريقي للتنمية يقرض 500 مليون دولار",
+              "resume": "أعلن البنك الإفريقي للتنمية يوم الجمعة عن قرض ميسّر بقيمة 500 مليون دولار لمصر، تمت الموافقة عليه في 15 ديسمبر، لدعم الميزانية على مدى سنتين. ويهدف البرنامج خصوصا إلى رفع الإيرادات الضريبية من 12,1 في المائة إلى 14,5 في المائة من الناتج المحلي الإجمالي، وحصة الطاقات المتجددة في القدرة الكهربائية من 13 في المائة إلى 35 في المائة بحلول 2028-2029. كما يتوقع خلق 6000 منصب شغل."
+            },
+            "en": {
+              "titre": "Egypt: African Development Bank lends $500M",
+              "resume": "The African Development Bank announced on Friday a $500 million concessional loan to Egypt, approved on December 15, to support the budget over two years. The programme notably aims to raise tax revenue from 12.1% to 14.5% of GDP and the share of renewables in electricity capacity from 13% to 35% by 2028-2029. It also plans the creation of 6,000 jobs."
+            },
+            "es": {
+              "titre": "Egipto: el Banco Africano de Desarrollo presta 500 M$",
+              "resume": "El Banco Africano de Desarrollo anunció el viernes un préstamo concesional de 500 millones de dólares a Egipto, aprobado el 15 de diciembre, para apoyar el presupuesto durante dos años. El programa busca en particular elevar los ingresos fiscales del 12,1 % al 14,5 % del PIB y la parte de las energías renovables en la capacidad eléctrica del 13 % al 35 % de aquí a 2028-2029. También prevé la creación de 6.000 empleos."
+            }
+          }
+        },
+        {
+          "titre": "Venezuela : Maduro invoque l'immunité pour faire tomber les accusations américaines",
+          "resume": "Lors d'une audience jeudi devant la juge Analisa Torres, à New York, les avocats de Nicolás Maduro et de son épouse Cilia Flores ont demandé l'abandon des poursuites en invoquant l'immunité d'un chef d'État. Les procureurs répliquent que Caracas n'a jamais demandé cette immunité et que les crimes reprochés, dont la torture, ne sont pas des actes officiels. La juge n'a pas encore tranché et le procès est prévu le 14 juin 2027.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "VE",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera (Reuters)",
+              "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "فنزويلا: مادورو يتمسك بالحصانة لإسقاط التهم الأمريكية",
+              "resume": "خلال جلسة يوم الخميس أمام القاضية أناليسا توريس في نيويورك، طلب محامو نيكولاس مادورو وزوجته سيليا فلوريس إسقاط الملاحقات بالاستناد إلى حصانة رئيس الدولة. ويرد المدعون بأن كاراكاس لم تطلب هذه الحصانة قط وأن الجرائم المنسوبة، ومنها التعذيب، ليست أعمالا رسمية. ولم تحسم القاضية بعد، ومن المقرر أن تبدأ المحاكمة في 14 يونيو 2027."
+            },
+            "en": {
+              "titre": "Venezuela: Maduro invokes immunity to have US charges dropped",
+              "resume": "At a hearing on Thursday before Judge Analisa Torres in New York, lawyers for Nicolás Maduro and his wife Cilia Flores asked for the charges to be dismissed, citing head-of-state immunity. Prosecutors reply that Caracas never requested that immunity and that the alleged crimes, including torture, are not official acts. The judge has not yet ruled, and the trial is set for June 14, 2027."
+            },
+            "es": {
+              "titre": "Venezuela: Maduro invoca la inmunidad para anular las acusaciones de EE. UU.",
+              "resume": "En una audiencia el jueves ante la jueza Analisa Torres, en Nueva York, los abogados de Nicolás Maduro y de su esposa Cilia Flores pidieron el sobreseimiento invocando la inmunidad de jefe de Estado. Los fiscales responden que Caracas nunca pidió esa inmunidad y que los delitos imputados, entre ellos la tortura, no son actos oficiales. La jueza aún no ha decidido y el juicio está previsto para el 14 de junio de 2027."
+            }
+          }
+        },
+        {
+          "titre": "Soudan : plus de 90 000 réfugiés arrivés au Tchad en 2026, selon l'ONU",
+          "resume": "Plus de 90 000 personnes fuyant la guerre au Soudan sont arrivées au Tchad depuis le début de l'année, surtout des femmes et des filles, a indiqué vendredi le Haut-Commissariat de l'ONU pour les réfugiés (HCR), qui réclame une aide d'urgence. Le Tchad accueille déjà plus de 900 000 réfugiés soudanais. La guerre entre l'armée et les Forces de soutien rapide (FSR) dure depuis avril 2023 et a déplacé environ 13 millions de personnes.",
+          "statut": "une_source",
+          "categories": [
+            "guerres"
+          ],
+          "pays": [
+            "SD",
+            "TD"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera (AFP)",
+              "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "السودان: أكثر من 90 ألف لاجئ وصلوا إلى تشاد في 2026 وفق الأمم المتحدة",
+              "resume": "وصل أكثر من 90 ألف شخص فارين من الحرب في السودان إلى تشاد منذ بداية العام، معظمهم من النساء والفتيات، وفق ما أعلنته يوم الجمعة المفوضية السامية للأمم المتحدة لشؤون اللاجئين، التي تطالب بمساعدة عاجلة. وتستضيف تشاد بالفعل أكثر من 900 ألف لاجئ سوداني. وتتواصل الحرب بين الجيش وقوات الدعم السريع منذ أبريل 2023، وقد شرّدت نحو 13 مليون شخص."
+            },
+            "en": {
+              "titre": "Sudan: more than 90,000 refugees reached Chad in 2026, UN says",
+              "resume": "More than 90,000 people fleeing the war in Sudan have arrived in Chad since the start of the year, mostly women and girls, the UN refugee agency (UNHCR) said on Friday, calling for urgent aid. Chad already hosts more than 900,000 Sudanese refugees. The war between the army and the Rapid Support Forces (RSF) has lasted since April 2023 and has displaced about 13 million people."
+            },
+            "es": {
+              "titre": "Sudán: más de 90.000 refugiados llegaron a Chad en 2026, según la ONU",
+              "resume": "Más de 90.000 personas que huyen de la guerra en Sudán han llegado a Chad desde principios de año, sobre todo mujeres y niñas, indicó el viernes el Alto Comisionado de la ONU para los Refugiados (ACNUR), que pide ayuda urgente. Chad ya acoge a más de 900.000 refugiados sudaneses. La guerra entre el ejército y las Fuerzas de Apoyo Rápido (FAR) dura desde abril de 2023 y ha desplazado a unos 13 millones de personas."
+            }
+          }
+        },
+        {
+          "titre": "RDC : TV5Monde suspendue 78 jours après ses reportages sur l'enquête belge visant la famille Tshisekedi",
+          "resume": "Le régulateur des médias de la RDC a suspendu mercredi TV5Monde pour 78 jours dans tout le pays, l'accusant d'avoir diffusé des chiffres non vérifiés sur une enquête belge pour blanchiment visant des proches du président Félix Tshisekedi. Kinshasa accuse des réseaux liés au Rwanda d'exploiter l'affaire. Le parquet fédéral belge a démenti un article de La Libre Belgique évoquant la saisie d'environ 446 millions d'euros en espèces.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "CD",
+            "BE",
+            "FR"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الكونغو الديمقراطية: تعليق بث TV5Monde لمدة 78 يوما بعد تقاريرها عن التحقيق البلجيكي بشأن عائلة تشيسيكيدي",
+              "resume": "علّقت هيئة تنظيم الإعلام في الكونغو الديمقراطية يوم الأربعاء بث قناة TV5Monde لمدة 78 يوما في كامل البلاد، متهمة إياها ببث أرقام غير مؤكدة حول تحقيق بلجيكي في غسل الأموال يستهدف مقربين من الرئيس فيليكس تشيسيكيدي. وتتهم كينشاسا شبكات مرتبطة برواندا باستغلال القضية. ونفت النيابة الفيدرالية البلجيكية مقالا لصحيفة لا ليبر بلجيك تحدث عن حجز نحو 446 مليون يورو نقدا."
+            },
+            "en": {
+              "titre": "DR Congo: TV5Monde suspended for 78 days after reports on Belgian probe into Tshisekedi family",
+              "resume": "DR Congo's media regulator on Wednesday suspended TV5Monde nationwide for 78 days, accusing it of broadcasting unverified figures about a Belgian money-laundering probe targeting relatives of President Félix Tshisekedi. Kinshasa accuses networks linked to Rwanda of exploiting the case. Belgium's federal prosecutor denied a La Libre Belgique report mentioning the seizure of about 446 million euros in cash."
+            },
+            "es": {
+              "titre": "RD Congo: TV5Monde suspendida 78 días tras sus reportajes sobre la investigación belga contra la familia Tshisekedi",
+              "resume": "El regulador de medios de la RD Congo suspendió el miércoles a TV5Monde durante 78 días en todo el país, acusándola de difundir cifras no verificadas sobre una investigación belga por blanqueo que apunta a allegados del presidente Félix Tshisekedi. Kinshasa acusa a redes vinculadas a Ruanda de explotar el caso. La fiscalía federal belga desmintió un artículo de La Libre Belgique que hablaba de la incautación de unos 446 millones de euros en efectivo."
+            }
+          }
+        },
+        {
+          "titre": "La Banque de Russie maintient son taux à 14 % et n'exclut pas une hausse en 2027",
+          "resume": "La banque centrale russe a gardé vendredi son taux directeur à 14 %, une troisième pause d'affilée. Elle prévient qu'elle pourrait le relever lors de ses prochaines réunions si l'inflation, de 7,8 % sur un an à la mi-décembre, ne ralentit pas. Elle vise toujours un retour à 4 % en 2027; sa prochaine réunion est prévue le 12 février.",
+          "statut": "confirme",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "RU"
+          ],
+          "sources": [
+            {
+              "nom": "The Moscow Times",
+              "url": "https://www.themoscowtimes.com/2026/12/18/russian-central-bank-holds-key-rate-at-14-warns-of-possible-hikes-a812565"
+            },
+            {
+              "nom": "bne IntelliNews (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/economy/policy/articles/russias-central-bank-holds-rate-133616289.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بنك روسيا يبقي سعر الفائدة عند 14 % ولا يستبعد رفعه في 2027",
+              "resume": "أبقى البنك المركزي الروسي يوم الجمعة سعر الفائدة الرئيسي عند 14 %، في ثالث تثبيت على التوالي. وحذر من أنه قد يرفعه في اجتماعاته المقبلة إذا لم يتباطأ التضخم، الذي بلغ 7,8 % على أساس سنوي في منتصف ديسمبر. ولا يزال يستهدف العودة إلى 4 % في 2027، ومن المقرر عقد اجتماعه المقبل في 12 فبراير."
+            },
+            "en": {
+              "titre": "Bank of Russia holds its rate at 14% and does not rule out a hike in 2027",
+              "resume": "Russia's central bank kept its key rate at 14% on Friday, a third straight pause. It warned it could raise it at its next meetings if inflation, at 7.8% year on year in mid-December, does not slow. It still targets a return to 4% in 2027; its next meeting is scheduled for February 12."
+            },
+            "es": {
+              "titre": "El Banco de Rusia mantiene su tasa en el 14 % y no descarta una subida en 2027",
+              "resume": "El banco central ruso mantuvo el viernes su tasa de referencia en el 14 %, una tercera pausa consecutiva. Advierte que podría subirla en sus próximas reuniones si la inflación, del 7,8 % interanual a mediados de diciembre, no se desacelera. Sigue apuntando a un regreso al 4 % en 2027; su próxima reunión está prevista para el 12 de febrero."
+            }
+          }
+        },
+        {
+          "titre": "Colombie : la banque centrale relève son taux à 12,5 % face au retour de l'inflation",
+          "resume": "Le Banco de la República a haussé vendredi son taux directeur de 25 points de base, à 12,5 %, lors de sa dernière réunion de l'année. Le conseil était divisé : quatre membres ont voté pour la hausse, deux pour le statu quo et un pour une baisse de 50 points. L'inflation annuelle a grimpé à 6,6 % en novembre, contre 6,3 % en octobre, loin de la cible de 3 %.",
+          "statut": "confirme",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "CO"
+          ],
+          "sources": [
+            {
+              "nom": "Infobae",
+              "url": "https://www.infobae.com/colombia/2026/12/18/el-banco-de-la-republica-incremento-la-tasa-de-interes-al-1250-equivalente-a-un-aumento-de-25-puntos-basicos/"
+            },
+            {
+              "nom": "El Colombiano",
+              "url": "https://www.elcolombiano.com/negocios/aumento-tasa-de-interes-banco-de-la-republica-diciembre-DF45044744"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كولومبيا: البنك المركزي يرفع سعر الفائدة إلى 12,5 % أمام عودة التضخم",
+              "resume": "رفع بنك الجمهورية يوم الجمعة سعر الفائدة الرئيسي بمقدار 25 نقطة أساس إلى 12,5 %، خلال آخر اجتماع له هذا العام. وكان المجلس منقسما: صوت أربعة أعضاء لصالح الرفع، واثنان للإبقاء على السعر، وعضو واحد لخفضه بمقدار 50 نقطة. وارتفع التضخم السنوي إلى 6,6 % في نوفمبر، مقابل 6,3 % في أكتوبر، بعيدا عن الهدف البالغ 3 %."
+            },
+            "en": {
+              "titre": "Colombia: the central bank raises its rate to 12.5% as inflation returns",
+              "resume": "The Banco de la República raised its key rate by 25 basis points to 12.5% on Friday, at its last meeting of the year. The board was divided: four members voted for the hike, two for holding and one for a 50-point cut. Annual inflation rose to 6.6% in November, from 6.3% in October, far from the 3% target."
+            },
+            "es": {
+              "titre": "Colombia: el banco central sube su tasa al 12,5 % ante el repunte de la inflación",
+              "resume": "El Banco de la República subió el viernes su tasa de referencia en 25 puntos básicos, hasta el 12,5 %, en su última reunión del año. La junta estuvo dividida: cuatro miembros votaron por la subida, dos por mantenerla y uno por una baja de 50 puntos. La inflación anual subió al 6,6 % en noviembre, frente al 6,3 % de octubre, lejos de la meta del 3 %."
+            }
+          }
+        },
+        {
+          "titre": "Paraguay : les pluies d'El Niño font au moins 22 morts, des milliers de familles déplacées",
+          "resume": "Le bilan des pluies et des crues au Paraguay a atteint au moins 22 morts vendredi, après la découverte du corps d'une fillette de 2 ans dans un glissement de terrain à Amambay et la mort d'un camionneur tombé dans le fleuve Paraguay. Selon le président Pedro Alliana, près de 33 000 familles sont touchées, et l'ONG Tierraviva signale plus de 8 000 familles autochtones déplacées dans le Chaco. De nouveaux orages, avec des vents de plus de 100 km/h, étaient annoncés pour vendredi et samedi.",
+          "statut": "confirme",
+          "categories": [
+            "environnement",
+            "incidents"
+          ],
+          "pays": [
+            "PY"
+          ],
+          "sources": [
+            {
+              "nom": "Infobae",
+              "url": "https://www.infobae.com/america/america-latina/2026/12/18/la-muerte-de-una-nina-de-dos-anos-elevo-a-21-las-victimas-por-las-lluvias-en-paraguay/"
+            },
+            {
+              "nom": "EFE (Infobae)",
+              "url": "https://www.infobae.com/america/agencias/2026/12/19/lluvias-por-fenomeno-el-nino-afectan-a-mas-de-8000-familias-indigenas-del-chaco-paraguayo/"
+            },
+            {
+              "nom": "DW (Yahoo Noticias)",
+              "url": "https://es-us.noticias.yahoo.com/once-muertos-dejan-inundaciones-asociadas-051200354.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "باراغواي: أمطار النينيو تخلف 22 قتيلا على الأقل وآلاف الأسر النازحة",
+              "resume": "بلغت حصيلة الأمطار والفيضانات في باراغواي 22 قتيلا على الأقل يوم الجمعة، بعد العثور على جثة طفلة تبلغ عامين في انزلاق للتربة في أمامباي، ووفاة سائق شاحنة سقط في نهر باراغواي. وحسب الرئيس بيدرو أليانا، تضررت قرابة 33000 أسرة، فيما أفادت منظمة تييرافيفا غير الحكومية بنزوح أكثر من 8000 أسرة من السكان الأصليين في منطقة تشاكو. وكانت عواصف جديدة مصحوبة برياح تتجاوز سرعتها 100 كلم في الساعة متوقعة يومي الجمعة والسبت."
+            },
+            "en": {
+              "titre": "Paraguay: El Niño rains kill at least 22, thousands of families displaced",
+              "resume": "The toll from rain and flooding in Paraguay reached at least 22 dead on Friday, after the body of a 2-year-old girl was found in a landslide in Amambay and a truck driver died after falling into the Paraguay River. According to President Pedro Alliana, nearly 33,000 families are affected, and the NGO Tierraviva reports more than 8,000 Indigenous families displaced in the Chaco. New storms, with winds above 100 km/h, were forecast for Friday and Saturday."
+            },
+            "es": {
+              "titre": "Paraguay: las lluvias de El Niño dejan al menos 22 muertos y miles de familias desplazadas",
+              "resume": "El balance de las lluvias y crecidas en Paraguay alcanzó al menos 22 muertos el viernes, tras el hallazgo del cuerpo de una niña de 2 años en un deslizamiento de tierra en Amambay y la muerte de un camionero que cayó al río Paraguay. Según el presidente Pedro Alliana, cerca de 33.000 familias están afectadas, y la ONG Tierraviva señala más de 8.000 familias indígenas desplazadas en el Chaco. Se anunciaban nuevas tormentas, con vientos de más de 100 km/h, para el viernes y el sábado."
+            }
+          }
+        },
+        {
+          "titre": "LNH : le Canadien échappe une avance de 3-1 et perd 4-3 en prolongation à Buffalo",
+          "resume": "Le Canadien menait 3-1 au troisième tiers vendredi à Buffalo, grâce à Nick Suzuki, Cole Caufield et Oliver Kapanen, mais les Sabres ont créé l'égalité avec des buts de Zach Metsa et de Tage Thompson à une minute de la fin. Zach Benson a donné la victoire 4-3 aux Sabres après seulement 13 secondes de prolongation, malgré les 30 arrêts de Jakub Dobes. Le même soir, les Sénateurs d'Ottawa ont été battus 5-1 par les Blackhawks de Chicago.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "CA",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "LNH.com",
+              "url": "https://www.nhl.com/fr/news/canadiens-sabres-resume-match-18-dec-2026"
+            },
+            {
+              "nom": "ESPN",
+              "url": "https://www.espn.com/nhl/recap?gameId=401892954"
+            },
+            {
+              "nom": "Medicine Hat News (La Presse canadienne)",
+              "url": "https://medicinehatnews.com/sports/national-sports/2026/12/19/scores-and-schedule-for-friday-dec-18-2026/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "دوري الهوكي الأمريكي: كنديان مونتريال يضيّع تقدمه 3-1 ويخسر 4-3 في الوقت الإضافي في بوفالو",
+              "resume": "كان كنديان مونتريال متقدما 3-1 في الشوط الثالث يوم الجمعة في بوفالو بفضل نيك سوزوكي وكول كوفيلد وأوليفر كابانن، لكن فريق سايبرز أدرك التعادل بهدفين من زاك ميتسا وتيج طومسون قبل دقيقة من النهاية. ومنح زاك بنسون الفوز لسايبرز 4-3 بعد 13 ثانية فقط من الوقت الإضافي، رغم 30 تصديا لياكوب دوبيش. وفي الأمسية نفسها، خسر سيناتورز أوتاوا أمام بلاكهوكس شيكاغو 5-1."
+            },
+            "en": {
+              "titre": "NHL: Canadiens blow a 3-1 lead and lose 4-3 in overtime in Buffalo",
+              "resume": "The Canadiens led 3-1 in the third period on Friday in Buffalo thanks to Nick Suzuki, Cole Caufield and Oliver Kapanen, but the Sabres tied it with goals from Zach Metsa and Tage Thompson, the latter with one minute left. Zach Benson gave the Sabres a 4-3 win just 13 seconds into overtime, despite 30 saves by Jakub Dobes. The same night, the Ottawa Senators were beaten 5-1 by the Chicago Blackhawks."
+            },
+            "es": {
+              "titre": "NHL: los Canadiens desperdician una ventaja de 3-1 y pierden 4-3 en la prórroga en Buffalo",
+              "resume": "Los Canadiens ganaban 3-1 en el tercer periodo el viernes en Buffalo gracias a Nick Suzuki, Cole Caufield y Oliver Kapanen, pero los Sabres empataron con goles de Zach Metsa y Tage Thompson, este a un minuto del final. Zach Benson dio la victoria 4-3 a los Sabres a solo 13 segundos de la prórroga, pese a las 30 paradas de Jakub Dobes. La misma noche, los Ottawa Senators fueron derrotados 5-1 por los Chicago Blackhawks."
+            }
+          }
+        },
+        {
+          "titre": "Bundesliga : le Bayern bat le Werder Brême 2-0 et met fin à sa mauvaise passe",
+          "resume": "Le Bayern Munich a battu le Werder Brême 2-0 vendredi soir à l'Allianz Arena, en ouverture de la 14e journée de la Bundesliga. Luis Díaz a ouvert la marque à la 13e minute et Dayot Upamecano a doublé l'avance de la tête sur un corner à la 66e. Après deux défaites de suite, le Bayern remonte au 2e rang, au moins jusqu'aux matchs de samedi.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "DE"
+          ],
+          "sources": [
+            {
+              "nom": "Sportschau (ARD)",
+              "url": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html"
+            },
+            {
+              "nom": "Sky Sport Allemagne",
+              "url": "https://sport.sky.de/fussball/artikel/fc-bayern-muenchen-besiegt-werder-bremen-in-der-bundesliga/13625471/34130"
+            },
+            {
+              "nom": "FC Bayern (site officiel)",
+              "url": "https://fcbayern.com/de/spiele/profis/bundesliga/2026-2027/fc-bayern-muenchen-sv-werder-bremen-19-12-2026/liveticker"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الألماني: بايرن يهزم فيردر بريمن 2-0 وينهي فترة تعثره",
+              "resume": "فاز بايرن ميونخ على فيردر بريمن 2-0 مساء الجمعة على ملعب أليانز أرينا، في افتتاح الجولة 14 من الدوري الألماني. وافتتح لويس دياز التسجيل في الدقيقة 13، وأضاف دايو أوباميكانو الهدف الثاني برأسية إثر ركنية في الدقيقة 66. وبعد هزيمتين متتاليتين، عاد بايرن إلى المركز الثاني، على الأقل حتى مباريات السبت."
+            },
+            "en": {
+              "titre": "Bundesliga: Bayern beat Werder Bremen 2-0 to end their rough patch",
+              "resume": "Bayern Munich beat Werder Bremen 2-0 on Friday night at the Allianz Arena, opening the 14th round of the Bundesliga. Luis Díaz opened the scoring in the 13th minute and Dayot Upamecano doubled the lead with a header from a corner in the 66th. After two straight defeats, Bayern move back up to 2nd place, at least until Saturday's matches."
+            },
+            "es": {
+              "titre": "Bundesliga: el Bayern vence 2-0 al Werder Bremen y pone fin a su mala racha",
+              "resume": "El Bayern de Múnich venció 2-0 al Werder Bremen el viernes por la noche en el Allianz Arena, en el partido inaugural de la 14.ª jornada de la Bundesliga. Luis Díaz abrió el marcador en el minuto 13 y Dayot Upamecano amplió la ventaja de cabeza tras un córner en el 66. Tras dos derrotas seguidas, el Bayern vuelve al 2.º puesto, al menos hasta los partidos del sábado."
+            }
+          }
+        },
+        {
+          "titre": "Coupe de France : Nantes et Angers éliminés, Sofiane Diop buteur avec Nice",
+          "resume": "Deux clubs de Ligue 1 sont tombés vendredi en 32es de finale de la Coupe de France : Nantes a perdu 3-0 à Versailles et Angers 3-0 à Bayonne. Nice a battu Toulouse 3-1 avec un but de l'international marocain Sofiane Diop, et Strasbourg a écrasé Oberlauterbach 8-0. Le tirage du tour suivant aura lieu dimanche.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "FR",
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Morning Foot",
+              "url": "https://morning-foot.com/coupe-de-france/coupe-de-france-lasse-souffre-nantes-angers-et-le-tfc-deja-dehors-les-resultats-du-vendredi-18-decembre/"
+            },
+            {
+              "nom": "Le360 Sport",
+              "url": "https://sport.le360.ma/football/coupe-de-france-sofiane-diop-buteur-lors-de-la-victoire-de-nice-face-a-toulouse_UGT4T4L4BZER3DCPEOPNAZO4WU/"
+            },
+            {
+              "nom": "Ouest-France",
+              "url": "https://www.ouest-france.fr/sport/football/coupe-de-france/direct/fc-versailles-fc-nantes-suivez-le-32e-de-finale-de-coupe-de-france-en-direct-en-live-a-20-h-45-82d1aa7a-9e67-4ec0-b6b1-7ec5920c06dc"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كأس فرنسا: إقصاء نانت وأنجي، وسفيان ديوب يسجل مع نيس",
+              "resume": "سقط ناديان من الدوري الفرنسي يوم الجمعة في دور الـ32 من كأس فرنسا: خسر نانت 3-0 في فرساي، وخسر أنجي 3-0 في بايون. وفاز نيس على تولوز 3-1 بهدف للدولي المغربي سفيان ديوب، فيما اكتسح ستراسبورغ أوبرلاوترباخ 8-0. وتجرى قرعة الدور المقبل يوم الأحد."
+            },
+            "en": {
+              "titre": "Coupe de France: Nantes and Angers knocked out, Sofiane Diop scores for Nice",
+              "resume": "Two Ligue 1 clubs fell on Friday in the round of 64 of the Coupe de France: Nantes lost 3-0 at Versailles and Angers 3-0 at Bayonne. Nice beat Toulouse 3-1 with a goal from Moroccan international Sofiane Diop, and Strasbourg thrashed Oberlauterbach 8-0. The draw for the next round takes place on Sunday."
+            },
+            "es": {
+              "titre": "Copa de Francia: Nantes y Angers eliminados, Sofiane Diop marca con el Niza",
+              "resume": "Dos clubes de la Ligue 1 cayeron el viernes en los treintaidosavos de final de la Copa de Francia: el Nantes perdió 3-0 en Versalles y el Angers 3-0 en Bayona. El Niza venció 3-1 al Toulouse con un gol del internacional marroquí Sofiane Diop, y el Estrasburgo goleó 8-0 al Oberlauterbach. El sorteo de la siguiente ronda se celebrará el domingo."
+            }
+          }
+        },
+        {
+          "titre": "Mondial 2030 : l'urgence des chantiers ne justifie aucun abus envers les travailleurs, dit Lekjaa",
+          "resume": "Lors du centenaire de l'inspection du travail, vendredi à Rabat, le ministre Fouzi Lekjaa a affirmé que ni l'urgence ni le caractère exceptionnel des chantiers de la Coupe du monde 2030 ne peuvent justifier des atteintes aux droits des travailleurs. Il a demandé aux inspecteurs de faire respecter le droit du travail, mais aussi de privilégier la médiation entre employeurs et salariés. Le Maroc compte 520 inspecteurs du travail.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress FR",
+              "url": "https://fr.hespress.com/501030-mondial-2030-lekjaa-appelle-au-respect-des-droits-des-travailleurs-sur-les-chantiers-au-maroc.html"
+            },
+            {
+              "nom": "TelQuel (d'après Hespress)",
+              "url": "https://telquel.ma/instant-t/2026/12/18/mondial-2030-lurgence-des-chantiers-ne-justifie-aucun-abus-previent-lekjaa_2023790"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "مونديال 2030: استعجال الأوراش لا يبرر أي تجاوز في حق العمال، يقول لقجع",
+              "resume": "خلال الذكرى المئوية لتفتيش الشغل، يوم الجمعة في الرباط، أكد الوزير فوزي لقجع أن لا الاستعجال ولا الطابع الاستثنائي لأوراش كأس العالم 2030 يمكن أن يبررا المساس بحقوق العمال. وطالب المفتشين بالسهر على تطبيق قانون الشغل، وكذلك بإعطاء الأولوية للوساطة بين المشغلين والأجراء. ويضم المغرب 520 مفتشا للشغل."
+            },
+            "en": {
+              "titre": "World Cup 2030: urgency of construction sites justifies no abuse of workers, says Lekjaa",
+              "resume": "At the centenary of the labour inspectorate in Rabat on Friday, minister Fouzi Lekjaa said that neither the urgency nor the exceptional nature of the 2030 World Cup construction sites can justify violations of workers' rights. He asked inspectors to enforce labour law, but also to favour mediation between employers and employees. Morocco has 520 labour inspectors."
+            },
+            "es": {
+              "titre": "Mundial 2030: la urgencia de las obras no justifica ningún abuso contra los trabajadores, dice Lekjaa",
+              "resume": "Durante el centenario de la inspección de trabajo, el viernes en Rabat, el ministro Fouzi Lekjaa afirmó que ni la urgencia ni el carácter excepcional de las obras de la Copa del Mundo 2030 pueden justificar violaciones de los derechos de los trabajadores. Pidió a los inspectores que hagan respetar el derecho laboral, pero también que prioricen la mediación entre empleadores y asalariados. Marruecos cuenta con 520 inspectores de trabajo."
+            }
+          }
+        },
+        {
+          "titre": "Sahara : la Gambie réaffirme son appui au plan d'autonomie marocain",
+          "resume": "Reçu vendredi à Rabat par Nasser Bourita, le ministre gambien des Affaires étrangères, Sering Modou Njie, envoyé spécial du président Adama Barrow, a réitéré le soutien de son pays à la souveraineté du Maroc sur le Sahara. Il a qualifié le plan d'autonomie de seule solution crédible, sérieuse et réaliste au différend. Il était porteur d'un message d'amitié pour le roi Mohammed VI.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "MA",
+            "GM",
+            "EH"
+          ],
+          "sources": [
+            {
+              "nom": "Médias24",
+              "url": "https://medias24.com/2026/12/18/la-gambie-reaffirme-son-soutien-a-la-marocanite-du-sahara-1804954"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الصحراء: غامبيا تجدد دعمها لمخطط الحكم الذاتي المغربي",
+              "resume": "جدّد وزير الخارجية الغامبي سيرينغ مودو نجاي، المبعوث الخاص للرئيس أداما بارو، الذي استقبله ناصر بوريطة يوم الجمعة في الرباط، دعم بلاده لسيادة المغرب على الصحراء. ووصف مخطط الحكم الذاتي بأنه الحل الوحيد الجاد وذو المصداقية والواقعي للنزاع. وكان حاملا لرسالة صداقة إلى الملك محمد السادس."
+            },
+            "en": {
+              "titre": "Sahara: Gambia reaffirms its support for Morocco's autonomy plan",
+              "resume": "Received in Rabat on Friday by Nasser Bourita, Gambian Foreign Minister Sering Modou Njie, special envoy of President Adama Barrow, reiterated his country's support for Morocco's sovereignty over the Sahara. He called the autonomy plan the only credible, serious and realistic solution to the dispute. He carried a message of friendship for King Mohammed VI."
+            },
+            "es": {
+              "titre": "Sáhara: Gambia reafirma su apoyo al plan de autonomía marroquí",
+              "resume": "Recibido el viernes en Rabat por Nasser Bourita, el ministro gambiano de Asuntos Exteriores, Sering Modou Njie, enviado especial del presidente Adama Barrow, reiteró el apoyo de su país a la soberanía de Marruecos sobre el Sáhara. Calificó el plan de autonomía de única solución creíble, seria y realista para el conflicto. Era portador de un mensaje de amistad para el rey Mohammed VI."
+            }
+          }
+        },
+        {
+          "titre": "Aer Lingus : les grèves de Noël suspendues après une percée dans les négociations",
+          "resume": "Le syndicat Fórsa a suspendu vendredi les grèves prévues le 23 et le 26 décembre chez Aer Lingus, ainsi qu'une grève du zèle la semaine suivante. Après environ 16 heures de discussions devant la Workplace Relations Commission, la compagnie irlandaise a retiré les avis de licenciement obligatoire visant 34 employés, qui seront plutôt réaffectés. Environ 50 000 voyageurs ne risquent plus de voir leur vol de Noël annulé.",
+          "statut": "confirme",
+          "categories": [
+            "aviation"
+          ],
+          "pays": [
+            "IE"
+          ],
+          "sources": [
+            {
+              "nom": "The Irish Times",
+              "url": "https://www.irishtimes.com/business/2026/12/18/aer-lingus-strikes-suspended-amid-breakthrough-in-talks/"
+            },
+            {
+              "nom": "Travel Weekly",
+              "url": "https://travelweekly.co.uk/news/agents-welcome-suspension-of-christmas-industrial-action-at-aer-lingus"
+            },
+            {
+              "nom": "Business Plus",
+              "url": "https://businessplus.ie/news/aer-lingus-strike-action-suspended-following-breakthrough-in-talks/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "إير لينغوس: تعليق إضرابات عيد الميلاد بعد انفراجة في المفاوضات",
+              "resume": "علقت نقابة فورسا يوم الجمعة الإضرابات المقررة يومي 23 و26 ديسمبر في شركة إير لينغوس، إضافة إلى إضراب العمل وفق القواعد في الأسبوع التالي. وبعد نحو 16 ساعة من المحادثات أمام لجنة علاقات العمل، سحبت الشركة الإيرلندية إشعارات التسريح الإجباري التي كانت تستهدف 34 موظفا، سيعاد توزيعهم بدلا من ذلك. ولم يعد نحو 50000 مسافر مهددين بإلغاء رحلاتهم في عيد الميلاد."
+            },
+            "en": {
+              "titre": "Aer Lingus: Christmas strikes suspended after a breakthrough in talks",
+              "resume": "The Fórsa union on Friday suspended strikes planned for December 23 and 26 at Aer Lingus, as well as a work-to-rule the following week. After about 16 hours of talks at the Workplace Relations Commission, the Irish airline withdrew compulsory redundancy notices for 34 employees, who will be redeployed instead. About 50,000 travellers no longer risk having their Christmas flight cancelled."
+            },
+            "es": {
+              "titre": "Aer Lingus: suspendidas las huelgas de Navidad tras un avance en las negociaciones",
+              "resume": "El sindicato Fórsa suspendió el viernes las huelgas previstas para el 23 y el 26 de diciembre en Aer Lingus, así como una huelga de celo la semana siguiente. Tras unas 16 horas de conversaciones ante la Workplace Relations Commission, la aerolínea irlandesa retiró los avisos de despido obligatorio dirigidos a 34 empleados, que serán reubicados. Unos 50.000 viajeros ya no corren el riesgo de que se cancele su vuelo de Navidad."
+            }
+          }
+        },
+        {
+          "titre": "Inde : le gouvernement veut réserver jusqu'à 5 % des créneaux des grands aéroports aux nouvelles compagnies",
+          "resume": "Le ministère indien de l'Aviation civile propose de réserver aux transporteurs nouvellement certifiés jusqu'à 5 % des créneaux de décollage et d'atterrissage quotidiens dans les aéroports saturés, comme Delhi et Mumbai, selon Business Standard vendredi. Les compagnies établies devraient céder certains créneaux aux heures de pointe; IndiGo et Air India devraient s'y opposer. La proposition, soumise aux commentaires pendant 30 jours, survient alors que le groupe Adani envisage d'investir dans le transport aérien.",
+          "statut": "une_source",
+          "categories": [
+            "aviation",
+            "economie"
+          ],
+          "pays": [
+            "IN"
+          ],
+          "sources": [
+            {
+              "nom": "Business Standard",
+              "url": "https://www.business-standard.com/amp/industry/aviation/govt-proposes-airport-slot-shake-up-to-help-new-airlines-as-adani-plans-bid-126121801041_1.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الهند: الحكومة تريد تخصيص ما يصل إلى 5 % من مواعيد المطارات الكبرى لشركات الطيران الجديدة",
+              "resume": "تقترح وزارة الطيران المدني الهندية تخصيص ما يصل إلى 5 % من مواعيد الإقلاع والهبوط اليومية في المطارات المكتظة، مثل دلهي ومومباي، لشركات النقل الحاصلة حديثا على الترخيص، حسب صحيفة Business Standard يوم الجمعة. وسيتعين على الشركات القائمة التنازل عن بعض المواعيد في ساعات الذروة، ومن المتوقع أن تعارض IndiGo وAir India ذلك. ويأتي المقترح، المعروض للتعليق لمدة 30 يوما، في وقت تدرس فيه مجموعة أداني الاستثمار في النقل الجوي."
+            },
+            "en": {
+              "titre": "India: the government wants to reserve up to 5% of slots at major airports for new airlines",
+              "resume": "India's Civil Aviation Ministry is proposing to reserve up to 5% of daily takeoff and landing slots at congested airports, such as Delhi and Mumbai, for newly certified carriers, according to Business Standard on Friday. Established airlines would have to give up some peak-hour slots; IndiGo and Air India are expected to oppose it. The proposal, open for comment for 30 days, comes as the Adani group considers investing in air transport."
+            },
+            "es": {
+              "titre": "India: el gobierno quiere reservar hasta el 5 % de las franjas de los grandes aeropuertos para nuevas aerolíneas",
+              "resume": "El Ministerio de Aviación Civil de India propone reservar a las aerolíneas recién certificadas hasta el 5 % de las franjas diarias de despegue y aterrizaje en los aeropuertos saturados, como Delhi y Bombay, según Business Standard el viernes. Las compañías establecidas tendrían que ceder algunas franjas en horas punta; se espera que IndiGo y Air India se opongan. La propuesta, sometida a comentarios durante 30 días, llega cuando el grupo Adani estudia invertir en el transporte aéreo."
+            }
+          }
+        },
+        {
+          "titre": "ChatGPT peut maintenant voir en direct par la caméra avec GPT-Live-1.2",
+          "resume": "OpenAI a lancé vendredi GPT-Live-1.2, une nouvelle version de son mode vocal qui comprend la vidéo : on peut pointer la caméra de son téléphone vers un objet ou partager son écran et converser en même temps avec ChatGPT. Ce modèle devient le mode vocal par défaut des abonnés Plus, Pro, Business et Enterprise, tandis qu'une variante, GPT-Live-1.2-Quip, est offerte aux usagers Free et Go. OpenAI ajoute aussi 15 nouvelles voix, dont l'arabe égyptien, le mandarin et le turc.",
+          "statut": "confirme",
+          "categories": [
+            "innovation"
+          ],
+          "pays": [
+            "US",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+            },
+            {
+              "nom": "The Decoder",
+              "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+            },
+            {
+              "nom": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ChatGPT أصبح قادرا على الرؤية المباشرة عبر الكاميرا مع GPT-Live-1.2",
+              "resume": "أطلقت OpenAI يوم الجمعة GPT-Live-1.2، وهو إصدار جديد من وضعها الصوتي يفهم الفيديو: يمكن توجيه كاميرا الهاتف نحو شيء ما أو مشاركة الشاشة والتحدث في الوقت نفسه مع ChatGPT. ويصبح هذا النموذج الوضع الصوتي الافتراضي لمشتركي Plus وPro وBusiness وEnterprise، بينما يتاح إصدار آخر هو GPT-Live-1.2-Quip لمستخدمي Free وGo. كما أضافت OpenAI 15 صوتا جديدا، منها العربية المصرية والماندرين والتركية."
+            },
+            "en": {
+              "titre": "ChatGPT can now see live through the camera with GPT-Live-1.2",
+              "resume": "OpenAI on Friday launched GPT-Live-1.2, a new version of its voice mode that understands video: users can point their phone camera at an object or share their screen and talk with ChatGPT at the same time. The model becomes the default voice mode for Plus, Pro, Business and Enterprise subscribers, while a variant, GPT-Live-1.2-Quip, is offered to Free and Go users. OpenAI is also adding 15 new voices, including Egyptian Arabic, Mandarin and Turkish."
+            },
+            "es": {
+              "titre": "ChatGPT ya puede ver en directo a través de la cámara con GPT-Live-1.2",
+              "resume": "OpenAI lanzó el viernes GPT-Live-1.2, una nueva versión de su modo de voz que entiende video: se puede apuntar la cámara del teléfono hacia un objeto o compartir la pantalla y conversar al mismo tiempo con ChatGPT. Este modelo pasa a ser el modo de voz predeterminado de los suscriptores Plus, Pro, Business y Enterprise, mientras que una variante, GPT-Live-1.2-Quip, se ofrece a los usuarios Free y Go. OpenAI añade además 15 voces nuevas, entre ellas el árabe egipcio, el mandarín y el turco."
+            }
+          }
+        },
+        {
+          "titre": "Film « Zelda » : Nintendo montrera les premières images mardi dans un Nintendo Direct",
+          "resume": "Nintendo a annoncé vendredi un Nintendo Direct consacré uniquement au film « The Legend of Zelda » en prises de vues réelles, qui dévoilera les premières images du long métrage. La présentation aura lieu mardi 22 décembre à 9 h (heure de l'Est), soit 15 h au Maroc. Réalisé par Wes Ball, avec Benjamin Evan Ainsworth (Link) et Bo Bragason (Zelda), le film doit sortir le 30 avril 2027.",
+          "statut": "confirme",
+          "categories": [
+            "jeux_video",
+            "films"
+          ],
+          "pays": [
+            "JP",
+            "US",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Game Informer",
+              "url": "https://gameinformer.com/2026/12/18/the-first-footage-of-legend-of-zelda-movie-will-premiere-in-a-nintendo-direct-next-week"
+            },
+            {
+              "nom": "The Verge",
+              "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date"
+            },
+            {
+              "nom": "The Big Lead (via Yahoo)",
+              "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/first-footage-legend-zelda-live-165719426.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "فيلم «زيلدا»: نينتندو تعرض أولى اللقطات يوم الثلاثاء في بث Nintendo Direct",
+              "resume": "أعلنت نينتندو يوم الجمعة عن بث Nintendo Direct مخصص بالكامل لفيلم «The Legend of Zelda» بممثلين حقيقيين، سيكشف عن أولى لقطات الفيلم. وسيُقدَّم العرض يوم الثلاثاء 22 دجنبر على الساعة 9 صباحا (بتوقيت الساحل الشرقي)، أي الساعة 15 بتوقيت المغرب. والفيلم من إخراج ويس بول، وبطولة بنجامين إيفان أينسوورث (لينك) وبو براغاسون (زيلدا)، ومن المقرر أن يُعرض يوم 30 أبريل 2027."
+            },
+            "en": {
+              "titre": "\"Zelda\" movie: Nintendo will show the first footage Tuesday in a Nintendo Direct",
+              "resume": "Nintendo announced on Friday a Nintendo Direct devoted entirely to the live-action \"The Legend of Zelda\" film, which will reveal the first footage from the movie. The presentation will take place on Tuesday, December 22 at 9 a.m. (Eastern time), or 3 p.m. in Morocco. Directed by Wes Ball, starring Benjamin Evan Ainsworth (Link) and Bo Bragason (Zelda), the film is set for release on April 30, 2027."
+            },
+            "es": {
+              "titre": "Película de \"Zelda\": Nintendo mostrará las primeras imágenes el martes en un Nintendo Direct",
+              "resume": "Nintendo anunció el viernes un Nintendo Direct dedicado únicamente a la película de acción real \"The Legend of Zelda\", que revelará las primeras imágenes del largometraje. La presentación será el martes 22 de diciembre a las 9:00 (hora del Este), es decir, a las 15:00 en Marruecos. Dirigida por Wes Ball, con Benjamin Evan Ainsworth (Link) y Bo Bragason (Zelda), la película se estrenará el 30 de abril de 2027."
+            }
+          }
+        },
+        {
+          "titre": "Nord de l'Ontario : huit morts dans trois accidents de la route",
+          "resume": "Huit personnes ont perdu la vie jeudi dans trois collisions sur les routes du nord de l'Ontario, selon la Police provinciale. Quatre d'entre elles sont mortes dans une collision entre deux camions de transport sur la route 11, entre Nipigon et Hearst, et deux conducteurs, de Calgary et de Waterloo, ont été tués sur la route 101, à environ 45 km à l'est de Wawa.",
+          "statut": "une_source",
+          "categories": [
+            "incidents"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "CTV News",
+              "url": "https://www.ctvnews.ca/northern-ontario/article/drivers-from-calgary-and-waterloo-killed-in-crash-near-wawa/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "شمال أونتاريو: ثمانية قتلى في ثلاثة حوادث سير",
+              "resume": "لقي ثمانية أشخاص حتفهم يوم الخميس في ثلاثة حوادث تصادم على طرق شمال أونتاريو، حسب الشرطة الإقليمية. وتوفي أربعة منهم في تصادم بين شاحنتي نقل على الطريق 11 بين نيبيغون وهيرست، وقُتل سائقان من كالغاري وواترلو على الطريق 101، على بعد نحو 45 كيلومترا شرق واوا."
+            },
+            "en": {
+              "titre": "Northern Ontario: eight dead in three road crashes",
+              "resume": "Eight people were killed on Thursday in three collisions on northern Ontario highways, according to the Ontario Provincial Police. Four of them died in a collision between two transport trucks on Highway 11 between Nipigon and Hearst, and two drivers, from Calgary and Waterloo, were killed on Highway 101, about 45 km east of Wawa."
+            },
+            "es": {
+              "titre": "Norte de Ontario: ocho muertos en tres accidentes de tráfico",
+              "resume": "Ocho personas murieron el jueves en tres colisiones en las carreteras del norte de Ontario, según la Policía Provincial. Cuatro de ellas fallecieron en un choque entre dos camiones de transporte en la carretera 11, entre Nipigon y Hearst, y dos conductores, de Calgary y Waterloo, murieron en la carretera 101, a unos 45 km al este de Wawa."
+            }
+          }
+        },
+        {
+          "titre": "Monaco prolonge le jeune Marocain Anis Soubeir jusqu'en 2031",
+          "resume": "L'AS Monaco a annoncé vendredi la prolongation du contrat du milieu de terrain Anis Soubeir, 19 ans, jusqu'en juin 2031. International marocain des moins de 20 ans, il était arrivé de Metz en juin 2025 et compte 13 matchs avec l'équipe première cette saison.",
+          "statut": "une_source",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "MC",
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Le360 Sport",
+              "url": "https://sport.le360.ma/football/ligue-1/ligue-1-le-marocain-anis-soubeir-prolonge-avec-las-monaco-jusquen-2031_BLHVIQK5P5FUHAVRA7IXMCH5A4/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "موناكو يمدد عقد المغربي الشاب أنيس صوبير حتى 2031",
+              "resume": "أعلن نادي موناكو يوم الجمعة تمديد عقد لاعب الوسط أنيس صوبير، البالغ 19 عاما، حتى يونيو 2031. وكان الدولي المغربي لأقل من 20 سنة قد وصل من ميتز في يونيو 2025، وخاض 13 مباراة مع الفريق الأول هذا الموسم."
+            },
+            "en": {
+              "titre": "Monaco extend young Moroccan Anis Soubeir until 2031",
+              "resume": "AS Monaco announced on Friday that midfielder Anis Soubeir, 19, has extended his contract until June 2031. A Morocco under-20 international, he joined from Metz in June 2025 and has played 13 games for the first team this season."
+            },
+            "es": {
+              "titre": "El Mónaco renueva al joven marroquí Anis Soubeir hasta 2031",
+              "resume": "El AS Mónaco anunció el viernes la renovación del contrato del centrocampista Anis Soubeir, de 19 años, hasta junio de 2031. Internacional marroquí sub-20, llegó del Metz en junio de 2025 y suma 13 partidos con el primer equipo esta temporada."
+            }
+          }
+        },
+        {
+          "titre": "Théâtre : la Marocaine Latifa Ahrar élue présidente de l'Institut international du théâtre",
+          "resume": "L'actrice, metteuse en scène et autrice marocaine Latifa Ahrar a été élue vendredi à la présidence de l'Institut international du théâtre (IIT), lors de la 38e assemblée générale de l'organisation, tenue en ligne du 15 au 18 décembre. Elle l'a emporté face au candidat chypriote Christos Giorgio. Fondé en 1948 à l'initiative de l'UNESCO, l'IIT réunit des organisations de théâtre du monde entier; Latifa Ahrar dirige l'Institut supérieur d'art dramatique et d'animation culturelle (ISADAC) de Rabat.",
+          "statut": "une_source",
+          "categories": [
+            "creation"
+          ],
+          "pays": [
+            "MA",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://www.hespress.com/%d8%a3%d8%ad%d8%b1%d8%a7%d8%b1-%d8%aa%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d9%85%d8%b9%d9%87%d8%af-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a-%d9%84%d9%84%d9%85%d8%b3%d8%b1%d8%ad-1858216.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "المسرح: انتخاب المغربية لطيفة أحرار رئيسة للمعهد الدولي للمسرح",
+              "resume": "انتُخبت الممثلة والمخرجة والكاتبة المغربية لطيفة أحرار يوم الجمعة رئيسة للمعهد الدولي للمسرح، خلال الجمع العام الثامن والثلاثين للمنظمة، المنعقد عن بعد من 15 إلى 18 دجنبر. وتفوقت على المرشح القبرصي كريستوس جيورجيو. ويضم المعهد، الذي تأسس سنة 1948 بمبادرة من اليونسكو، هيئات مسرحية من مختلف أنحاء العالم، فيما تدير لطيفة أحرار المعهد العالي للفن المسرحي والتنشيط الثقافي بالرباط."
+            },
+            "en": {
+              "titre": "Theatre: Morocco's Latifa Ahrar elected president of the International Theatre Institute",
+              "resume": "Moroccan actress, director and writer Latifa Ahrar was elected president of the International Theatre Institute (ITI) on Friday, at the organization's 38th general assembly, held online from December 15 to 18. She won against Cypriot candidate Christos Giorgio. Founded in 1948 at UNESCO's initiative, ITI brings together theatre organizations from around the world; Latifa Ahrar heads the Higher Institute of Dramatic Art and Cultural Animation (ISADAC) in Rabat."
+            },
+            "es": {
+              "titre": "Teatro: la marroquí Latifa Ahrar, elegida presidenta del Instituto Internacional del Teatro",
+              "resume": "La actriz, directora y autora marroquí Latifa Ahrar fue elegida el viernes presidenta del Instituto Internacional del Teatro (IIT), durante la 38.ª asamblea general de la organización, celebrada en línea del 15 al 18 de diciembre. Se impuso al candidato chipriota Christos Giorgio. Fundado en 1948 por iniciativa de la UNESCO, el IIT reúne a organizaciones teatrales de todo el mundo; Latifa Ahrar dirige el Instituto Superior de Arte Dramático y Animación Cultural (ISADAC) de Rabat."
+            }
+          }
+        },
+        {
+          "titre": "Cinéma : le projet marocain « Thirty Years Later » primé aux Journées cinématographiques de Carthage",
+          "resume": "Le projet de film « Thirty Years Later », du réalisateur marocain Mustapha Farmati, a remporté le prix Shift Studios, un ensemble complet de promotion, dans l'atelier Takmil de Carthage Pro, la plateforme professionnelle des Journées cinématographiques de Carthage. Le festival tunisien, qui se termine samedi, présente 160 films de 43 pays pour sa 37e édition.",
+          "statut": "une_source",
+          "categories": [
+            "films"
+          ],
+          "pays": [
+            "MA",
+            "TN"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress FR",
+              "url": "https://fr.hespress.com/500957-le-projet-de-film-marocain-thirty-years-later-laureats-du-carthage-pro-aux-jcc.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "سينما: تتويج المشروع المغربي «Thirty Years Later» في أيام قرطاج السينمائية",
+              "resume": "فاز مشروع فيلم «Thirty Years Later» للمخرج المغربي مصطفى فرماتي بجائزة Shift Studios، وهي حزمة ترويجية كاملة، ضمن ورشة «تكميل» في «قرطاج المحترفين»، المنصة المهنية لأيام قرطاج السينمائية. ويعرض المهرجان التونسي، الذي يُختتم يوم السبت، 160 فيلما من 43 بلدا في دورته السابعة والثلاثين."
+            },
+            "en": {
+              "titre": "Cinema: Moroccan project \"Thirty Years Later\" wins award at the Carthage Film Festival",
+              "resume": "The film project \"Thirty Years Later\", by Moroccan director Mustapha Farmati, won the Shift Studios prize, a full promotional package, in the Takmil workshop of Carthage Pro, the professional platform of the Carthage Film Festival. The Tunisian festival, which ends on Saturday, is showing 160 films from 43 countries for its 37th edition."
+            },
+            "es": {
+              "titre": "Cine: el proyecto marroquí «Thirty Years Later», premiado en las Jornadas Cinematográficas de Cartago",
+              "resume": "El proyecto de película «Thirty Years Later», del director marroquí Mustapha Farmati, ganó el premio Shift Studios, un paquete completo de promoción, en el taller Takmil de Carthage Pro, la plataforma profesional de las Jornadas Cinematográficas de Cartago. El festival tunecino, que termina el sábado, presenta 160 películas de 43 países en su 37.ª edición."
+            }
+          }
+        },
+        {
+          "titre": "Cinéma marocain : Omar Balafrej joue son propre rôle dans la comédie « Kolchi illa mmi »",
+          "resume": "Le réalisateur Mohsen Basri sortira le 30 décembre dans les salles du Maroc « Kolchi illa mmi » (« Tout sauf ma mère »), une comédie sociale où l'ancien député Omar Balafrej joue son propre rôle, dans une situation fictive. Le film raconte l'histoire de Lalla Aïcha, une veuve qui retombe amoureuse, et de son fils Youssef, qui se croit moderne mais accepte mal la nouvelle vie de sa mère. La distribution compte notamment Rachid Achachi, Omar Lotfi, Abdellah Didane et Karima Ghaith.",
+          "statut": "une_source",
+          "categories": [
+            "films"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://www.hespress.com/%d9%83%d9%84%d8%b4%d9%8a-%d8%a5%d9%84%d8%a7-%d9%85%d9%91%d9%8a-%d9%81%d9%8a%d9%84%d9%85-%d9%8a%d9%88%d8%b8%d9%81-%d8%b4%d8%ae%d8%b5%d9%8a%d8%a9-%d8%b9%d9%85%d8%b1-%d8%a8%d9%84%d8%a7%d9%81%d8%b1-1857428.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "السينما المغربية: عمر بلافريج يؤدي دوره الحقيقي في الكوميديا «كلشي إلا مّي»",
+              "resume": "يطرح المخرج محسن بصري يوم 30 دجنبر في القاعات المغربية فيلم «كلشي إلا مّي»، وهو كوميديا اجتماعية يؤدي فيها البرلماني السابق عمر بلافريج دوره الحقيقي، في موقف متخيل. ويحكي الفيلم قصة للا عائشة، الأرملة التي تقع في الحب من جديد، وابنها يوسف الذي يعتبر نفسه حداثيا لكنه يتقبل بصعوبة الحياة الجديدة لوالدته. ومن بين الممثلين رشيد عشاشي وعمر لطفي وعبد الله ديدان وكريمة غيث."
+            },
+            "en": {
+              "titre": "Moroccan cinema: Omar Balafrej plays himself in the comedy \"Kolchi illa mmi\"",
+              "resume": "Director Mohsen Basri will release \"Kolchi illa mmi\" (\"Anything but my mother\") in Moroccan theatres on December 30, a social comedy in which former MP Omar Balafrej plays himself, in a fictional situation. The film tells the story of Lalla Aicha, a widow who falls in love again, and her son Youssef, who thinks of himself as modern but struggles to accept his mother's new life. The cast includes Rachid Achachi, Omar Lotfi, Abdellah Didane and Karima Ghaith."
+            },
+            "es": {
+              "titre": "Cine marroquí: Omar Balafrej se interpreta a sí mismo en la comedia \"Kolchi illa mmi\"",
+              "resume": "El director Mohsen Basri estrenará el 30 de diciembre en los cines de Marruecos \"Kolchi illa mmi\" (\"Todo menos mi madre\"), una comedia social en la que el exdiputado Omar Balafrej se interpreta a sí mismo, en una situación ficticia. La película cuenta la historia de Lalla Aicha, una viuda que vuelve a enamorarse, y de su hijo Youssef, que se cree moderno pero acepta mal la nueva vida de su madre. En el reparto figuran Rachid Achachi, Omar Lotfi, Abdellah Didane y Karima Ghaith."
+            }
+          }
+        },
+        {
+          "titre": "Musique andalouse : l'Académie du Royaume publie le 3e volume de la transcription des noubas",
+          "resume": "L'Académie du Royaume du Maroc a présenté vendredi à Rabat « Nawbat al-Maya », troisième livre du chercheur et musicien Omar Mtiwi, qui transcrit en notation musicale, analyse et édite les noubas de la musique andalouse marocaine (al-âla). Le projet vise à couvrir les onze noubas avec une même méthode. Selon l'Académie, ce travail appuie le dossier de candidature de cette musique au patrimoine culturel immatériel de l'UNESCO.",
+          "statut": "une_source",
+          "categories": [
+            "musique",
+            "creation"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://www.hespress.com/%d8%a3%d9%83%d8%a7%d8%af%d9%8a%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d9%85%d9%84%d9%83%d8%a9-%d8%aa%d9%86%d8%b4%d8%b1-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d9%85%d9%86-1858219.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الموسيقى الأندلسية: أكاديمية المملكة تنشر الجزء الثالث من تدوين النوبات",
+              "resume": "قدمت أكاديمية المملكة المغربية يوم الجمعة بالرباط كتاب «نوبة الماية»، وهو الكتاب الثالث للباحث والموسيقي عمر المتيوي، الذي يدون نوبات الموسيقى الأندلسية المغربية (طرب الآلة) بالكتابة الموسيقية ويحللها ويحقق نصوصها. ويهدف المشروع إلى تغطية النوبات الإحدى عشرة بمنهج موحد. وحسب الأكاديمية، يدعم هذا العمل ملف ترشيح هذه الموسيقى لقائمة التراث الثقافي غير المادي لليونسكو."
+            },
+            "en": {
+              "titre": "Andalusian music: the Academy of the Kingdom publishes the 3rd volume transcribing the nubas",
+              "resume": "The Academy of the Kingdom of Morocco presented \"Nawbat al-Maya\" in Rabat on Friday, the third book by researcher and musician Omar Mtiwi, who transcribes in musical notation, analyzes and edits the nubas of Moroccan Andalusian music (al-ala). The project aims to cover all eleven nubas with a single method. According to the Academy, this work supports the bid to add this music to UNESCO's intangible cultural heritage list."
+            },
+            "es": {
+              "titre": "Música andalusí: la Academia del Reino publica el 3.er volumen de la transcripción de las nubas",
+              "resume": "La Academia del Reino de Marruecos presentó el viernes en Rabat \"Nawbat al-Maya\", tercer libro del investigador y músico Omar Mtiwi, que transcribe en notación musical, analiza y edita las nubas de la música andalusí marroquí (al-ala). El proyecto busca abarcar las once nubas con un mismo método. Según la Academia, este trabajo respalda la candidatura de esta música al patrimonio cultural inmaterial de la UNESCO."
+            }
+          }
+        },
+        {
+          "titre": "Steam : les créateurs de « Vampire Survivors » offrent « Vampire Party » jusqu'à dimanche",
+          "resume": "Le studio Poncle, à qui l'on doit « Vampire Survivors », a lancé par surprise vendredi « Vampire Party », un petit jeu de fête sur Steam où jusqu'à quatre joueurs se lancent des projectiles. Le jeu est gratuit jusqu'au dimanche 20 décembre à 11 h (heure de l'Est), puis coûtera 1,99 $US. Poncle le présente comme un petit cadeau de Noël pour ses fans.",
+          "statut": "une_source",
+          "categories": [
+            "jeux_video",
+            "tendances"
+          ],
+          "pays": [
+            "GB",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "The Verge",
+              "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
+            },
+            {
+              "nom": "TL;DR Daily News (synthèse)",
+              "url": "https://tldrdailynews.com/news/technology/gaming/poncle-releases-free-vampire-party-spinoff-ahead-of-christmas-6gk928b5k"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ستيم: مطورو «Vampire Survivors» يقدمون «Vampire Party» مجانا حتى يوم الأحد",
+              "resume": "أطلق استوديو Poncle، صاحب لعبة «Vampire Survivors»، بشكل مفاجئ يوم الجمعة لعبة «Vampire Party»، وهي لعبة جماعية صغيرة على منصة ستيم يتبادل فيها ما يصل إلى أربعة لاعبين رمي المقذوفات. واللعبة مجانية حتى يوم الأحد 20 دجنبر على الساعة 11 صباحا (بتوقيت الساحل الشرقي)، ثم سيبلغ سعرها 1,99 دولار أمريكي. ويقدمها Poncle كهدية صغيرة لمعجبيه بمناسبة عيد الميلاد."
+            },
+            "en": {
+              "titre": "Steam: the makers of \"Vampire Survivors\" give away \"Vampire Party\" until Sunday",
+              "resume": "Poncle, the studio behind \"Vampire Survivors\", surprise-launched \"Vampire Party\" on Friday, a small party game on Steam in which up to four players throw projectiles at each other. The game is free until Sunday, December 20 at 11 a.m. (Eastern time), and will then cost $1.99 US. Poncle presents it as a little Christmas gift for its fans."
+            },
+            "es": {
+              "titre": "Steam: los creadores de \"Vampire Survivors\" regalan \"Vampire Party\" hasta el domingo",
+              "resume": "El estudio Poncle, creador de \"Vampire Survivors\", lanzó por sorpresa el viernes \"Vampire Party\", un pequeño juego de fiesta en Steam en el que hasta cuatro jugadores se lanzan proyectiles. El juego es gratuito hasta el domingo 20 de diciembre a las 11:00 (hora del Este) y después costará 1,99 dólares estadounidenses. Poncle lo presenta como un pequeño regalo de Navidad para sus fans."
+            }
+          }
+        },
+        {
+          "titre": "NBA : les Raptors battent les Warriors 115-112 à Toronto",
+          "resume": "Les Raptors de Toronto ont battu les Warriors de Golden State 115-112 vendredi soir au Scotiabank Arena; ils montent à 11 victoires et 16 défaites, et les Warriors subissent un 3e revers de suite. À Washington, Kyshawn George a scellé la victoire des Wizards 108-105 contre les Knicks avec deux lancers francs à 2,2 secondes de la fin, puis un contre sur Jalen Brunson. Les Hornets ont battu le Thunder 121-109 grâce à un record d'équipe cette saison de 23 tirs de trois points.",
+          "statut": "une_source",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "CA",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "ESPN (Raptors-Warriors)",
+              "url": "https://www.espn.com/nba/recap?gameId=401910139"
+            },
+            {
+              "nom": "ESPN (Wizards-Knicks)",
+              "url": "https://www.espn.com/nba/recap?gameId=401910135"
+            },
+            {
+              "nom": "ESPN (Hornets-Thunder)",
+              "url": "https://www.espn.com/nba/recap?gameId=401910133"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الأمريكي لكرة السلة: رابتورز يهزم ووريرز 115-112 في تورونتو",
+              "resume": "فاز تورونتو رابتورز على غولدن ستيت ووريرز 115-112 مساء الجمعة على ملعب سكوتيابنك أرينا؛ ليرفع رصيده إلى 11 فوزا و16 هزيمة، فيما تلقى ووريرز هزيمته الثالثة على التوالي. وفي واشنطن، حسم كايشون جورج فوز ويزاردز 108-105 على نيكس برميتين حرتين قبل 2,2 ثانية من النهاية، ثم صد تسديدة جالين برانسون. وفاز هورنتس على ثاندر 121-109 بفضل رقم قياسي للفريق هذا الموسم بلغ 23 رمية ثلاثية."
+            },
+            "en": {
+              "titre": "NBA: Raptors beat Warriors 115-112 in Toronto",
+              "resume": "The Toronto Raptors beat the Golden State Warriors 115-112 on Friday night at Scotiabank Arena; they move to 11 wins and 16 losses, while the Warriors suffer a 3rd straight defeat. In Washington, Kyshawn George sealed the Wizards' 108-105 win over the Knicks with two free throws with 2.2 seconds left, then a block on Jalen Brunson. The Hornets beat the Thunder 121-109 thanks to a team season record of 23 three-pointers."
+            },
+            "es": {
+              "titre": "NBA: los Raptors vencen 115-112 a los Warriors en Toronto",
+              "resume": "Los Toronto Raptors vencieron 115-112 a los Golden State Warriors el viernes por la noche en el Scotiabank Arena; suben a 11 victorias y 16 derrotas, y los Warriors sufren su 3.ª derrota seguida. En Washington, Kyshawn George selló la victoria de los Wizards 108-105 ante los Knicks con dos tiros libres a 2,2 segundos del final y luego un tapón a Jalen Brunson. Los Hornets vencieron 121-109 al Thunder gracias a un récord del equipo esta temporada de 23 triples."
+            }
+          }
+        },
+        {
+          "titre": "Ski alpin : le super-G de Val Gardena annulé à cause de la météo",
+          "resume": "Le super-G masculin de la Coupe du monde prévu vendredi à Val Gardena, en Italie, a été annulé. Après de fortes chutes de neige, puis un redoux, la piste Saslong était trop fragile pour courir en sécurité, selon le jury. Aucune date de reprise n'a été annoncée; jeudi, la descente avait été gagnée par l'Italien Dominik Paris devant le Suisse Marco Odermatt.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "IT",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Ski-Nordique.net (Sports Infos)",
+              "url": "https://www.ski-nordique.net/?id=6758677"
+            },
+            {
+              "nom": "Ouest-France",
+              "url": "https://www.ouest-france.fr/sport/ski-alpin/direct-ski-alpin-suivez-le-super-g-de-val-gardena-en-live-d5f89cf8-aa52-4907-bec7-c872f4691c60"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "التزلج الألبي: إلغاء سباق السوبر جي في فال غاردينا بسبب الطقس",
+              "resume": "أُلغي سباق السوبر جي للرجال ضمن كأس العالم الذي كان مقررا يوم الجمعة في فال غاردينا بإيطاليا. فبعد تساقط كثيف للثلوج ثم ارتفاع في درجات الحرارة، أصبح مسار ساسلونغ هشا جدا لإجراء السباق بأمان، حسب لجنة التحكيم. ولم يُعلن عن أي موعد بديل؛ وكان الإيطالي دومينيك باريس قد فاز يوم الخميس بسباق الانحدار متقدما على السويسري ماركو أودرمات."
+            },
+            "en": {
+              "titre": "Alpine skiing: Val Gardena super-G cancelled because of the weather",
+              "resume": "The men's World Cup super-G scheduled for Friday in Val Gardena, Italy, was cancelled. After heavy snowfall followed by a thaw, the Saslong course was too fragile to race safely, according to the jury. No new date has been announced; on Thursday, the downhill was won by Italy's Dominik Paris ahead of Switzerland's Marco Odermatt."
+            },
+            "es": {
+              "titre": "Esquí alpino: cancelado el supergigante de Val Gardena por el tiempo",
+              "resume": "El supergigante masculino de la Copa del Mundo previsto el viernes en Val Gardena, Italia, fue cancelado. Tras fuertes nevadas y luego un deshielo, la pista Saslong estaba demasiado frágil para competir con seguridad, según el jurado. No se ha anunciado ninguna nueva fecha; el jueves, el descenso lo ganó el italiano Dominik Paris por delante del suizo Marco Odermatt."
+            }
+          }
+        },
+        {
+          "titre": "Rap : Jeezy sort l'album « Abominable », produit par Metro Boomin",
+          "resume": "Le rappeur américain Jeezy a lancé vendredi « Abominable », un album de 10 titres dont Metro Boomin est le producteur exécutif. Selon The Source, c'est Metro Boomin qui a pris contact avec Jeezy pour lancer cette collaboration, centrée sur l'indépendance et l'évolution personnelle.",
+          "statut": "une_source",
+          "categories": [
+            "musique"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "The Source",
+              "url": "https://thesource.com/2026/12/18/jeezy-metro-boomin-abominable-album/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الراب: جيزي يصدر ألبوم «Abominable» من إنتاج مترو بومين",
+              "resume": "أصدر مغني الراب الأمريكي جيزي يوم الجمعة ألبوم «Abominable» المكون من 10 أغان، والذي يتولى مترو بومين إنتاجه التنفيذي. وحسب موقع The Source، فإن مترو بومين هو من اتصل بجيزي لإطلاق هذا التعاون، الذي يتمحور حول الاستقلالية والتطور الشخصي."
+            },
+            "en": {
+              "titre": "Rap: Jeezy releases the album \"Abominable\", produced by Metro Boomin",
+              "resume": "American rapper Jeezy released \"Abominable\" on Friday, a 10-track album executive produced by Metro Boomin. According to The Source, it was Metro Boomin who reached out to Jeezy to start this collaboration, centered on independence and personal growth."
+            },
+            "es": {
+              "titre": "Rap: Jeezy lanza el álbum \"Abominable\", producido por Metro Boomin",
+              "resume": "El rapero estadounidense Jeezy lanzó el viernes \"Abominable\", un álbum de 10 canciones cuyo productor ejecutivo es Metro Boomin. Según The Source, fue Metro Boomin quien contactó a Jeezy para iniciar esta colaboración, centrada en la independencia y la evolución personal."
+            }
+          }
+        },
+        {
+          "titre": "Patrimoine : 4,43 millions de dirhams pour finir la restauration du ksar Maâdid",
+          "resume": "Un nouvel appel d'offres de 4 434 480 dirhams vise à terminer la restauration du ksar Maâdid, près d'Erfoud, dans la province d'Errachidia, rapporte Le360. Les travaux, prévus sur douze mois, utiliseront des techniques traditionnelles : pierre, pisé et briques de terre. Cinq entreprises ont soumissionné lors de l'ouverture des plis, le 15 décembre, et l'attribution finale n'est pas encore confirmée.",
+          "statut": "une_source",
+          "categories": [
+            "creation"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Le360",
+              "url": "https://fr.le360.ma/culture/errachidia-un-nouveau-marche-pour-la-restauration-du-ksar-maadid_35GNXF2RWRHBBHISKGXHNR7YP4/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "التراث: 4,43 مليون درهم لاستكمال ترميم قصر معاضيد",
+              "resume": "تهدف صفقة عمومية جديدة بقيمة 4.434.480 درهما إلى استكمال ترميم قصر معاضيد، قرب أرفود بإقليم الرشيدية، حسبما أفاد موقع Le360. وستعتمد الأشغال، المقررة على مدى اثني عشر شهرا، على تقنيات تقليدية: الحجر والطابية والطوب الطيني. وقد تقدمت خمس شركات بعروضها عند فتح الأظرفة يوم 15 دجنبر، ولم يتأكد بعد الإسناد النهائي للصفقة."
+            },
+            "en": {
+              "titre": "Heritage: 4.43 million dirhams to finish restoring the Maadid ksar",
+              "resume": "A new tender worth 4,434,480 dirhams aims to finish restoring the Maadid ksar, near Erfoud, in Errachidia province, Le360 reports. The work, planned over twelve months, will use traditional techniques: stone, rammed earth and earth bricks. Five companies submitted bids when the envelopes were opened on December 15, and the final award has not yet been confirmed."
+            },
+            "es": {
+              "titre": "Patrimonio: 4,43 millones de dírhams para terminar la restauración del ksar Maadid",
+              "resume": "Una nueva licitación de 4.434.480 dírhams busca terminar la restauración del ksar Maadid, cerca de Erfoud, en la provincia de Errachidia, informa Le360. Las obras, previstas durante doce meses, usarán técnicas tradicionales: piedra, tapial y ladrillos de tierra. Cinco empresas presentaron ofertas en la apertura de plicas, el 15 de diciembre, y la adjudicación final aún no está confirmada."
+            }
+          }
+        },
+        {
+          "titre": "Près de Casablanca, le sculpteur Sahbi Chettioui brûle ses œuvres pour protester contre son expulsion",
+          "resume": "Le sculpteur Sahbi Chettioui, d'origine tunisienne et installé au Maroc, a brûlé cette semaine des sculptures et ses outils pour protester contre son expulsion de son atelier de 750 m² à Tit Mellil, près de Casablanca, rapporte Hespress vendredi. Une cour d'appel a annulé son bail après la vente du local à un tiers, et le dossier est maintenant devant la Cour de cassation. Ses œuvres ornent notamment l'aéroport Mohammed V et le monument de Sahrij Souani, à Meknès.",
+          "statut": "une_source",
+          "categories": [
+            "creation"
+          ],
+          "pays": [
+            "MA",
+            "TN"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://www.hespress.com/%d9%86%d8%ad%d8%a7%d8%aa-%d9%8a%d8%ad%d8%b1%d9%82-%d8%a3%d8%b9%d9%85%d8%a7%d9%84%d9%87-%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a5%d9%81%d8%b1%d8%a7%d8%ba-1857787.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "قرب الدار البيضاء: النحات الصحبي شتيوي يحرق أعماله احتجاجا على إفراغه",
+              "resume": "أحرق النحات الصحبي شتيوي، التونسي الأصل والمقيم في المغرب، هذا الأسبوع منحوتات وأدواته احتجاجا على إفراغه من ورشته البالغة مساحتها 750 مترا مربعا في تيط مليل قرب الدار البيضاء، حسبما أفادت هسبريس يوم الجمعة. وكانت محكمة الاستئناف قد ألغت عقد كرائه بعد بيع المحل لطرف ثالث، والملف الآن أمام محكمة النقض. وتزين أعماله على الخصوص مطار محمد الخامس ومعلمة صهريج السواني بمكناس."
+            },
+            "en": {
+              "titre": "Near Casablanca, sculptor Sahbi Chettioui burns his works to protest his eviction",
+              "resume": "Sculptor Sahbi Chettioui, of Tunisian origin and based in Morocco, burned sculptures and his tools this week to protest his eviction from his 750 m2 studio in Tit Mellil, near Casablanca, Hespress reported Friday. An appeals court voided his lease after the premises were sold to a third party, and the case is now before the Court of Cassation. His works adorn Mohammed V Airport and the Sahrij Souani monument in Meknes, among other places."
+            },
+            "es": {
+              "titre": "Cerca de Casablanca, el escultor Sahbi Chettioui quema sus obras en protesta por su desalojo",
+              "resume": "El escultor Sahbi Chettioui, de origen tunecino y afincado en Marruecos, quemó esta semana esculturas y sus herramientas en protesta por su desalojo de su taller de 750 m2 en Tit Mellil, cerca de Casablanca, informó Hespress el viernes. Un tribunal de apelación anuló su contrato de alquiler tras la venta del local a un tercero, y el caso está ahora ante el Tribunal de Casación. Sus obras adornan, entre otros lugares, el aeropuerto Mohammed V y el monumento de Sahrij Souani, en Mequinez."
+            }
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "intro": "Le Congrès américain renverse le veto de Trump sur les dossiers Epstein, la BCE relève ses taux et Wall Street s'envole. Au Maroc : 47 mesures urgentes pour la santé et pénurie de moutons avant l'Aïd. Aussi : pétroliers attaqués dans le Golfe, Transat en difficulté, record d'avant-premières pour « Avengers: Doomsday » et football.",
       "traductions": {
