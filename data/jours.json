@@ -1,6 +1,2292 @@
 {
   "jours": [
     {
+      "date": "2026-12-20",
+      "intro": "Les Houthis menacent tous les ports saoudiens de la mer Rouge et l'Ukraine subit une nouvelle vague de 311 drones. Au Maroc : semaine en baisse à la Bourse de Casablanca, barrages remplis à près de 65 % et trois clubs gagnants en Coupes africaines. Aussi : jour d'ouverture record pour « Avengers: Doomsday », fin des interceptions routières sans motif au Québec et victoire de Liverpool contre Tottenham.",
+      "traductions": {
+        "ar": {
+          "intro": "الحوثيون يهددون جميع الموانئ السعودية على البحر الأحمر، وأوكرانيا تتعرض لموجة جديدة من 311 طائرة مسيرة. في المغرب: أسبوع متراجع في بورصة الدار البيضاء، وسدود ممتلئة بنحو 65 %، وثلاثة أندية فائزة في الكؤوس الإفريقية. وأيضا: يوم افتتاح قياسي لفيلم «أفنجرز: دومزداي»، ونهاية توقيف السيارات دون سبب في كيبيك، وفوز ليفربول على توتنهام."
+        },
+        "en": {
+          "intro": "The Houthis threaten all Saudi Red Sea ports and Ukraine faces a new wave of 311 drones. In Morocco: a down week on the Casablanca Stock Exchange, dams nearly 65% full and three winning clubs in the African cups. Also: a record opening day for \"Avengers: Doomsday\", the end of random traffic stops in Quebec and Liverpool's win over Tottenham."
+        },
+        "es": {
+          "intro": "Los hutíes amenazan todos los puertos saudíes del mar Rojo y Ucrania sufre una nueva ola de 311 drones. En Marruecos: semana a la baja en la Bolsa de Casablanca, embalses casi al 65 % y tres clubes ganadores en las copas africanas. Además: día de estreno récord para «Avengers: Doomsday», fin de los controles de tráfico sin motivo en Quebec y victoria del Liverpool ante el Tottenham."
+        }
+      },
+      "items": [
+        {
+          "titre": "Yémen : les Houthis déclarent tous les ports saoudiens de la mer Rouge « cibles »",
+          "resume": "Samedi, les Houthis ont désigné Djeddah et les autres ports saoudiens de la mer Rouge comme cibles et appelé les travailleurs et les armateurs à partir. Ils ripostent à une opération de la coalition dirigée par Riyad contre le port de Ras Isa et disent avoir frappé trois centrales électriques dans la région de Jazan, ce que l'Arabie saoudite n'a pas confirmé.",
+          "statut": "confirme",
+          "categories": [
+            "guerres",
+            "politique"
+          ],
+          "pays": [
+            "YE",
+            "SA",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+            },
+            {
+              "nom": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/"
+            },
+            {
+              "nom": "Reuters (US News)",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "اليمن: الحوثيون يعلنون جميع الموانئ السعودية على البحر الأحمر «أهدافا»",
+              "resume": "أعلن الحوثيون يوم السبت أن جدة وباقي الموانئ السعودية على البحر الأحمر أهداف، ودعوا العمال وأصحاب السفن إلى المغادرة. ويأتي ذلك ردا على عملية للتحالف بقيادة الرياض ضد ميناء رأس عيسى، ويقولون إنهم قصفوا ثلاث محطات كهرباء في منطقة جازان، وهو ما لم تؤكده السعودية."
+            },
+            "en": {
+              "titre": "Yemen: Houthis declare all Saudi Red Sea ports \"targets\"",
+              "resume": "On Saturday, the Houthis named Jeddah and the other Saudi Red Sea ports as targets and urged workers and shipowners to leave. They are responding to an operation by the Riyadh-led coalition against the port of Ras Isa and say they hit three power stations in the Jazan region, which Saudi Arabia has not confirmed."
+            },
+            "es": {
+              "titre": "Yemen: los hutíes declaran «objetivos» todos los puertos saudíes del mar Rojo",
+              "resume": "El sábado, los hutíes señalaron Yeda y los demás puertos saudíes del mar Rojo como objetivos y pidieron a trabajadores y armadores que se fueran. Responden a una operación de la coalición liderada por Riad contra el puerto de Ras Isa y dicen haber atacado tres centrales eléctricas en la región de Jazán, algo que Arabia Saudí no ha confirmado."
+            }
+          }
+        },
+        {
+          "titre": "« Avengers: Doomsday » signe le meilleur jour d'ouverture de l'histoire",
+          "resume": "Le film de Marvel a récolté 180 M$ US vendredi en Amérique du Nord, dont 75 M$ en avant-premières, un record devant les 169,8 M$ de « Spider-Man: Brand New Day ». Les projections de samedi annoncent de 370 à 388 M$ US sur le week-end, ce qui serait le plus gros démarrage de tous les temps, et environ 533 M$ US dans le monde dès vendredi.",
+          "statut": "confirme",
+          "categories": [
+            "films"
+          ],
+          "pays": [
+            "US",
+            "CA",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "The Numbers",
+              "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+            },
+            {
+              "nom": "Boxoffice Pro",
+              "url": "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/"
+            },
+            {
+              "nom": "Deadline (Yahoo)",
+              "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-conquers-time-preview-044824576.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "«أفنجرز: دومزداي» يحقق أفضل يوم افتتاح في التاريخ",
+              "resume": "حقق فيلم مارفل 180 مليون دولار يوم الجمعة في أمريكا الشمالية، منها 75 مليونا من العروض المسبقة، وهو رقم قياسي يتجاوز 169,8 مليون دولار لفيلم «سبايدرمان: براند نيو داي». وتتوقع تقديرات السبت ما بين 370 و388 مليون دولار خلال عطلة نهاية الأسبوع، وهو ما سيكون أكبر افتتاح على الإطلاق، ونحو 533 مليون دولار عالميا منذ الجمعة."
+            },
+            "en": {
+              "titre": "\"Avengers: Doomsday\" scores the best opening day in history",
+              "resume": "The Marvel film earned US$180M on Friday in North America, including $75M from previews, a record ahead of the $169.8M of \"Spider-Man: Brand New Day\". Saturday projections point to US$370M to $388M for the weekend, which would be the biggest opening of all time, and about US$533M worldwide as of Friday."
+            },
+            "es": {
+              "titre": "«Avengers: Doomsday» logra el mejor día de estreno de la historia",
+              "resume": "La película de Marvel recaudó 180 M$ el viernes en Norteamérica, incluidos 75 M$ de preestrenos, un récord por delante de los 169,8 M$ de «Spider-Man: Brand New Day». Las proyecciones del sábado anuncian entre 370 y 388 M$ en el fin de semana, lo que sería el mayor estreno de todos los tiempos, y unos 533 M$ en el mundo desde el viernes."
+            }
+          }
+        },
+        {
+          "titre": "Ukraine : 311 drones russes dans la nuit, trois morts à Zaporijjia",
+          "resume": "Dans la nuit de samedi à dimanche, la Russie a lancé 311 drones sur l'Ukraine, dont 230 ont été neutralisés selon un bilan provisoire. Samedi, des frappes sur Zaporijjia ont fait 3 morts et 20 blessés, et 12 personnes, dont 5 enfants, ont été blessées à Kharkiv, à quelques jours des trêves de 48 heures annoncées pour les fêtes.",
+          "statut": "confirme",
+          "categories": [
+            "guerres"
+          ],
+          "pays": [
+            "UA",
+            "RU"
+          ],
+          "sources": [
+            {
+              "nom": "Kyiv Independent",
+              "url": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/"
+            },
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia"
+            },
+            {
+              "nom": "LB.ua",
+              "url": "https://en.lb.ua/news/2026/12/20/55402_russia_attacks_ukraine_311.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "أوكرانيا: 311 مسيرة روسية خلال الليل وثلاثة قتلى في زابوريجيا",
+              "resume": "أطلقت روسيا ليلة السبت إلى الأحد 311 طائرة مسيرة على أوكرانيا، تم تحييد 230 منها وفق حصيلة أولية. ويوم السبت، أسفرت ضربات على زابوريجيا عن 3 قتلى و20 جريحا، كما أصيب 12 شخصا بينهم 5 أطفال في خاركيف، قبل أيام من هدنات الـ48 ساعة المعلنة للأعياد."
+            },
+            "en": {
+              "titre": "Ukraine: 311 Russian drones overnight, three dead in Zaporizhzhia",
+              "resume": "Overnight from Saturday to Sunday, Russia launched 311 drones at Ukraine, 230 of which were neutralized according to a preliminary count. On Saturday, strikes on Zaporizhzhia killed 3 people and injured 20, and 12 people, including 5 children, were injured in Kharkiv, days before the 48-hour holiday truces that have been announced."
+            },
+            "es": {
+              "titre": "Ucrania: 311 drones rusos durante la noche, tres muertos en Zaporiyia",
+              "resume": "En la noche del sábado al domingo, Rusia lanzó 311 drones contra Ucrania, de los cuales 230 fueron neutralizados según un balance provisional. El sábado, ataques contra Zaporiyia dejaron 3 muertos y 20 heridos, y 12 personas, entre ellas 5 niños, resultaron heridas en Járkov, a pocos días de las treguas de 48 horas anunciadas para las fiestas."
+            }
+          }
+        },
+        {
+          "titre": "Israël : la plus grosse manifestation contre le gouvernement Eisenkot dégénère",
+          "resume": "Samedi à Tel-Aviv, des milliers de partisans de Benyamin Netanyahou ont manifesté contre le gouvernement de Gadi Eisenkot, en place depuis ce mois-ci. La police a utilisé des canons à eau et des grenades assourdissantes pour dégager une autoroute; le nombre de blessés varie selon les médias, et Netanyahou appelle à revenir samedi prochain.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "IL"
+          ],
+          "sources": [
+            {
+              "nom": "AP (PBS)",
+              "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
+            },
+            {
+              "nom": "Times of Israel",
+              "url": "https://www.timesofisrael.com/liveblog-december-19-2026/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "إسرائيل: أكبر مظاهرة ضد حكومة آيزنكوت تتحول إلى مواجهات",
+              "resume": "تظاهر يوم السبت في تل أبيب آلاف من أنصار بنيامين نتنياهو ضد حكومة غادي آيزنكوت، القائمة منذ هذا الشهر. واستخدمت الشرطة مدافع المياه والقنابل الصوتية لإخلاء طريق سريع، ويختلف عدد الجرحى حسب وسائل الإعلام، فيما يدعو نتنياهو إلى العودة السبت المقبل."
+            },
+            "en": {
+              "titre": "Israel: biggest protest yet against the Eisenkot government turns violent",
+              "resume": "On Saturday in Tel Aviv, thousands of Benjamin Netanyahu supporters protested against the government of Gadi Eisenkot, in office since this month. Police used water cannons and stun grenades to clear a highway; the number of injured varies by outlet, and Netanyahu is calling for people to return next Saturday."
+            },
+            "es": {
+              "titre": "Israel: la mayor protesta contra el gobierno de Eisenkot degenera",
+              "resume": "El sábado en Tel Aviv, miles de partidarios de Benjamín Netanyahu se manifestaron contra el gobierno de Gadi Eisenkot, en funciones desde este mes. La policía usó cañones de agua y granadas aturdidoras para despejar una autopista; el número de heridos varía según los medios, y Netanyahu llama a volver el próximo sábado."
+            }
+          }
+        },
+        {
+          "titre": "Québec : la Cour suprême met fin aux interceptions routières sans motif",
+          "resume": "Dans l'arrêt Luamba rendu vendredi, la Cour suprême a déclaré inopérant, avec effet immédiat, l'article du Code de la sécurité routière qui permettait aux policiers d'arrêter un automobiliste sans raison. Elle juge que ce pouvoir viole la Charte et favorise le profilage racial; les policiers pourront encore intercepter avec un motif ou dans un barrage organisé.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Cour suprême du Canada",
+              "url": "https://www.scc-csc.ca/judgments-jugements/cb/2026/41605/"
+            },
+            {
+              "nom": "La Presse",
+              "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-18/les-controles-routiers-aleatoires-favorisent-le-profilage-racial-confirme-la-cour-supreme.php"
+            },
+            {
+              "nom": "Radio-Canada",
+              "url": "https://ici.radio-canada.ca/article/info/2308275/cour-supreme-interpellations-aleatoires-droit"
+            },
+            {
+              "nom": "CBC",
+              "url": "https://cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كيبيك: المحكمة العليا تنهي توقيف السيارات دون سبب",
+              "resume": "في قرار «لوامبا» الصادر يوم الجمعة، أعلنت المحكمة العليا بطلان المادة من قانون السلامة الطرقية التي كانت تسمح للشرطة بإيقاف سائق دون سبب، بأثر فوري. واعتبرت أن هذه الصلاحية تنتهك الميثاق وتشجع التنميط العرقي، وسيظل بإمكان الشرطة الإيقاف بوجود سبب أو في حاجز منظم."
+            },
+            "en": {
+              "titre": "Quebec: Supreme Court ends random traffic stops",
+              "resume": "In the Luamba ruling issued Friday, the Supreme Court declared inoperative, with immediate effect, the Highway Safety Code section that allowed police to stop a driver for no reason. It found that this power violates the Charter and fosters racial profiling; police can still stop drivers with a reason or at an organized checkpoint."
+            },
+            "es": {
+              "titre": "Quebec: la Corte Suprema pone fin a los controles de tráfico sin motivo",
+              "resume": "En la sentencia Luamba dictada el viernes, la Corte Suprema declaró inaplicable, con efecto inmediato, el artículo del Código de Seguridad Vial que permitía a la policía detener a un conductor sin motivo. Considera que ese poder viola la Carta y favorece el perfilamiento racial; la policía aún podrá detener con un motivo o en un control organizado."
+            }
+          }
+        },
+        {
+          "titre": "Premier League : Gakpo offre la victoire à Liverpool contre Tottenham (2-1)",
+          "resume": "Samedi à Anfield, Cody Gakpo a marqué deux fois, dont le but gagnant de la tête à la 83e minute, et Liverpool a battu Tottenham 2-1 malgré l'égalisation de James Maddison. Les Reds montent au 3e rang, à cinq points du meneur Arsenal, qui reçoit Manchester United ce dimanche.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "GB"
+          ],
+          "sources": [
+            {
+              "nom": "Sky Sports",
+              "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
+            },
+            {
+              "nom": "Liverpool FC",
+              "url": "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-tottenham-hotspur-english-premier-league-20261219?tab=post-match"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الإنجليزي: غاكبو يمنح ليفربول الفوز على توتنهام (2-1)",
+              "resume": "سجل كودي غاكبو هدفين يوم السبت في أنفيلد، منهما هدف الفوز بضربة رأس في الدقيقة 83، وفاز ليفربول على توتنهام 2-1 رغم هدف التعادل لجيمس ماديسون. وارتقى الريدز إلى المركز الثالث، على بعد خمس نقاط من المتصدر أرسنال الذي يستقبل مانشستر يونايتد هذا الأحد."
+            },
+            "en": {
+              "titre": "Premier League: Gakpo gives Liverpool win over Tottenham (2-1)",
+              "resume": "On Saturday at Anfield, Cody Gakpo scored twice, including the winning header in the 83rd minute, and Liverpool beat Tottenham 2-1 despite James Maddison's equalizer. The Reds move up to 3rd, five points behind leaders Arsenal, who host Manchester United this Sunday."
+            },
+            "es": {
+              "titre": "Premier League: Gakpo da a Liverpool la victoria ante el Tottenham (2-1)",
+              "resume": "El sábado en Anfield, Cody Gakpo marcó dos goles, incluido el de la victoria de cabeza en el minuto 83, y el Liverpool venció 2-1 al Tottenham pese al empate de James Maddison. Los Reds suben al 3.er puesto, a cinco puntos del líder Arsenal, que recibe este domingo al Manchester United."
+            }
+          }
+        },
+        {
+          "titre": "Liga : le Barça bat la Real Sociedad 3-0 et finit 2026 en tête",
+          "resume": "Raphinha a marqué deux fois dans les cinq premières minutes et João Cancelo a ajouté le troisième but, malgré l'expulsion de Gerard Martín à la 38e minute. Le FC Barcelone termine l'année premier, huit points devant le Real Madrid, avec 12 victoires de suite toutes compétitions confondues.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "ES"
+          ],
+          "sources": [
+            {
+              "nom": "beIN Sports",
+              "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/all-goals-barcelona-vs-real-sociedad-laliga-2026-12-19"
+            },
+            {
+              "nom": "ESPN",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401882762"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الليغا: برشلونة يهزم ريال سوسيداد 3-0 وينهي 2026 في الصدارة",
+              "resume": "سجل رافينيا هدفين في الدقائق الخمس الأولى وأضاف جواو كانسيلو الهدف الثالث، رغم طرد جيرارد مارتين في الدقيقة 38. وينهي برشلونة العام في المركز الأول بفارق ثماني نقاط عن ريال مدريد، مع 12 انتصارا متتاليا في جميع المسابقات."
+            },
+            "en": {
+              "titre": "LaLiga: Barça beat Real Sociedad 3-0 and finish 2026 on top",
+              "resume": "Raphinha scored twice in the first five minutes and João Cancelo added the third goal, despite Gerard Martín's sending-off in the 38th minute. FC Barcelona end the year in first place, eight points ahead of Real Madrid, with 12 straight wins in all competitions."
+            },
+            "es": {
+              "titre": "LaLiga: el Barça vence 3-0 a la Real Sociedad y acaba 2026 líder",
+              "resume": "Raphinha marcó dos goles en los primeros cinco minutos y João Cancelo añadió el tercero, pese a la expulsión de Gerard Martín en el minuto 38. El FC Barcelona termina el año primero, ocho puntos por delante del Real Madrid, con 12 victorias seguidas en todas las competiciones."
+            }
+          }
+        },
+        {
+          "titre": "Coupes africaines : Berkane, le MAS et l'AS FAR gagnent samedi",
+          "resume": "En Ligue des champions de la CAF, la RS Berkane a battu Simba 1-0 sur un penalty d'Oussama Lemlioui et prend la tête de son groupe, et le Maghreb de Fès a écrasé Horoya 4-0 à Meknès. En Coupe de la CAF, l'AS FAR a battu Azam 1-0 à Rabat grâce à Khalid Ait Ouarkhane à la 90e+2 et monte au 2e rang.",
+          "statut": "une_source",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "MA",
+            "TZ",
+            "GN"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress (Berkane)",
+              "url": "https://fr.hespress.com/501204-ldc-de-la-caf-la-rsb-bat-simba-et-prend-les-commandes-de-son-groupe.html"
+            },
+            {
+              "nom": "Hespress (MAS)",
+              "url": "https://fr.hespress.com/501206-ldc-de-la-caf-le-mas-domine-le-horoya-et-se-relance.html"
+            },
+            {
+              "nom": "Hespress (AS FAR)",
+              "url": "https://fr.hespress.com/501205-coupe-de-la-caf-las-far-bat-azam-au-bout-du-fil.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الكؤوس الإفريقية: بركان والمغرب الفاسي والجيش الملكي يفوزون يوم السبت",
+              "resume": "في دوري أبطال إفريقيا، فازت نهضة بركان على سيمبا 1-0 بضربة جزاء لأسامة لمليوي وتصدرت مجموعتها، وسحق المغرب الفاسي فريق حوريا 4-0 في مكناس. وفي كأس الكونفدرالية، فاز الجيش الملكي على عزام 1-0 في الرباط بهدف خالد آيت ورخان في الدقيقة 90+2 وارتقى إلى المركز الثاني."
+            },
+            "en": {
+              "titre": "African cups: Berkane, MAS and AS FAR win on Saturday",
+              "resume": "In the CAF Champions League, RS Berkane beat Simba 1-0 on an Oussama Lemlioui penalty and take the lead of their group, and Maghreb de Fès crushed Horoya 4-0 in Meknes. In the CAF Confederation Cup, AS FAR beat Azam 1-0 in Rabat thanks to Khalid Ait Ouarkhane in the 90th+2 minute and move up to 2nd."
+            },
+            "es": {
+              "titre": "Copas africanas: el Berkane, el MAS y el AS FAR ganan el sábado",
+              "resume": "En la Liga de Campeones de la CAF, el RS Berkane venció 1-0 al Simba con un penalti de Oussama Lemlioui y lidera su grupo, y el Maghreb de Fez arrolló 4-0 al Horoya en Mequinez. En la Copa Confederación, el AS FAR venció 1-0 al Azam en Rabat gracias a Khalid Ait Ouarkhane en el minuto 90+2 y sube al 2.º puesto."
+            }
+          }
+        },
+        {
+          "titre": "Bangladesh : au moins 7 morts dans des heurts entre partisans de Sheikh Hasina et forces de l'ordre",
+          "resume": "Samedi, des partisans de la Ligue Awami, interdite, ont bloqué des routes dans le centre du pays et la police et les gardes-frontières ont ouvert le feu. Le bilan est d'au moins 7 morts à Gopalganj et Madaripur et 61 blessés, alors que Sheikh Hasina, en exil en Inde, dit vouloir rentrer d'ici le 31 décembre.",
+          "statut": "confirme",
+          "categories": [
+            "politique",
+            "incidents"
+          ],
+          "pays": [
+            "BD",
+            "IN"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera, Reuters et AP (Yahoo)",
+              "url": "https://www.yahoo.com/news/world/articles/seven-killed-hasina-supporters-clash-234630550.html"
+            },
+            {
+              "nom": "AP (US News)",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-19/5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina"
+            },
+            {
+              "nom": "The Wire",
+              "url": "https://m.thewire.in/article/south-asia/scores-hurt-seven-killed-bangladesh-security-forces-hasina-supporters"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بنغلاديش: 7 قتلى على الأقل في اشتباكات بين أنصار الشيخة حسينة وقوات الأمن",
+              "resume": "أغلق أنصار رابطة عوامي المحظورة يوم السبت طرقا في وسط البلاد، وفتحت الشرطة وحرس الحدود النار. وبلغت الحصيلة 7 قتلى على الأقل في غوبالغانج ومداريبور و61 جريحا، فيما تقول الشيخة حسينة، المقيمة في المنفى بالهند، إنها تريد العودة قبل 31 ديسمبر."
+            },
+            "en": {
+              "titre": "Bangladesh: at least 7 dead in clashes between Sheikh Hasina supporters and security forces",
+              "resume": "On Saturday, supporters of the banned Awami League blocked roads in the center of the country and police and border guards opened fire. The toll is at least 7 dead in Gopalganj and Madaripur and 61 injured, while Sheikh Hasina, in exile in India, says she wants to return by December 31."
+            },
+            "es": {
+              "titre": "Bangladés: al menos 7 muertos en choques entre partidarios de Sheikh Hasina y fuerzas de seguridad",
+              "resume": "El sábado, partidarios de la Liga Awami, prohibida, bloquearon carreteras en el centro del país y la policía y los guardias fronterizos abrieron fuego. El balance es de al menos 7 muertos en Gopalganj y Madaripur y 61 heridos, mientras Sheikh Hasina, exiliada en India, dice que quiere volver antes del 31 de diciembre."
+            }
+          }
+        },
+        {
+          "titre": "Meurtre du PDG d'UnitedHealthcare : Luigi Mangione condamné à plus de 35 ans de prison",
+          "resume": "Un juge fédéral a condamné Luigi Mangione à plus de 35 ans de prison pour le meurtre de Brian Thompson, PDG d'UnitedHealthcare, abattu à New York en décembre 2024. La peine a été prononcée le 18 décembre à New York.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "AP (OPB)",
+              "url": "https://www.opb.org/article/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcare-s-brian-thompson/"
+            },
+            {
+              "nom": "Axios",
+              "url": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing"
+            },
+            {
+              "nom": "CTV News",
+              "url": "https://www.ctvnews.ca/world/article/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcares-brian-thompson/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "مقتل الرئيس التنفيذي لـ«يونايتد هيلثكير»: الحكم على لويجي مانجوني بأكثر من 35 عاما سجنا",
+              "resume": "حكم قاض فيدرالي على لويجي مانجوني بالسجن أكثر من 35 عاما بتهمة قتل براين تومسون، الرئيس التنفيذي لشركة يونايتد هيلثكير، الذي قتل بالرصاص في نيويورك في ديسمبر 2024. وصدر الحكم يوم 18 ديسمبر في نيويورك."
+            },
+            "en": {
+              "titre": "UnitedHealthcare CEO killing: Luigi Mangione sentenced to more than 35 years in prison",
+              "resume": "A federal judge sentenced Luigi Mangione to more than 35 years in prison for the murder of Brian Thompson, CEO of UnitedHealthcare, shot dead in New York in December 2024. The sentence was handed down on December 18 in New York."
+            },
+            "es": {
+              "titre": "Asesinato del director de UnitedHealthcare: Luigi Mangione condenado a más de 35 años de prisión",
+              "resume": "Un juez federal condenó a Luigi Mangione a más de 35 años de prisión por el asesinato de Brian Thompson, director de UnitedHealthcare, abatido a tiros en Nueva York en diciembre de 2024. La pena se dictó el 18 de diciembre en Nueva York."
+            }
+          }
+        },
+        {
+          "titre": "France : 73 000 manifestants contre la vie chère et 662 interpellations",
+          "resume": "La mobilisation du 19 décembre contre la vie chère a réuni 73 000 personnes selon le ministère de l'Intérieur, dont 5 500 à Paris, et plus de 100 000 selon l'Union étudiante. Le ministre Laurent Nuñez a annoncé 662 interpellations, avec des violences à Rennes, Rouen, Nantes et Marseille, mais la mobilisation est en net recul par rapport à l'automne.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "FR"
+          ],
+          "sources": [
+            {
+              "nom": "Ouest-France",
+              "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-un-total-de-662-interpellations-en-france-annonce-laurent-nunez-90c87ac9-c15e-43d5-9335-ebc98875a123"
+            },
+            {
+              "nom": "franceinfo",
+              "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html"
+            },
+            {
+              "nom": "AFP (Hespress)",
+              "url": "https://fr.hespress.com/501220-france-mobilisation-sociale-73-000-manifestants-662-interpellations.html"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "Global News : la police française tire des gaz lacrymogènes sur des manifestants",
+              "url": "https://globalnews.ca/video/12199700/french-police-fire-tear-gas-at-protesters-amid-cost-of-living-demonstrations/"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "فرنسا: 73 ألف متظاهر ضد غلاء المعيشة و662 توقيفا",
+              "resume": "جمعت تعبئة 19 ديسمبر ضد غلاء المعيشة 73 ألف شخص حسب وزارة الداخلية، منهم 5500 في باريس، وأكثر من 100 ألف حسب الاتحاد الطلابي. وأعلن الوزير لوران نونيز عن 662 توقيفا، مع أعمال عنف في رين وروان ونانت ومرسيليا، لكن التعبئة تراجعت بوضوح مقارنة بالخريف."
+            },
+            "en": {
+              "titre": "France: 73,000 protest the cost of living, 662 arrests",
+              "resume": "The December 19 mobilization against the cost of living drew 73,000 people according to the Interior Ministry, including 5,500 in Paris, and more than 100,000 according to the Union étudiante. Minister Laurent Nuñez announced 662 arrests, with violence in Rennes, Rouen, Nantes and Marseille, but turnout was clearly down from the fall."
+            },
+            "es": {
+              "titre": "Francia: 73.000 manifestantes contra la carestía y 662 detenciones",
+              "resume": "La movilización del 19 de diciembre contra la carestía reunió a 73.000 personas según el Ministerio del Interior, 5.500 de ellas en París, y a más de 100.000 según la Union étudiante. El ministro Laurent Nuñez anunció 662 detenciones, con violencia en Rennes, Ruan, Nantes y Marsella, pero la movilización retrocede claramente respecto al otoño."
+            }
+          }
+        },
+        {
+          "titre": "Serbie : Washington soupçonne le renseignement militaire russe d'être derrière l'explosion d'une usine",
+          "resume": "Selon le New York Times, qui cite des responsables américains et alliés anonymes, le renseignement américain attribue au GRU russe les explosions du 12 décembre à l'usine d'explosifs Prva Iskra, près de Belgrade. Moscou dénonce des spéculations et Belgrade n'a désigné aucune cause officielle.",
+          "statut": "confirme",
+          "categories": [
+            "politique",
+            "guerres"
+          ],
+          "pays": [
+            "RS",
+            "RU",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "AFP (Arab News)",
+              "url": "https://www.arabnews.com/world/us-believes-russia-was-behind-serbia-explosives-factory-blast-ny-times-3017112"
+            },
+            {
+              "nom": "Kyiv Independent",
+              "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "صربيا: واشنطن تشتبه في وقوف الاستخبارات العسكرية الروسية وراء انفجار مصنع",
+              "resume": "وفقا لصحيفة نيويورك تايمز، التي تستند إلى مسؤولين أمريكيين وحلفاء لم تكشف أسماءهم، تنسب الاستخبارات الأمريكية إلى جهاز «جي آر يو» الروسي انفجارات 12 ديسمبر في مصنع المتفجرات «برفا إيسكرا» قرب بلغراد. وتندد موسكو بما تعتبره تكهنات، فيما لم تحدد بلغراد أي سبب رسمي."
+            },
+            "en": {
+              "titre": "Serbia: Washington suspects Russian military intelligence behind factory blast",
+              "resume": "According to the New York Times, citing anonymous US and allied officials, US intelligence attributes the December 12 explosions at the Prva Iskra explosives plant near Belgrade to Russia's GRU. Moscow denounces speculation and Belgrade has named no official cause."
+            },
+            "es": {
+              "titre": "Serbia: Washington sospecha que la inteligencia militar rusa está detrás de la explosión de una fábrica",
+              "resume": "Según el New York Times, que cita a responsables estadounidenses y aliados anónimos, la inteligencia estadounidense atribuye al GRU ruso las explosiones del 12 de diciembre en la fábrica de explosivos Prva Iskra, cerca de Belgrado. Moscú denuncia especulaciones y Belgrado no ha señalado ninguna causa oficial."
+            }
+          }
+        },
+        {
+          "titre": "Inde : le bilan de la mine de Chinakuri atteint 50 morts",
+          "resume": "Les secouristes ont retrouvé huit autres corps sous l'eau dans la mine de charbon de Chinakuri, au Bengale-Occidental, où une explosion s'est produite le 13 décembre. Le bilan passe à 50 morts, huit mineurs sont toujours disparus et la police a identifié 10 accusés, dont 6 sont détenus.",
+          "statut": "confirme",
+          "categories": [
+            "incidents"
+          ],
+          "pays": [
+            "IN"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo)",
+              "url": "https://www.yahoo.com/news/world/articles/india-coal-mine-death-toll-130545480.html"
+            },
+            {
+              "nom": "Open Magazine",
+              "url": "https://openthemagazine.com/india/asansol-coal-mine-blast-50-dead-35-bodies-recovered-eight-still-missing-as-rescue-enters-eighth-day"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الهند: حصيلة منجم تشيناكوري تبلغ 50 قتيلا",
+              "resume": "عثر رجال الإنقاذ على ثماني جثث أخرى تحت الماء في منجم الفحم تشيناكوري بولاية البنغال الغربية، حيث وقع انفجار في 13 ديسمبر. وارتفعت الحصيلة إلى 50 قتيلا، ولا يزال ثمانية عمال مفقودين، وحددت الشرطة 10 متهمين، 6 منهم محتجزون."
+            },
+            "en": {
+              "titre": "India: Chinakuri mine death toll reaches 50",
+              "resume": "Rescuers found eight more bodies underwater in the Chinakuri coal mine in West Bengal, where an explosion occurred on December 13. The death toll rises to 50, eight miners are still missing and police have identified 10 accused, 6 of whom are in custody."
+            },
+            "es": {
+              "titre": "India: el balance de la mina de Chinakuri llega a 50 muertos",
+              "resume": "Los rescatistas hallaron otros ocho cuerpos bajo el agua en la mina de carbón de Chinakuri, en Bengala Occidental, donde hubo una explosión el 13 de diciembre. El balance sube a 50 muertos, ocho mineros siguen desaparecidos y la policía identificó a 10 acusados, 6 de ellos detenidos."
+            }
+          }
+        },
+        {
+          "titre": "Jordanie : neuf pendaisons, dont les trois auteurs de l'attaque contre une église",
+          "resume": "La Jordanie a pendu neuf condamnés dans la nuit de samedi à dimanche, la plus grande exécution collective depuis 2017. Parmi eux figurent trois hommes reconnus coupables de l'attaque du 23 octobre contre une église orthodoxe de la région de Karak, où des tirs pendant des funérailles avaient fait 9 morts.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "JO"
+          ],
+          "sources": [
+            {
+              "nom": "The National",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/jordan-hangs-nine-including-three-convicted-of-church-attack/"
+            },
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الأردن: تنفيذ حكم الإعدام شنقا بتسعة أشخاص بينهم منفذو الهجوم على كنيسة",
+              "resume": "نفذ الأردن ليلة السبت إلى الأحد حكم الإعدام شنقا بتسعة مدانين، في أكبر تنفيذ جماعي منذ 2017. ومن بينهم ثلاثة رجال أدينوا بالهجوم الذي وقع في 23 أكتوبر على كنيسة أرثوذكسية في منطقة الكرك، حيث أسفر إطلاق النار خلال جنازة عن 9 قتلى."
+            },
+            "en": {
+              "titre": "Jordan: nine hanged, including the three church attackers",
+              "resume": "Jordan hanged nine convicts overnight from Saturday to Sunday, the largest mass execution since 2017. Among them were three men convicted of the October 23 attack on an Orthodox church in the Karak region, where shooting during a funeral killed 9 people."
+            },
+            "es": {
+              "titre": "Jordania: nueve ahorcados, entre ellos los tres autores del ataque contra una iglesia",
+              "resume": "Jordania ahorcó a nueve condenados en la noche del sábado al domingo, la mayor ejecución colectiva desde 2017. Entre ellos había tres hombres condenados por el ataque del 23 de octubre contra una iglesia ortodoxa de la región de Karak, donde disparos durante un funeral dejaron 9 muertos."
+            }
+          }
+        },
+        {
+          "titre": "Pétrole : le Brent gagne environ 6 % en une semaine avec les attaques contre des pétroliers",
+          "resume": "Le Brent a terminé vendredi à 90,02 $US le baril, en hausse d'environ 6,2 % sur la semaine après un creux de quatre mois lundi, poussé par les attaques contre des pétroliers dans le Golfe. Le WTI a fini à 81,25 $US, tandis que l'or a reculé d'environ 2 % sur la semaine face à un dollar au plus haut depuis 21 mois.",
+          "statut": "confirme",
+          "categories": [
+            "finance",
+            "economie"
+          ],
+          "pays": [
+            "MONDE",
+            "IR",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (Euronext)",
+              "url": "https://live.euronext.com/en/financial-news/oil-set-weekly-gain-middle-east-tanker-attacks"
+            },
+            {
+              "nom": "The Nation",
+              "url": "https://www.nationthailand.com/news/world/40074805"
+            },
+            {
+              "nom": "IndexBox (or)",
+              "url": "https://www.indexbox.io/blog/gold-falls-for-the-week-as-the-us-dollar-reaches-a-21-month-high/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "النفط: خام برنت يرتفع بنحو 6 % في أسبوع مع الهجمات على ناقلات النفط",
+              "resume": "أنهى خام برنت يوم الجمعة عند 90,02 دولارا للبرميل، مرتفعا بنحو 6,2 % خلال الأسبوع بعد أدنى مستوى في أربعة أشهر يوم الاثنين، مدفوعا بالهجمات على ناقلات النفط في الخليج. وأنهى خام غرب تكساس عند 81,25 دولارا، فيما تراجع الذهب بنحو 2 % خلال الأسبوع أمام دولار في أعلى مستوى منذ 21 شهرا."
+            },
+            "en": {
+              "titre": "Oil: Brent gains about 6% in a week on tanker attacks",
+              "resume": "Brent ended Friday at US$90.02 a barrel, up about 6.2% for the week after a four-month low on Monday, driven by attacks on tankers in the Gulf. WTI finished at US$81.25, while gold fell about 2% for the week against a dollar at a 21-month high."
+            },
+            "es": {
+              "titre": "Petróleo: el Brent gana cerca de un 6 % en una semana por los ataques a petroleros",
+              "resume": "El Brent cerró el viernes a 90,02 $ el barril, con una subida de alrededor del 6,2 % en la semana tras un mínimo de cuatro meses el lunes, impulsado por los ataques a petroleros en el Golfo. El WTI terminó en 81,25 $, mientras que el oro retrocedió cerca de un 2 % en la semana frente a un dólar en máximos de 21 meses."
+            }
+          }
+        },
+        {
+          "titre": "Bourse de Casablanca : le MASI cède 0,2 % sur la semaine et recule de 14,3 % depuis janvier",
+          "resume": "Le MASI a fini la semaine à 16 153,36 points, en baisse de 0,2 %, alors que le MASI 20 a gagné 0,35 %. Les échanges ont dépassé 30 milliards de dirhams grâce à de grosses transactions de blocs, dont une sur Marsa Maroc, et l'indice recule de 14,29 % depuis le début de l'année.",
+          "statut": "confirme",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/501068-bourse-de-casablanca-une-semaine-en-baisse-11.html"
+            },
+            {
+              "nom": "BourseNews",
+              "url": "https://boursenews.ma/article/marches/bourse-casablanca-masi-vivement-2027"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بورصة الدار البيضاء: «مازي» يتراجع 0,2 % خلال الأسبوع و14,3 % منذ يناير",
+              "resume": "أنهى مؤشر «مازي» الأسبوع عند 16153,36 نقطة، متراجعا بنسبة 0,2 %، فيما ارتفع مؤشر «مازي 20» بنسبة 0,35 %. وتجاوزت المبادلات 30 مليار درهم بفضل صفقات كتل كبيرة، منها واحدة على «مرسى المغرب»، ويتراجع المؤشر بنسبة 14,29 % منذ بداية السنة."
+            },
+            "en": {
+              "titre": "Casablanca Stock Exchange: MASI loses 0.2% for the week and is down 14.3% since January",
+              "resume": "The MASI ended the week at 16,153.36 points, down 0.2%, while the MASI 20 gained 0.35%. Trading exceeded 30 billion dirhams thanks to large block trades, including one on Marsa Maroc, and the index is down 14.29% since the start of the year."
+            },
+            "es": {
+              "titre": "Bolsa de Casablanca: el MASI cede un 0,2 % en la semana y cae un 14,3 % desde enero",
+              "resume": "El MASI cerró la semana en 16.153,36 puntos, con una baja del 0,2 %, mientras que el MASI 20 ganó un 0,35 %. Los intercambios superaron los 30.000 millones de dírhams gracias a grandes operaciones de bloques, entre ellas una sobre Marsa Maroc, y el índice cae un 14,29 % desde el inicio del año."
+            }
+          }
+        },
+        {
+          "titre": "Le Financial Times nomme Dario et Daniela Amodei, d'Anthropic, personnalités de l'année",
+          "resume": "Le Financial Times a choisi Dario Amodei, PDG, et Daniela Amodei, présidente, cofondateurs d'Anthropic, comme personnalités de l'année 2026 pour leur rôle dans l'orientation de l'intelligence artificielle. Anthropic est entrée en Bourse en novembre.",
+          "statut": "confirme",
+          "categories": [
+            "innovation",
+            "economie"
+          ],
+          "pays": [
+            "US",
+            "GB"
+          ],
+          "sources": [
+            {
+              "nom": "Il Sole 24 Ore",
+              "url": "https://en.ilsole24ore.com/art/dario-and-daniela-amodei-are-the-financial-times-people-of-the-year-AJWFlKqC"
+            },
+            {
+              "nom": "The News International",
+              "url": "https://www.thenews.com.pk/latest/1428199-ft-names-anthropic-co-founders-dario-and-daniela-amodei-people-of-the-year"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "«فايننشال تايمز» تختار داريو ودانييلا أمودي من «أنثروبيك» شخصيتي العام",
+              "resume": "اختارت صحيفة فايننشال تايمز داريو أمودي، الرئيس التنفيذي، ودانييلا أمودي، الرئيسة، المؤسسين المشاركين لشركة أنثروبيك، شخصيتي عام 2026 لدورهما في توجيه الذكاء الاصطناعي. ودخلت أنثروبيك البورصة في نوفمبر."
+            },
+            "en": {
+              "titre": "Financial Times names Anthropic's Dario and Daniela Amodei People of the Year",
+              "resume": "The Financial Times chose Dario Amodei, CEO, and Daniela Amodei, president, co-founders of Anthropic, as its 2026 People of the Year for their role in shaping artificial intelligence. Anthropic went public in November."
+            },
+            "es": {
+              "titre": "El Financial Times nombra a Dario y Daniela Amodei, de Anthropic, personajes del año",
+              "resume": "El Financial Times eligió a Dario Amodei, consejero delegado, y a Daniela Amodei, presidenta, cofundadores de Anthropic, como personajes del año 2026 por su papel en la orientación de la inteligencia artificial. Anthropic salió a bolsa en noviembre."
+            }
+          }
+        },
+        {
+          "titre": "« Dune: Part Three » de Denis Villeneuve vise le meilleur démarrage de la saga",
+          "resume": "Le film du Québécois Denis Villeneuve a récolté environ 40 M$ US vendredi en Amérique du Nord, dont 19 à 20 M$ en avant-premières, avec une note A- du public (CinemaScore). Les projections donnent de 79 à 84 M$ US pour le week-end, autour du record de la saga, les 82,5 M$ de « Dune: Part Two ».",
+          "statut": "confirme",
+          "categories": [
+            "films"
+          ],
+          "pays": [
+            "US",
+            "CA",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "The Numbers",
+              "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+            },
+            {
+              "nom": "Boxoffice Pro",
+              "url": "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/"
+            },
+            {
+              "nom": "Collider (Yahoo)",
+              "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dune-part-three-set-break-162209524.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "«ديون: الجزء الثالث» لدوني فيلنوف يستهدف أفضل انطلاقة في السلسلة",
+              "resume": "حقق فيلم المخرج الكيبيكي دوني فيلنوف نحو 40 مليون دولار يوم الجمعة في أمريكا الشمالية، منها 19 إلى 20 مليونا من العروض المسبقة، مع تقييم A- من الجمهور (سينما سكور). وتتوقع التقديرات ما بين 79 و84 مليون دولار خلال عطلة نهاية الأسبوع، قرب الرقم القياسي للسلسلة البالغ 82,5 مليونا لفيلم «ديون: الجزء الثاني»."
+            },
+            "en": {
+              "titre": "Denis Villeneuve's \"Dune: Part Three\" aims for the saga's best opening",
+              "resume": "The film by Quebec's Denis Villeneuve earned about US$40M on Friday in North America, including $19M to $20M from previews, with an A- audience grade (CinemaScore). Projections point to US$79M to $84M for the weekend, around the saga's record, the $82.5M of \"Dune: Part Two\"."
+            },
+            "es": {
+              "titre": "«Dune: Part Three» de Denis Villeneuve apunta al mejor estreno de la saga",
+              "resume": "La película del quebequense Denis Villeneuve recaudó unos 40 M$ el viernes en Norteamérica, incluidos 19 a 20 M$ de preestrenos, con una nota A- del público (CinemaScore). Las proyecciones dan entre 79 y 84 M$ para el fin de semana, en torno al récord de la saga, los 82,5 M$ de «Dune: Part Two»."
+            }
+          }
+        },
+        {
+          "titre": "Serie A : la Juventus surclasse la Roma 3-0 à l'Olimpico",
+          "resume": "Randal Kolo Muani, Nick Woltemade sur penalty et Francisco Conceição ont marqué pour la Juventus samedi à Rome. C'est une troisième défaite de suite en championnat pour la Roma de Gian Piero Gasperini, 4e à neuf points du meneur, la Lazio.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "IT"
+          ],
+          "sources": [
+            {
+              "nom": "Juventus",
+              "url": "https://www.juventus.com/en/news/articles/bianconeri-end-2026-in-style-with-3-0-win-at-roma"
+            },
+            {
+              "nom": "beIN Sports",
+              "url": "https://www.beinsports.com/en-us/soccer/serie-a/articles/roma-0-3-juventus-spallettis-side-pile-further-misery-on-hosts-2026-12-19"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الإيطالي: يوفنتوس يكتسح روما 3-0 في الأولمبيكو",
+              "resume": "سجل راندال كولو مواني ونيك فولتيماده من ضربة جزاء وفرانسيسكو كونسيساو ليوفنتوس يوم السبت في روما. وهي الهزيمة الثالثة على التوالي في الدوري لروما بقيادة جيان بييرو غاسبيريني، صاحب المركز الرابع على بعد تسع نقاط من المتصدر لاتسيو."
+            },
+            "en": {
+              "titre": "Serie A: Juventus outclass Roma 3-0 at the Olimpico",
+              "resume": "Randal Kolo Muani, Nick Woltemade from the penalty spot and Francisco Conceição scored for Juventus on Saturday in Rome. It is a third straight league defeat for Gian Piero Gasperini's Roma, 4th and nine points behind leaders Lazio."
+            },
+            "es": {
+              "titre": "Serie A: la Juventus arrolla 3-0 a la Roma en el Olímpico",
+              "resume": "Randal Kolo Muani, Nick Woltemade de penalti y Francisco Conceição marcaron para la Juventus el sábado en Roma. Es la tercera derrota seguida en liga para la Roma de Gian Piero Gasperini, 4.ª a nueve puntos del líder, la Lazio."
+            }
+          }
+        },
+        {
+          "titre": "Bundesliga : Leipzig bat un Dortmund réduit à neuf 2-0",
+          "resume": "Christopher Nkunku a marqué les deux buts du RB Leipzig samedi, aux 10e et 81e minutes. Dortmund a terminé à neuf après les expulsions de Waldemar Anton et de Julian Ryerson et rate l'occasion de finir l'année en tête.",
+          "statut": "confirme",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "DE"
+          ],
+          "sources": [
+            {
+              "nom": "Bundesliga",
+              "url": "https://www.bundesliga.com/en/bundesliga/news/rb-leipzig-borussia-dortmund-match-report-highlights-matchday-14-40498"
+            },
+            {
+              "nom": "VAVEL",
+              "url": "https://www.vavel.com/en/football/2026/12/19/1284485-rb-leipzig-vs-dortmund-live-latest-score-goals-and-bundesliga-updates.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "البوندسليغا: لايبزيغ يهزم دورتموند المنقوص إلى تسعة لاعبين 2-0",
+              "resume": "سجل كريستوفر نكونكو هدفي لايبزيغ يوم السبت في الدقيقتين 10 و81. وأنهى دورتموند المباراة بتسعة لاعبين بعد طرد فالديمار أنتون وجوليان رايرسون، وأضاع فرصة إنهاء العام في الصدارة."
+            },
+            "en": {
+              "titre": "Bundesliga: Leipzig beat nine-man Dortmund 2-0",
+              "resume": "Christopher Nkunku scored both RB Leipzig goals on Saturday, in the 10th and 81st minutes. Dortmund finished with nine men after Waldemar Anton and Julian Ryerson were sent off and missed the chance to end the year on top."
+            },
+            "es": {
+              "titre": "Bundesliga: el Leipzig vence 2-0 a un Dortmund con nueve",
+              "resume": "Christopher Nkunku marcó los dos goles del RB Leipzig el sábado, en los minutos 10 y 81. El Dortmund terminó con nueve tras las expulsiones de Waldemar Anton y Julian Ryerson y perdió la ocasión de acabar el año en cabeza."
+            }
+          }
+        },
+        {
+          "titre": "LNH : Larkin en prolongation, le Canadien gagne enfin au Minnesota",
+          "resume": "Dylan Larkin a marqué après 36 secondes de prolongation et le Canadien a battu le Wild 4-3 samedi à Saint Paul, grâce aussi aux 42 arrêts de Jacob Fowler. C'est sa première victoire au Minnesota depuis 2011, et Lane Hutson devient le premier défenseur du club à atteindre 90 points dans une année civile.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "CA",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "NHL.com",
+              "url": "https://www.nhl.com/news/montreal-canadiens-minnesota-wild-game-recap-december-19-2026"
+            },
+            {
+              "nom": "AP (ABC News)",
+              "url": "https://abcnews.com/Sports/wireStory/canadiens-win-minnesota-time-15-years-beating-wild-139068676"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "دوري الهوكي: لاركن في الوقت الإضافي ومونتريال كانديانز يفوز أخيرا في مينيسوتا",
+              "resume": "سجل ديلان لاركن بعد 36 ثانية من الوقت الإضافي، وفاز كانديانز على وايلد 4-3 يوم السبت في سانت بول، بفضل أيضا 42 تصديا لجاكوب فاولر. وهو أول فوز له في مينيسوتا منذ 2011، وأصبح لين هاتسون أول مدافع في النادي يبلغ 90 نقطة في سنة ميلادية."
+            },
+            "en": {
+              "titre": "NHL: Larkin in overtime as the Canadiens finally win in Minnesota",
+              "resume": "Dylan Larkin scored 36 seconds into overtime and the Canadiens beat the Wild 4-3 on Saturday in St. Paul, also thanks to 42 saves by Jacob Fowler. It is their first win in Minnesota since 2011, and Lane Hutson becomes the club's first defenseman to reach 90 points in a calendar year."
+            },
+            "es": {
+              "titre": "NHL: Larkin en la prórroga y los Canadiens ganan por fin en Minnesota",
+              "resume": "Dylan Larkin marcó a los 36 segundos de la prórroga y los Canadiens vencieron 4-3 a los Wild el sábado en Saint Paul, también gracias a las 42 paradas de Jacob Fowler. Es su primera victoria en Minnesota desde 2011, y Lane Hutson se convierte en el primer defensa del club en llegar a 90 puntos en un año natural."
+            }
+          }
+        },
+        {
+          "titre": "BFC Wainwright : Ottawa paiera les soins post-traumatiques des pompiers civils",
+          "resume": "Le ministre de la Défense, David McGuinty, a annoncé samedi que le fédéral couvrira la totalité des soins liés au traumatisme des pompiers civils intervenus lors de l'incendie du 17 octobre à la base de Wainwright, en Alberta, avec remboursement de ceux qui ont déjà payé. Le feu a tué cinq soldats; un fonds de 28 M$ pour la santé mentale est aussi créé.",
+          "statut": "confirme",
+          "categories": [
+            "politique",
+            "incidents"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Global News",
+              "url": "https://globalnews.ca/news/12199637/cfb-wainwright-firefighters-trauma-care/"
+            },
+            {
+              "nom": "CBC",
+              "url": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826"
+            },
+            {
+              "nom": "Noovo",
+              "url": "https://www.noovo.info/nouvelles/affaires-publiques/article/ottawa-prendra-en-charge-les-soins-des-pompiers-de-wainwright/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "قاعدة وينرايت: أوتاوا ستدفع تكاليف علاج الصدمات لرجال الإطفاء المدنيين",
+              "resume": "أعلن وزير الدفاع ديفيد ماكغينتي يوم السبت أن الحكومة الفيدرالية ستغطي كامل تكاليف العلاج المرتبط بالصدمة لرجال الإطفاء المدنيين الذين تدخلوا خلال حريق 17 أكتوبر في قاعدة وينرايت بألبرتا، مع تعويض من دفعوا بالفعل. وقد أودى الحريق بحياة خمسة جنود، كما سيتم إنشاء صندوق بقيمة 28 مليون دولار للصحة النفسية."
+            },
+            "en": {
+              "titre": "CFB Wainwright: Ottawa will pay for civilian firefighters' trauma care",
+              "resume": "Defence Minister David McGuinty announced Saturday that the federal government will cover the full cost of trauma-related care for the civilian firefighters who responded to the October 17 fire at the Wainwright base in Alberta, reimbursing those who have already paid. The fire killed five soldiers; a $28M mental health fund is also being created."
+            },
+            "es": {
+              "titre": "Base de Wainwright: Ottawa pagará la atención postraumática de los bomberos civiles",
+              "resume": "El ministro de Defensa, David McGuinty, anunció el sábado que el gobierno federal cubrirá la totalidad de la atención por trauma de los bomberos civiles que intervinieron en el incendio del 17 de octubre en la base de Wainwright, en Alberta, con reembolso para quienes ya pagaron. El fuego mató a cinco soldados; también se crea un fondo de 28 M$ para la salud mental."
+            }
+          }
+        },
+        {
+          "titre": "Alberta : une cyberattaque pourrait toucher les données de 350 000 personnes",
+          "resume": "Le gouvernement albertain a indiqué samedi que les numéros d'assurance sociale, numéros d'assurance maladie et adresses d'environ 350 000 personnes pourraient avoir été compromis lors d'une intrusion survenue le 12 décembre dans un système de test. La première ministre Danielle Smith promet de contacter les personnes touchées et de leur offrir une protection contre le vol d'identité.",
+          "statut": "confirme",
+          "categories": [
+            "incidents"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "CTV News",
+              "url": "https://www.ctvnews.ca/edmonton/article/alberta-data-breach-may-affect-personal-info-for-350000-people/"
+            },
+            {
+              "nom": "CBC",
+              "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879"
+            },
+            {
+              "nom": "Global News (Yahoo)",
+              "url": "https://ca.news.yahoo.com/approximately-350k-people-impacted-cyberattack-224502788.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ألبرتا: هجوم إلكتروني قد يطال بيانات 350 ألف شخص",
+              "resume": "أعلنت حكومة ألبرتا يوم السبت أن أرقام الضمان الاجتماعي وأرقام التأمين الصحي وعناوين نحو 350 ألف شخص ربما تعرضت للاختراق خلال تسلل وقع في 12 ديسمبر إلى نظام تجريبي. وتعهدت رئيسة الوزراء دانييل سميث بالتواصل مع المتضررين وتوفير حماية لهم من سرقة الهوية."
+            },
+            "en": {
+              "titre": "Alberta: cyberattack may affect the data of 350,000 people",
+              "resume": "The Alberta government said Saturday that the social insurance numbers, health care numbers and addresses of about 350,000 people may have been compromised in a December 12 intrusion into a test system. Premier Danielle Smith promises to contact those affected and offer them identity theft protection."
+            },
+            "es": {
+              "titre": "Alberta: un ciberataque podría afectar los datos de 350.000 personas",
+              "resume": "El gobierno de Alberta indicó el sábado que los números de seguro social, de seguro de salud y las direcciones de unas 350.000 personas podrían haber quedado expuestos en una intrusión del 12 de diciembre en un sistema de pruebas. La primera ministra Danielle Smith promete contactar a los afectados y ofrecerles protección contra el robo de identidad."
+            }
+          }
+        },
+        {
+          "titre": "Lituanie : des ballons de contrebande de cigarettes heurtent un avion de Ryanair",
+          "resume": "Samedi vers 2 h 10, deux caisses de cigarettes de contrebande accrochées à des ballons venus du Bélarus ont frappé la queue d'un avion de Ryanair stationné à l'aéroport de Kaunas, selon les autorités lituaniennes. L'appareil, sans dommage, a pu partir vers Malaga, et un autre avion a dû retarder son atterrissage.",
+          "statut": "confirme",
+          "categories": [
+            "aviation",
+            "incidents"
+          ],
+          "pays": [
+            "LT",
+            "BY",
+            "IE"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (StreetInsider)",
+              "url": "https://www.streetinsider.com/Reuters/Cigarette-smuggling+balloons+strike+parked+Ryanair+jet+in+Lithuania/27497746.html"
+            },
+            {
+              "nom": "TheJournal.ie",
+              "url": "https://www.thejournal.ie/ryanair-plane-hit-by-smuggled-goods-lithuania-7264585-Dec2026/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ليتوانيا: بالونات تهريب السجائر تصطدم بطائرة لـ«رايان إير»",
+              "resume": "حوالي الساعة 2:10 من فجر السبت، اصطدم صندوقان من السجائر المهربة معلقان ببالونات قادمة من بيلاروس بذيل طائرة لـ«رايان إير» متوقفة في مطار كاوناس، وفق السلطات الليتوانية. وتمكنت الطائرة، التي لم تتضرر، من الإقلاع نحو مالقة، فيما اضطرت طائرة أخرى إلى تأخير هبوطها."
+            },
+            "en": {
+              "titre": "Lithuania: cigarette-smuggling balloons hit a Ryanair plane",
+              "resume": "On Saturday around 2:10 a.m., two crates of smuggled cigarettes hanging from balloons from Belarus struck the tail of a Ryanair plane parked at Kaunas airport, according to Lithuanian authorities. The undamaged aircraft was able to leave for Málaga, and another plane had to delay its landing."
+            },
+            "es": {
+              "titre": "Lituania: globos de contrabando de cigarrillos golpean un avión de Ryanair",
+              "resume": "El sábado hacia las 2:10, dos cajas de cigarrillos de contrabando colgadas de globos procedentes de Bielorrusia golpearon la cola de un avión de Ryanair estacionado en el aeropuerto de Kaunas, según las autoridades lituanas. El aparato, sin daños, pudo salir hacia Málaga, y otro avión tuvo que retrasar su aterrizaje."
+            }
+          }
+        },
+        {
+          "titre": "Air France : un Paris-Miami dérouté en Islande pour une alerte au feu en soute",
+          "resume": "Vendredi soir, le vol AF92 d'Air France, un Boeing 777 avec 309 passagers, s'est posé d'urgence à Keflavík, en Islande, après une alarme de feu ou de fumée dans la soute. Aucun feu n'a été trouvé et personne n'a été blessé; les enquêteurs islandais cherchent la cause de l'alerte.",
+          "statut": "confirme",
+          "categories": [
+            "aviation",
+            "incidents"
+          ],
+          "pays": [
+            "FR",
+            "IS",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Iceland Review",
+              "url": "https://www.icelandreview.com/news/air-france-emergency-landing-keflavik-airport-december-2026/"
+            },
+            {
+              "nom": "AeroXplorer (Yahoo)",
+              "url": "https://uk.news.yahoo.com/air-france-boeing-777-bound-093701082.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "«إير فرانس»: تحويل رحلة باريس-ميامي إلى آيسلندا بسبب إنذار حريق في المخزن",
+              "resume": "مساء الجمعة، هبطت رحلة إير فرانس AF92، وهي طائرة بوينغ 777 على متنها 309 ركاب، اضطراريا في كيفلافيك بآيسلندا بعد إنذار بحريق أو دخان في مخزن الأمتعة. ولم يعثر على أي حريق ولم يصب أحد، ويبحث المحققون الآيسلنديون عن سبب الإنذار."
+            },
+            "en": {
+              "titre": "Air France: Paris-Miami flight diverted to Iceland over cargo fire alert",
+              "resume": "On Friday evening, Air France flight AF92, a Boeing 777 with 309 passengers, made an emergency landing in Keflavík, Iceland, after a fire or smoke alarm in the cargo hold. No fire was found and no one was hurt; Icelandic investigators are looking into the cause of the alert."
+            },
+            "es": {
+              "titre": "Air France: un París-Miami desviado a Islandia por una alerta de fuego en la bodega",
+              "resume": "El viernes por la noche, el vuelo AF92 de Air France, un Boeing 777 con 309 pasajeros, aterrizó de emergencia en Keflavík, Islandia, tras una alarma de fuego o humo en la bodega. No se encontró fuego ni hubo heridos; los investigadores islandeses buscan la causa de la alerta."
+            }
+          }
+        },
+        {
+          "titre": "États-Unis : une grosse tempête menace les voyages de Noël",
+          "resume": "Un vaste système météo doit toucher une grande partie des États-Unis à partir de mardi, avec de la neige des Plaines du Nord aux Grands Lacs, de fortes pluies du golfe du Mexique au Nord-Est et des orages violents possibles dans le Sud. La FAA prévoit plus de 49 000 vols mardi et mercredi, en pleine période des fêtes.",
+          "statut": "confirme",
+          "categories": [
+            "environnement",
+            "aviation"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "AP (PBS)",
+              "url": "https://pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s"
+            },
+            {
+              "nom": "Fox Weather (Yahoo)",
+              "url": "https://www.yahoo.com/news/weather-news/articles/powerful-christmas-week-storm-threatens-011252093.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الولايات المتحدة: عاصفة قوية تهدد رحلات عيد الميلاد",
+              "resume": "من المتوقع أن يضرب منخفض جوي واسع جزءا كبيرا من الولايات المتحدة ابتداء من الثلاثاء، مع ثلوج من السهول الشمالية إلى البحيرات الكبرى، وأمطار غزيرة من خليج المكسيك إلى الشمال الشرقي، واحتمال عواصف رعدية عنيفة في الجنوب. وتتوقع إدارة الطيران الفيدرالية أكثر من 49 ألف رحلة يومي الثلاثاء والأربعاء، في ذروة موسم الأعياد."
+            },
+            "en": {
+              "titre": "United States: major storm threatens Christmas travel",
+              "resume": "A vast weather system is expected to hit much of the United States starting Tuesday, with snow from the Northern Plains to the Great Lakes, heavy rain from the Gulf of Mexico to the Northeast and possible severe storms in the South. The FAA expects more than 49,000 flights on Tuesday and Wednesday, in the middle of the holiday season."
+            },
+            "es": {
+              "titre": "Estados Unidos: una gran tormenta amenaza los viajes de Navidad",
+              "resume": "Un amplio sistema meteorológico afectará a gran parte de Estados Unidos a partir del martes, con nieve desde las Llanuras del Norte hasta los Grandes Lagos, fuertes lluvias desde el golfo de México hasta el Noreste y posibles tormentas violentas en el Sur. La FAA prevé más de 49.000 vuelos el martes y el miércoles, en plena temporada de fiestas."
+            }
+          }
+        },
+        {
+          "titre": "Défense : le Maroc attendrait ses premiers lance-roquettes HIMARS début 2027",
+          "resume": "Selon le site spécialisé Défense Arabe, cité par Hespress, une première livraison de 10 lance-roquettes HIMARS de Lockheed Martin, sur 18 commandés, est prévue au début de 2027, avec des ingénieurs américains pour former les Forces armées royales. Les autorités marocaines et américaines n'ont pas confirmé ces détails, notamment sur les missiles.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "MA",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/501182-le-maroc-se-prepare-a-la-reception-de-ses-premieres-lance-roquettes-himars.html"
+            },
+            {
+              "nom": "Democrata",
+              "url": "https://www.democrata.es/fr/international/le-maroc-accelere-son-rearmement-lockheed-martin-prepare-l-arrivee-des-premiers-lance-roquettes-himars-en-2027/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدفاع: المغرب ينتظر أول راجمات صواريخ «هيمارس» مطلع 2027",
+              "resume": "وفقا للموقع المتخصص «الدفاع العربي»، الذي نقلت عنه هسبريس، من المقرر تسليم أول دفعة من 10 راجمات صواريخ «هيمارس» من لوكهيد مارتن، من أصل 18 تمت طلبيتها، في مطلع 2027، مع مهندسين أمريكيين لتدريب القوات المسلحة الملكية. ولم تؤكد السلطات المغربية والأمريكية هذه التفاصيل، خاصة ما يتعلق بالصواريخ."
+            },
+            "en": {
+              "titre": "Defence: Morocco reportedly expects its first HIMARS rocket launchers in early 2027",
+              "resume": "According to the specialized site Défense Arabe, cited by Hespress, a first delivery of 10 Lockheed Martin HIMARS rocket launchers, out of 18 ordered, is planned for early 2027, with US engineers to train the Royal Armed Forces. Moroccan and US authorities have not confirmed these details, particularly regarding the missiles."
+            },
+            "es": {
+              "titre": "Defensa: Marruecos esperaría sus primeros lanzacohetes HIMARS a principios de 2027",
+              "resume": "Según el sitio especializado Défense Arabe, citado por Hespress, una primera entrega de 10 lanzacohetes HIMARS de Lockheed Martin, de los 18 encargados, está prevista para principios de 2027, con ingenieros estadounidenses para formar a las Fuerzas Armadas Reales. Las autoridades marroquíes y estadounidenses no han confirmado estos detalles, en particular sobre los misiles."
+            }
+          }
+        },
+        {
+          "titre": "Barrages : le taux de remplissage atteint 64,76 %, presque le double de 2025",
+          "resume": "Selon le ministère de l'Équipement et de l'Eau, les barrages du Maroc étaient remplis à 64,76 % samedi, soit 11,02 milliards de m³, contre 33,13 % un an plus tôt. Le bassin du Tensift est en tête avec 81,79 %, et celui de l'Oum Er-Rbia est passé de 9,96 % à 58,89 % en un an.",
+          "statut": "une_source",
+          "categories": [
+            "environnement"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/501173-maroc-le-taux-de-remplissage-des-barrages-atteint-6476.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "السدود: نسبة الملء تبلغ 64,76 %، أي ما يقارب ضعف 2025",
+              "resume": "وفقا لوزارة التجهيز والماء، بلغت نسبة ملء سدود المغرب 64,76 % يوم السبت، أي 11,02 مليار متر مكعب، مقابل 33,13 % قبل عام. ويتصدر حوض تانسيفت بنسبة 81,79 %، فيما ارتفعت نسبة حوض أم الربيع من 9,96 % إلى 58,89 % في عام واحد."
+            },
+            "en": {
+              "titre": "Dams: fill rate reaches 64.76%, almost double 2025",
+              "resume": "According to the Ministry of Equipment and Water, Morocco's dams were 64.76% full on Saturday, or 11.02 billion m³, compared with 33.13% a year earlier. The Tensift basin leads with 81.79%, and the Oum Er-Rbia basin went from 9.96% to 58.89% in one year."
+            },
+            "es": {
+              "titre": "Embalses: la tasa de llenado alcanza el 64,76 %, casi el doble que en 2025",
+              "resume": "Según el Ministerio de Equipamiento y Agua, los embalses de Marruecos estaban al 64,76 % el sábado, es decir, 11.020 millones de m³, frente al 33,13 % un año antes. La cuenca del Tensift lidera con un 81,79 %, y la del Oum Er-Rbia pasó del 9,96 % al 58,89 % en un año."
+            }
+          }
+        },
+        {
+          "titre": "Alpinisme : la Marocaine Hind Zemmama boucle le défi des Sept Sommets",
+          "resume": "En atteignant le mont Vinson (4 892 m), en Antarctique, le 14 décembre, Hind Zemmama a gravi le plus haut sommet de chacun des sept continents, dont l'Everest en mai 2025. Son aventure avait commencé au Kilimandjaro en août 2023, et elle était attendue dimanche à Casablanca.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Le360 Sport",
+              "url": "https://sport.le360.ma/autres-sports/alpinisme-la-marocaine-hind-zemmama-conquiert-le-mont-vinson-en-antarctique-et-paracheve-le-defi-des_HHT5N54YK5EHHATUT4JNGDKCUM/"
+            },
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/501143-alpinisme-la-marocaine-hind-zemmama-boucle-le-defi-des-sept-sommets.html"
+            },
+            {
+              "nom": "MAP Sport",
+              "url": "https://mapsport.ma/actualites/alpinisme-la-marocaine-hind-zemmama-sept-sommets-et-un-defi-mene-jusquau-bout/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "تسلق الجبال: المغربية هند زمامة تكمل تحدي القمم السبع",
+              "resume": "بوصولها إلى قمة جبل فينسون (4892 مترا) في القارة القطبية الجنوبية يوم 14 ديسمبر، تكون هند زمامة قد تسلقت أعلى قمة في كل قارة من القارات السبع، ومنها إيفرست في ماي 2025. وكانت مغامرتها قد بدأت من كليمنجارو في غشت 2023، وكان من المنتظر وصولها إلى الدار البيضاء يوم الأحد."
+            },
+            "en": {
+              "titre": "Mountaineering: Morocco's Hind Zemmama completes the Seven Summits",
+              "resume": "By reaching the top of Mount Vinson (4,892 m) in Antarctica on December 14, Hind Zemmama has climbed the highest peak on each of the seven continents, including Everest in May 2025. Her adventure began on Kilimanjaro in August 2023, and she was expected in Casablanca on Sunday."
+            },
+            "es": {
+              "titre": "Alpinismo: la marroquí Hind Zemmama completa el reto de las Siete Cumbres",
+              "resume": "Al alcanzar la cima del monte Vinson (4.892 m), en la Antártida, el 14 de diciembre, Hind Zemmama ha subido la cumbre más alta de cada uno de los siete continentes, entre ellas el Everest en mayo de 2025. Su aventura comenzó en el Kilimanjaro en agosto de 2023, y se la esperaba el domingo en Casablanca."
+            }
+          }
+        },
+        {
+          "titre": "DGSN : Hammouchi remet des wissams royaux à 294 policiers et retraités",
+          "resume": "Samedi à Rabat, Abdellatif Hammouchi, directeur général de la DGSN et de la DGST, a présidé la remise de wissams royaux à 294 membres de la Sûreté nationale, soit 152 fonctionnaires en activité et 142 retraités. Il a déclaré que la sécurité est une mission qui ne s'arrête pas avec la retraite.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/501199-hammouchi-remet-les-wissams-royaux-a-294-fonctionnaires-et-retraites-de-la-dgsn.html"
+            },
+            {
+              "nom": "La Vie Éco",
+              "url": "https://www.lavieeco.com/au-royaume/dgsn-294-policiers-et-retraites-decores-de-wissams-royaux/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الأمن الوطني: حموشي يسلم أوسمة ملكية لـ294 شرطيا ومتقاعدا",
+              "resume": "ترأس عبد اللطيف حموشي، المدير العام للأمن الوطني ولمراقبة التراب الوطني، يوم السبت بالرباط، حفل تسليم أوسمة ملكية لـ294 من منتسبي الأمن الوطني، منهم 152 موظفا في الخدمة و142 متقاعدا. وقال إن الأمن مهمة لا تنتهي ببلوغ سن التقاعد."
+            },
+            "en": {
+              "titre": "DGSN: Hammouchi presents royal decorations to 294 police officers and retirees",
+              "resume": "On Saturday in Rabat, Abdellatif Hammouchi, director general of the DGSN and DGST, presided over the presentation of royal decorations (wissams) to 294 members of the National Security, 152 active officers and 142 retirees. He said security is a mission that does not end with retirement."
+            },
+            "es": {
+              "titre": "DGSN: Hammouchi entrega condecoraciones reales a 294 policías y jubilados",
+              "resume": "El sábado en Rabat, Abdellatif Hammouchi, director general de la DGSN y de la DGST, presidió la entrega de condecoraciones reales (wissams) a 294 miembros de la Seguridad Nacional, 152 funcionarios en activo y 142 jubilados. Afirmó que la seguridad es una misión que no termina con la jubilación."
+            }
+          }
+        },
+        {
+          "titre": "Santé : première pierre d'un hôpital régional de 380 lits à Oujda",
+          "resume": "Le ministre de la Santé, Youns Bjijou, a posé vendredi la première pierre du nouveau Centre hospitalier régional d'Oujda, qui coûtera environ 1 milliard de dirhams et comptera 380 lits. Le même jour, il a lancé les services du nouvel hôpital provincial de Nador, de 250 lits.",
+          "statut": "confirme",
+          "categories": [
+            "science_sante"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/501070-nouveau-chr-a-oujda-pour-renforcer-loffre-de-sante-dans-loriental.html"
+            },
+            {
+              "nom": "SNRT News",
+              "url": "https://snrtnews.com/fr/article/oriental-pose-de-la-premiere-pierre-du-chr-doujda-et-lancement-des-services-de-lhopital"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الصحة: وضع الحجر الأساس لمستشفى جهوي بسعة 380 سريرا في وجدة",
+              "resume": "وضع وزير الصحة يونس بجيجو يوم الجمعة الحجر الأساس للمركز الاستشفائي الجهوي الجديد بوجدة، الذي ستبلغ تكلفته نحو مليار درهم وسيضم 380 سريرا. وفي اليوم نفسه، أطلق خدمات المستشفى الإقليمي الجديد بالناظور بسعة 250 سريرا."
+            },
+            "en": {
+              "titre": "Health: foundation stone laid for a 380-bed regional hospital in Oujda",
+              "resume": "Health Minister Youns Bjijou laid the foundation stone on Friday for the new Oujda Regional Hospital Centre, which will cost about 1 billion dirhams and have 380 beds. The same day, he launched services at the new 250-bed provincial hospital in Nador."
+            },
+            "es": {
+              "titre": "Salud: primera piedra de un hospital regional de 380 camas en Uchda",
+              "resume": "El ministro de Salud, Youns Bjijou, colocó el viernes la primera piedra del nuevo Centro Hospitalario Regional de Uchda, que costará unos 1.000 millones de dírhams y tendrá 380 camas. El mismo día, puso en marcha los servicios del nuevo hospital provincial de Nador, de 250 camas."
+            }
+          }
+        },
+        {
+          "titre": "Corée du Nord : Kim Jong-un prononce un « discours important » au plénum du parti",
+          "resume": "Selon l'agence officielle KCNA, Kim Jong-un a prononcé samedi un « discours important » sur les priorités de 2027 lors d'une réunion plénière du Comité central du Parti du travail, ouverte le 18 décembre. Au programme figurent la discipline du parti et le budget 2027, sans détail rendu public sur le nucléaire.",
+          "statut": "confirme",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "KP"
+          ],
+          "sources": [
+            {
+              "nom": "Yonhap (Korea Herald)",
+              "url": "https://www.koreaherald.com/article/10974931"
+            },
+            {
+              "nom": "Reuters (The Star)",
+              "url": "https://www.thestar.com.my/news/world/2026/12/20/north-korean-leader-kim-makes-039important-speech039-at-plenary-meeting-kcna-reports"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كوريا الشمالية: كيم جونغ أون يلقي «خطابا مهما» في الاجتماع العام للحزب",
+              "resume": "وفقا لوكالة الأنباء الرسمية، ألقى كيم جونغ أون يوم السبت «خطابا مهما» حول أولويات 2027 خلال اجتماع عام للجنة المركزية لحزب العمال افتتح في 18 ديسمبر. ويشمل جدول الأعمال انضباط الحزب وميزانية 2027، دون الكشف عن تفاصيل بشأن الملف النووي."
+            },
+            "en": {
+              "titre": "North Korea: Kim Jong Un gives an \"important speech\" at party plenum",
+              "resume": "According to the official KCNA agency, Kim Jong Un gave an \"important speech\" on Saturday on 2027 priorities at a plenary meeting of the Workers' Party Central Committee that opened on December 18. The agenda includes party discipline and the 2027 budget, with no details made public on nuclear issues."
+            },
+            "es": {
+              "titre": "Corea del Norte: Kim Jong-un pronuncia un «discurso importante» en el pleno del partido",
+              "resume": "Según la agencia oficial KCNA, Kim Jong-un pronunció el sábado un «discurso importante» sobre las prioridades de 2027 en una reunión plenaria del Comité Central del Partido del Trabajo, abierta el 18 de diciembre. En la agenda figuran la disciplina del partido y el presupuesto de 2027, sin detalles públicos sobre lo nuclear."
+            }
+          }
+        },
+        {
+          "titre": "Frappes américaines contre des bateaux : trois rescapés dans le Pacifique",
+          "resume": "Une frappe américaine contre un bateau soupçonné de transporter de la drogue a laissé trois survivants vendredi dans le Pacifique Est; un cargo les a recueillis avant de les remettre à la garde côtière. Une autre frappe a tué quatre personnes dans les Caraïbes, et la campagne a fait plus de 250 morts depuis septembre 2025.",
+          "statut": "confirme",
+          "categories": [
+            "guerres",
+            "politique"
+          ],
+          "pays": [
+            "US",
+            "CO",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific"
+            },
+            {
+              "nom": "AP (Boston Globe)",
+              "url": "https://www.bostonglobe.com/2026/12/19/nation/us-military-strike-alleged-drug-boat-caribbean-eastern-pacific/"
+            },
+            {
+              "nom": "CBS News",
+              "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الضربات الأمريكية على القوارب: ثلاثة ناجين في المحيط الهادئ",
+              "resume": "أسفرت ضربة أمريكية على قارب يشتبه في نقله المخدرات يوم الجمعة عن ثلاثة ناجين في شرق المحيط الهادئ، انتشلتهم سفينة شحن قبل تسليمهم لخفر السواحل. وأودت ضربة أخرى بحياة أربعة أشخاص في الكاريبي، وخلفت الحملة أكثر من 250 قتيلا منذ سبتمبر 2025."
+            },
+            "en": {
+              "titre": "US strikes on boats: three survivors in the Pacific",
+              "resume": "A US strike on a boat suspected of carrying drugs left three survivors on Friday in the Eastern Pacific; a cargo ship picked them up before handing them over to the Coast Guard. Another strike killed four people in the Caribbean, and the campaign has killed more than 250 people since September 2025."
+            },
+            "es": {
+              "titre": "Ataques estadounidenses contra lanchas: tres supervivientes en el Pacífico",
+              "resume": "Un ataque estadounidense contra una lancha sospechosa de transportar droga dejó tres supervivientes el viernes en el Pacífico oriental; un carguero los rescató antes de entregarlos a la Guardia Costera. Otro ataque mató a cuatro personas en el Caribe, y la campaña ha causado más de 250 muertos desde septiembre de 2025."
+            }
+          }
+        },
+        {
+          "titre": "Cuba : Díaz-Canel promet « l'enfer sur terre » à tout envahisseur, mais reste ouvert au dialogue",
+          "resume": "Devant l'Assemblée nationale samedi, le président cubain Miguel Díaz-Canel a affirmé que Cuba n'est une menace pour personne et a promis de faire de tout théâtre d'opérations « l'enfer sur terre » en cas d'attaque américaine. Il a aussi révélé des communications directes avec Washington cette année et jugé une entente possible.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "CU",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Xinhua",
+              "url": "https://english.news.cn/20261220/ef43722be62544648082ada4479c4d7f/c.html"
+            },
+            {
+              "nom": "CiberCuba",
+              "url": "https://cibercuba.com/noticias/2026-12-19-u1-e208512-s27061-nid348702-diaz-canel-promete-infierno-tierra-posible-agresion"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كوبا: دياز كانيل يتوعد أي غاز بـ«الجحيم على الأرض» لكنه يبقى منفتحا على الحوار",
+              "resume": "أكد الرئيس الكوبي ميغيل دياز كانيل يوم السبت أمام الجمعية الوطنية أن كوبا لا تشكل تهديدا لأحد، وتعهد بتحويل أي مسرح عمليات إلى «جحيم على الأرض» في حال هجوم أمريكي. كما كشف عن اتصالات مباشرة مع واشنطن هذا العام واعتبر التوصل إلى تفاهم ممكنا."
+            },
+            "en": {
+              "titre": "Cuba: Díaz-Canel promises \"hell on earth\" to any invader but remains open to dialogue",
+              "resume": "Before the National Assembly on Saturday, Cuban President Miguel Díaz-Canel said Cuba is a threat to no one and promised to turn any theater of operations into \"hell on earth\" in the event of a US attack. He also revealed direct communications with Washington this year and said an agreement was possible."
+            },
+            "es": {
+              "titre": "Cuba: Díaz-Canel promete «el infierno en la tierra» a cualquier invasor, pero sigue abierto al diálogo",
+              "resume": "Ante la Asamblea Nacional el sábado, el presidente cubano Miguel Díaz-Canel afirmó que Cuba no es una amenaza para nadie y prometió convertir cualquier teatro de operaciones en «el infierno en la tierra» en caso de ataque estadounidense. También reveló comunicaciones directas con Washington este año y consideró posible un entendimiento."
+            }
+          }
+        },
+        {
+          "titre": "RDC : l'ONU prolonge d'un an la mission de la MONUSCO",
+          "resume": "Le Conseil de sécurité a voté à l'unanimité la prolongation de la mission de paix de l'ONU en RDC jusqu'au 20 décembre 2027, avec un plafond de 11 500 soldats. La résolution exige que le M23 cesse son offensive dans les Kivus et demande le retrait des troupes rwandaises.",
+          "statut": "une_source",
+          "categories": [
+            "politique",
+            "guerres"
+          ],
+          "pays": [
+            "CD",
+            "RW",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الكونغو الديمقراطية: الأمم المتحدة تمدد مهمة «مونوسكو» لعام",
+              "resume": "صوت مجلس الأمن بالإجماع على تمديد مهمة حفظ السلام الأممية في الكونغو الديمقراطية حتى 20 ديسمبر 2027، بسقف 11500 جندي. ويطالب القرار حركة «إم 23» بوقف هجومها في إقليمي كيفو ويدعو إلى انسحاب القوات الرواندية."
+            },
+            "en": {
+              "titre": "DR Congo: UN extends MONUSCO mission by one year",
+              "resume": "The Security Council voted unanimously to extend the UN peacekeeping mission in the DRC until December 20, 2027, with a ceiling of 11,500 troops. The resolution demands that the M23 stop its offensive in the Kivus and calls for the withdrawal of Rwandan troops."
+            },
+            "es": {
+              "titre": "RD Congo: la ONU prorroga un año la misión de la MONUSCO",
+              "resume": "El Consejo de Seguridad votó por unanimidad prorrogar la misión de paz de la ONU en la RDC hasta el 20 de diciembre de 2027, con un tope de 11.500 soldados. La resolución exige que el M23 cese su ofensiva en los Kivus y pide la retirada de las tropas ruandesas."
+            }
+          }
+        },
+        {
+          "titre": "États-Unis : le Congrès prolonge temporairement les pouvoirs de surveillance",
+          "resume": "Tôt dimanche, le Sénat a approuvé par 73 voix contre 25 une prolongation à court terme de la section 702 de la loi FISA, jusqu'au 17 juin 2027, après un vote de la Chambre à 333 contre 88. Le texte, qui encadre la surveillance des communications d'étrangers, va maintenant au président Trump.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "AP (ClickOnDetroit)",
+              "url": "https://www.clickondetroit.com/news/politics/2026/12/20/us-spy-powers-set-for-temporary-extension-as-congress-gives-final-approval/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الولايات المتحدة: الكونغرس يمدد مؤقتا صلاحيات المراقبة",
+              "resume": "صادق مجلس الشيوخ فجر الأحد بأغلبية 73 صوتا مقابل 25 على تمديد قصير الأمد للمادة 702 من قانون مراقبة الاستخبارات الأجنبية حتى 17 يونيو 2027، بعد تصويت مجلس النواب بـ333 صوتا مقابل 88. وينتقل النص، الذي ينظم مراقبة اتصالات الأجانب، الآن إلى الرئيس ترامب."
+            },
+            "en": {
+              "titre": "United States: Congress temporarily extends surveillance powers",
+              "resume": "Early Sunday, the Senate approved by 73 votes to 25 a short-term extension of Section 702 of the FISA law until June 17, 2027, after a House vote of 333 to 88. The bill, which governs surveillance of foreigners' communications, now goes to President Trump."
+            },
+            "es": {
+              "titre": "Estados Unidos: el Congreso prorroga temporalmente los poderes de vigilancia",
+              "resume": "En la madrugada del domingo, el Senado aprobó por 73 votos contra 25 una prórroga a corto plazo de la sección 702 de la ley FISA hasta el 17 de junio de 2027, tras una votación de la Cámara de 333 contra 88. El texto, que regula la vigilancia de las comunicaciones de extranjeros, pasa ahora al presidente Trump."
+            }
+          }
+        },
+        {
+          "titre": "Australie : le ministère de l'Intérieur touché par la vague de cyberattaques",
+          "resume": "Le ministère australien des Affaires intérieures a annoncé dimanche un « incident cyber » touchant certains services en ligne non essentiels, qu'il a mis hors ligne par précaution. Plus de 60 organisations australiennes ont été visées ces dernières semaines, dont des agences publiques et des épiceries, et l'auteur n'est pas identifié.",
+          "statut": "confirme",
+          "categories": [
+            "politique",
+            "incidents"
+          ],
+          "pays": [
+            "AU"
+          ],
+          "sources": [
+            {
+              "nom": "ABC Australia",
+              "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+            },
+            {
+              "nom": "Bloomberg (FMT)",
+              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/australia-s-home-affairs-unit-hacked-amid-wave-of-cyberattacks"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "أستراليا: وزارة الداخلية تتأثر بموجة الهجمات الإلكترونية",
+              "resume": "أعلنت وزارة الشؤون الداخلية الأسترالية يوم الأحد عن «حادث إلكتروني» طال بعض الخدمات الإلكترونية غير الأساسية، التي أوقفتها احترازيا. واستهدفت الهجمات أكثر من 60 مؤسسة أسترالية في الأسابيع الأخيرة، منها هيئات حكومية ومتاجر بقالة، ولم يتم تحديد الجهة المنفذة."
+            },
+            "en": {
+              "titre": "Australia: Home Affairs hit by wave of cyberattacks",
+              "resume": "Australia's Department of Home Affairs announced a \"cyber incident\" on Sunday affecting some non-essential online services, which it took offline as a precaution. More than 60 Australian organizations have been targeted in recent weeks, including public agencies and grocery chains, and the perpetrator has not been identified."
+            },
+            "es": {
+              "titre": "Australia: el Ministerio del Interior, afectado por la ola de ciberataques",
+              "resume": "El Ministerio australiano del Interior anunció el domingo un «incidente cibernético» que afecta a algunos servicios en línea no esenciales, que desconectó por precaución. Más de 60 organizaciones australianas han sido atacadas en las últimas semanas, entre ellas organismos públicos y supermercados, y no se ha identificado al autor."
+            }
+          }
+        },
+        {
+          "titre": "Allemagne : incendie dans un train ICE près de Bielefeld, six à sept blessés légers",
+          "resume": "Samedi après-midi, un feu de câbles s'est déclaré dans la voiture-bistro de l'ICE Bonn-Berlin, qui transportait 380 passagers, près de Bielefeld. Six à sept personnes ont été légèrement intoxiquées par la fumée et les passagers ont poursuivi leur voyage dans un autre train.",
+          "statut": "confirme",
+          "categories": [
+            "incidents"
+          ],
+          "pays": [
+            "DE"
+          ],
+          "sources": [
+            {
+              "nom": "dpa (Bluewin)",
+              "url": "https://www.bluewin.ch/en/news/smoldering-fire-in-ice-onboard-bistro-six-injured-li.3720474"
+            },
+            {
+              "nom": "WZ",
+              "url": "https://www.wz.de/panorama/schwelbrand-in-ice-bordbistro-sechs-verletzte_aid-160333393"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ألمانيا: حريق في قطار «آي سي إي» قرب بيليفيلد وستة إلى سبعة مصابين بجروح طفيفة",
+              "resume": "بعد ظهر السبت، اندلع حريق في الأسلاك داخل عربة المطعم في قطار «آي سي إي» الرابط بين بون وبرلين، والذي كان يقل 380 راكبا، قرب بيليفيلد. وأصيب ستة إلى سبعة أشخاص باختناق طفيف بسبب الدخان، وواصل الركاب رحلتهم في قطار آخر."
+            },
+            "en": {
+              "titre": "Germany: fire on an ICE train near Bielefeld, six to seven slightly injured",
+              "resume": "On Saturday afternoon, a cable fire broke out in the bistro car of the Bonn-Berlin ICE, carrying 380 passengers, near Bielefeld. Six to seven people suffered minor smoke inhalation and the passengers continued their journey on another train."
+            },
+            "es": {
+              "titre": "Alemania: incendio en un tren ICE cerca de Bielefeld, de seis a siete heridos leves",
+              "resume": "El sábado por la tarde se declaró un fuego en el cableado del vagón cafetería del ICE Bonn-Berlín, que llevaba 380 pasajeros, cerca de Bielefeld. Entre seis y siete personas sufrieron una leve intoxicación por humo y los pasajeros continuaron su viaje en otro tren."
+            }
+          }
+        },
+        {
+          "titre": "Kyiv : une fresque de l'étoile de David vandalisée à Babyn Yar",
+          "resume": "Des inconnus ont aspergé de peinture la fresque de l'artiste Matvii Vaisberg, qui associe l'étoile de David au trident ukrainien, sur le site du mémorial de Babyn Yar, où les nazis ont commis des massacres de masse. La direction du mémorial a porté plainte et promet de restaurer l'œuvre.",
+          "statut": "confirme",
+          "categories": [
+            "creation",
+            "politique"
+          ],
+          "pays": [
+            "UA"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (US News)",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-19/vandals-daub-paint-on-mural-at-ukraines-babyn-yar-site-of-mass-nazi-killings"
+            },
+            {
+              "nom": "UNN",
+              "url": "https://unn.ua/en/news/vandals-splashed-paint-on-the-star-of-david-mural-at-babyn-yar"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كييف: تخريب جدارية نجمة داود في بابين يار",
+              "resume": "رش مجهولون الطلاء على جدارية الفنان ماتفي فايسبرغ، التي تجمع بين نجمة داود والرمح الثلاثي الأوكراني، في موقع نصب بابين يار التذكاري حيث ارتكب النازيون مجازر جماعية. وقدمت إدارة النصب شكوى وتعهدت بترميم العمل."
+            },
+            "en": {
+              "titre": "Kyiv: Star of David mural vandalized at Babyn Yar",
+              "resume": "Unknown people splashed paint on artist Matvii Vaisberg's mural, which combines the Star of David with the Ukrainian trident, at the Babyn Yar memorial site, where the Nazis carried out mass killings. The memorial's management filed a complaint and promises to restore the work."
+            },
+            "es": {
+              "titre": "Kiev: vandalizan un mural de la estrella de David en Babyn Yar",
+              "resume": "Desconocidos rociaron con pintura el mural del artista Matvii Vaisberg, que une la estrella de David con el tridente ucraniano, en el memorial de Babyn Yar, donde los nazis cometieron matanzas masivas. La dirección del memorial presentó una denuncia y promete restaurar la obra."
+            }
+          }
+        },
+        {
+          "titre": "Liban : deux membres du Hezbollah tués par un drone israélien",
+          "resume": "Une frappe de drone israélienne sur la route entre Jarmaq et Aishiyeh, dans le sud du Liban, a tué deux personnes que l'armée israélienne présente comme des membres du Hezbollah. Les corps ont été retrouvés samedi, au lendemain de l'adoption à l'ONU du plan de retrait de la FINUL.",
+          "statut": "confirme",
+          "categories": [
+            "guerres"
+          ],
+          "pays": [
+            "LB",
+            "IL"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit"
+            },
+            {
+              "nom": "Al Arabiya",
+              "url": "https://english.alarabiya.net/News/middle-east/2026/12/19/israeli-strike-kills-two-in-southern-lebanon"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "لبنان: مقتل عنصرين من حزب الله بمسيرة إسرائيلية",
+              "resume": "أسفرت ضربة بطائرة مسيرة إسرائيلية على الطريق بين جرمق والعيشية في جنوب لبنان عن مقتل شخصين يقدمهما الجيش الإسرائيلي على أنهما من عناصر حزب الله. وعثر على الجثتين يوم السبت، غداة اعتماد الأمم المتحدة خطة انسحاب قوات اليونيفيل."
+            },
+            "en": {
+              "titre": "Lebanon: two Hezbollah members killed by Israeli drone",
+              "resume": "An Israeli drone strike on the road between Jarmaq and Aishiyeh in southern Lebanon killed two people the Israeli army describes as Hezbollah members. The bodies were found on Saturday, a day after the UN adopted the UNIFIL withdrawal plan."
+            },
+            "es": {
+              "titre": "Líbano: dos miembros de Hezbolá muertos por un dron israelí",
+              "resume": "Un ataque con dron israelí en la carretera entre Jarmaq y Aishiyeh, en el sur del Líbano, mató a dos personas que el ejército israelí presenta como miembros de Hezbolá. Los cuerpos se encontraron el sábado, un día después de que la ONU aprobara el plan de retirada de la FINUL."
+            }
+          }
+        },
+        {
+          "titre": "Gaza : trois membres d'une famille tués dans une frappe israélienne à Maghazi",
+          "resume": "Samedi, une frappe israélienne sur le camp de Maghazi a tué un homme, sa femme et leur nièce de 14 ans, selon l'hôpital Al-Aqsa, et un tir de char a tué une autre personne à Beit Lahia. L'armée israélienne dit avoir visé un membre du Hamas, qui accuse Israël de violer le cessez-le-feu.",
+          "statut": "confirme",
+          "categories": [
+            "guerres"
+          ],
+          "pays": [
+            "PS",
+            "IL"
+          ],
+          "sources": [
+            {
+              "nom": "AFP (The New Arab)",
+              "url": "https://www.newarab.com/news/israel-kills-several-members-gaza-family-strike-hospital"
+            },
+            {
+              "nom": "Times of Israel",
+              "url": "https://www.timesofisrael.com/liveblog-december-19-2026/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "غزة: مقتل ثلاثة من عائلة واحدة في غارة إسرائيلية على المغازي",
+              "resume": "أسفرت غارة إسرائيلية يوم السبت على مخيم المغازي عن مقتل رجل وزوجته وابنة أخيهما البالغة 14 عاما، وفق مستشفى الأقصى، كما قتلت قذيفة دبابة شخصا آخر في بيت لاهيا. ويقول الجيش الإسرائيلي إنه استهدف عنصرا من حماس، التي تتهم إسرائيل بانتهاك وقف إطلاق النار."
+            },
+            "en": {
+              "titre": "Gaza: three members of a family killed in Israeli strike in Maghazi",
+              "resume": "On Saturday, an Israeli strike on the Maghazi camp killed a man, his wife and their 14-year-old niece, according to Al-Aqsa hospital, and tank fire killed another person in Beit Lahia. The Israeli army says it targeted a Hamas member; Hamas accuses Israel of violating the ceasefire."
+            },
+            "es": {
+              "titre": "Gaza: tres miembros de una familia muertos en un ataque israelí en Maghazi",
+              "resume": "El sábado, un ataque israelí contra el campo de Maghazi mató a un hombre, su esposa y su sobrina de 14 años, según el hospital Al-Aqsa, y un disparo de tanque mató a otra persona en Beit Lahia. El ejército israelí dice que apuntó a un miembro de Hamás, que acusa a Israel de violar el alto el fuego."
+            }
+          }
+        },
+        {
+          "titre": "IA : Google lance Gemini Helium, plus rapide et moins cher",
+          "resume": "Google a lancé dans le monde Gemini Helium, un modèle d'intelligence artificielle qui remplace Gemini 4 Hydrogen sorti le mois dernier. Selon Google, il répond jusqu'à deux fois plus vite et réduit de 20 à 30 % le coût des tâches de programmation, des chiffres non vérifiés de façon indépendante.",
+          "statut": "confirme",
+          "categories": [
+            "innovation"
+          ],
+          "pays": [
+            "US",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html"
+            },
+            {
+              "nom": "Android Authority",
+              "url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/"
+            },
+            {
+              "nom": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الذكاء الاصطناعي: غوغل تطلق «جيميني هيليوم» الأسرع والأقل تكلفة",
+              "resume": "أطلقت غوغل عالميا «جيميني هيليوم»، وهو نموذج ذكاء اصطناعي يحل محل «جيميني 4 هيدروجين» الصادر الشهر الماضي. ووفقا لغوغل، فهو يستجيب بسرعة تصل إلى الضعف ويخفض تكلفة مهام البرمجة بنسبة 20 إلى 30 %، وهي أرقام لم يتم التحقق منها بشكل مستقل."
+            },
+            "en": {
+              "titre": "AI: Google launches Gemini Helium, faster and cheaper",
+              "resume": "Google launched Gemini Helium worldwide, an artificial intelligence model that replaces Gemini 4 Hydrogen, released last month. According to Google, it responds up to twice as fast and cuts the cost of programming tasks by 20 to 30%, figures not independently verified."
+            },
+            "es": {
+              "titre": "IA: Google lanza Gemini Helium, más rápido y más barato",
+              "resume": "Google lanzó en todo el mundo Gemini Helium, un modelo de inteligencia artificial que sustituye a Gemini 4 Hydrogen, lanzado el mes pasado. Según Google, responde hasta el doble de rápido y reduce entre un 20 y un 30 % el coste de las tareas de programación, cifras no verificadas de forma independiente."
+            }
+          }
+        },
+        {
+          "titre": "Nvidia : le conseil explique au Congrès le retour de Jensen Huang",
+          "resume": "Dans une lettre au sénateur Cory Booker rendue publique vendredi, le conseil d'administration de Nvidia explique pourquoi il a réintégré Jensen Huang comme PDG le 23 novembre, après sa démission. Il précise que des administrateurs ont parlé à de hauts responsables de l'administration Trump, mais pas de la réintégration.",
+          "statut": "confirme",
+          "categories": [
+            "economie",
+            "innovation"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "CBS News",
+              "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/"
+            },
+            {
+              "nom": "Quartz",
+              "url": "https://qz.com/nvidia-board-letter-congress-jensen-huang-reinstated-121826"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "إنفيديا: مجلس الإدارة يشرح للكونغرس عودة جنسن هوانغ",
+              "resume": "في رسالة إلى السيناتور كوري بوكر نشرت يوم الجمعة، يشرح مجلس إدارة إنفيديا سبب إعادة تعيين جنسن هوانغ رئيسا تنفيذيا في 23 نوفمبر بعد استقالته. ويوضح أن أعضاء في المجلس تحدثوا مع كبار المسؤولين في إدارة ترامب، ولكن ليس بشأن إعادة التعيين."
+            },
+            "en": {
+              "titre": "Nvidia: board explains Jensen Huang's return to Congress",
+              "resume": "In a letter to Senator Cory Booker made public on Friday, Nvidia's board explains why it reinstated Jensen Huang as CEO on November 23, after his resignation. It says directors spoke with senior Trump administration officials, but not about the reinstatement."
+            },
+            "es": {
+              "titre": "Nvidia: el consejo explica al Congreso el regreso de Jensen Huang",
+              "resume": "En una carta al senador Cory Booker hecha pública el viernes, el consejo de Nvidia explica por qué reincorporó a Jensen Huang como consejero delegado el 23 de noviembre, tras su dimisión. Precisa que algunos consejeros hablaron con altos cargos del gobierno de Trump, pero no sobre la reincorporación."
+            }
+          }
+        },
+        {
+          "titre": "Ariane 6 : le lancement du satellite météo Metop-SGB1 encore reporté",
+          "resume": "Arianespace a de nouveau reporté le vol d'Ariane 6 qui devait partir de Kourou dans la nuit de samedi à dimanche, à cause de vents défavorables en altitude. La nouvelle tentative est prévue le mardi 22 décembre à 1 h 36, heure de Paris, pour placer en orbite le satellite météo européen Metop-SGB1.",
+          "statut": "confirme",
+          "categories": [
+            "innovation"
+          ],
+          "pays": [
+            "FR",
+            "GF",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Arianespace",
+              "url": "https://newsroom.arianespace.com/vol-va272-lancement-reprogramme/"
+            },
+            {
+              "nom": "3News",
+              "url": "https://3news.com/tech/ariane-6-metop-sgb1-launch-scrubbed-winds"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "«أريان 6»: تأجيل جديد لإطلاق القمر الصناعي للأرصاد «ميتوب إس جي بي 1»",
+              "resume": "أجلت «أريانسبيس» مجددا رحلة «أريان 6» التي كان مقررا أن تنطلق من كورو ليلة السبت إلى الأحد، بسبب رياح غير مواتية على ارتفاعات عالية. والمحاولة الجديدة مقررة يوم الثلاثاء 22 ديسمبر على الساعة 1:36 بتوقيت باريس، لوضع القمر الصناعي الأوروبي للأرصاد «ميتوب إس جي بي 1» في مداره."
+            },
+            "en": {
+              "titre": "Ariane 6: launch of Metop-SGB1 weather satellite postponed again",
+              "resume": "Arianespace again postponed the Ariane 6 flight that was due to lift off from Kourou overnight from Saturday to Sunday, because of unfavorable high-altitude winds. The new attempt is set for Tuesday, December 22 at 1:36 a.m. Paris time, to put the European weather satellite Metop-SGB1 into orbit."
+            },
+            "es": {
+              "titre": "Ariane 6: nuevo aplazamiento del lanzamiento del satélite meteorológico Metop-SGB1",
+              "resume": "Arianespace volvió a aplazar el vuelo de Ariane 6 que debía despegar de Kurú en la noche del sábado al domingo, por vientos desfavorables en altura. El nuevo intento está previsto el martes 22 de diciembre a la 1:36, hora de París, para poner en órbita el satélite meteorológico europeo Metop-SGB1."
+            }
+          }
+        },
+        {
+          "titre": "États-Unis : l'espérance de vie atteint un record de 79,3 ans",
+          "resume": "Selon un rapport des CDC publié jeudi, l'espérance de vie à la naissance aux États-Unis a atteint 79,3 ans en 2025, un record, contre 79,0 ans en 2024. Les décès par surdose ont reculé de 13 %, mais la grippe et la pneumonie sont en hausse.",
+          "statut": "confirme",
+          "categories": [
+            "science_sante"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "CDC",
+              "url": "https://www.cdc.gov/nchs/pressroom/releases/20261217.html"
+            },
+            {
+              "nom": "AP (Yahoo)",
+              "url": "https://www.yahoo.com/news/us/articles/living-longer-us-life-expectancy-001208024.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الولايات المتحدة: متوسط العمر المتوقع يبلغ رقما قياسيا عند 79,3 سنة",
+              "resume": "وفقا لتقرير لمراكز مكافحة الأمراض نشر يوم الخميس، بلغ متوسط العمر المتوقع عند الولادة في الولايات المتحدة 79,3 سنة في 2025، وهو رقم قياسي، مقابل 79,0 سنة في 2024. وتراجعت الوفيات بسبب الجرعات الزائدة بنسبة 13 %، لكن الإنفلونزا والالتهاب الرئوي في ارتفاع."
+            },
+            "en": {
+              "titre": "United States: life expectancy reaches a record 79.3 years",
+              "resume": "According to a CDC report released Thursday, life expectancy at birth in the United States reached 79.3 years in 2025, a record, up from 79.0 years in 2024. Overdose deaths fell by 13%, but flu and pneumonia are on the rise."
+            },
+            "es": {
+              "titre": "Estados Unidos: la esperanza de vida alcanza un récord de 79,3 años",
+              "resume": "Según un informe de los CDC publicado el jueves, la esperanza de vida al nacer en Estados Unidos alcanzó 79,3 años en 2025, un récord, frente a 79,0 años en 2024. Las muertes por sobredosis bajaron un 13 %, pero la gripe y la neumonía van en aumento."
+            }
+          }
+        },
+        {
+          "titre": "Cancer de la vessie : premiers signes encourageants pour le vaccin ARNm de Moderna et Merck",
+          "resume": "Moderna et Merck ont annoncé qu'une analyse intermédiaire d'un essai de phase 2 suggère que leur vaccin ARNm personnalisé, associé au Keytruda, pourrait retarder la récidive d'un cancer de la vessie à haut risque. Aucun chiffre n'a encore été publié et l'essai se poursuit.",
+          "statut": "confirme",
+          "categories": [
+            "science_sante"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+            },
+            {
+              "nom": "Washington Post",
+              "url": "https://www.washingtonpost.com/health/2026/12/18/vaccine-shows-promise-treating-bladder-cancer-developers-say/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "سرطان المثانة: مؤشرات أولى مشجعة للقاح الحمض النووي الريبي من «موديرنا» و«ميرك»",
+              "resume": "أعلنت موديرنا وميرك أن تحليلا مرحليا لتجربة من المرحلة الثانية يشير إلى أن لقاحهما المخصص بتقنية الحمض النووي الريبي المرسال، مع دواء كيترودا، قد يؤخر عودة سرطان المثانة عالي الخطورة. ولم تنشر أي أرقام بعد، والتجربة مستمرة."
+            },
+            "en": {
+              "titre": "Bladder cancer: early encouraging signs for Moderna and Merck's mRNA vaccine",
+              "resume": "Moderna and Merck announced that an interim analysis of a phase 2 trial suggests their personalized mRNA vaccine, combined with Keytruda, could delay the recurrence of high-risk bladder cancer. No figures have been published yet and the trial is continuing."
+            },
+            "es": {
+              "titre": "Cáncer de vejiga: primeras señales alentadoras para la vacuna ARNm de Moderna y Merck",
+              "resume": "Moderna y Merck anunciaron que un análisis intermedio de un ensayo de fase 2 sugiere que su vacuna ARNm personalizada, combinada con Keytruda, podría retrasar la reaparición de un cáncer de vejiga de alto riesgo. Aún no se han publicado cifras y el ensayo continúa."
+            }
+          }
+        },
+        {
+          "titre": "Silicose : la Californie interdit la taille et la pose de comptoirs en quartz",
+          "resume": "Le conseil californien des normes de santé et sécurité au travail a voté à l'unanimité une règle d'urgence, une première aux États-Unis, qui interdit de fabriquer et poser de la pierre artificielle contenant au moins 1 % de silice cristalline. Cette poussière a rendu malades des centaines de travailleurs de l'État.",
+          "statut": "confirme",
+          "categories": [
+            "science_sante",
+            "environnement"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "DIR Californie",
+              "url": "https://www.dir.ca.gov/DIRNews/2026/2026-104.html"
+            },
+            {
+              "nom": "Quartz",
+              "url": "https://qz.com/california-board-bans-quartz-countertops-silicosis-121726"
+            },
+            {
+              "nom": "NPR",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-6078493/california-state-regulators-vote-to-ban-engineered-stone"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "السحار السيليسي: كاليفورنيا تحظر قص وتركيب أسطح الكوارتز",
+              "resume": "صوت مجلس معايير الصحة والسلامة المهنية في كاليفورنيا بالإجماع على قاعدة طارئة، هي الأولى في الولايات المتحدة، تحظر تصنيع وتركيب الحجر الاصطناعي الذي يحتوي على 1 % على الأقل من السيليكا البلورية. وقد تسبب هذا الغبار في مرض مئات العمال في الولاية."
+            },
+            "en": {
+              "titre": "Silicosis: California bans cutting and installing quartz countertops",
+              "resume": "California's occupational safety and health standards board unanimously voted for an emergency rule, a first in the United States, banning the fabrication and installation of engineered stone containing at least 1% crystalline silica. This dust has sickened hundreds of workers in the state."
+            },
+            "es": {
+              "titre": "Silicosis: California prohíbe cortar e instalar encimeras de cuarzo",
+              "resume": "La junta de normas de salud y seguridad laboral de California aprobó por unanimidad una norma de emergencia, la primera en Estados Unidos, que prohíbe fabricar e instalar piedra artificial con al menos un 1 % de sílice cristalina. Este polvo ha enfermado a cientos de trabajadores del estado."
+            }
+          }
+        },
+        {
+          "titre": "États-Unis : 2026 en voie d'être l'année la plus chaude jamais mesurée",
+          "resume": "Selon les données de la NOAA, la température moyenne de 2026 dans les 48 États contigus dépasse d'environ 0,55 °C le record de 2024, après l'automne le plus chaud jamais mesuré. Selon Climate Central, le puissant El Niño n'explique qu'une partie de cette chaleur.",
+          "statut": "une_source",
+          "categories": [
+            "environnement"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "WGLT (NPR)",
+              "url": "https://www.wglt.org/2026-12-18/heat-record-climate-change-el-nino-weather"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الولايات المتحدة: 2026 في طريقها لتكون أحر سنة مسجلة على الإطلاق",
+              "resume": "وفقا لبيانات الإدارة الوطنية للمحيطات والغلاف الجوي، يتجاوز متوسط حرارة 2026 في الولايات الـ48 المتجاورة الرقم القياسي لعام 2024 بنحو 0,55 درجة مئوية، بعد أحر خريف مسجل على الإطلاق. ووفقا لـ«كلايمت سنترال»، لا تفسر ظاهرة إل نينيو القوية سوى جزء من هذه الحرارة."
+            },
+            "en": {
+              "titre": "United States: 2026 on track to be the hottest year on record",
+              "resume": "According to NOAA data, the average 2026 temperature in the 48 contiguous states exceeds the 2024 record by about 0.55°C, after the hottest fall on record. According to Climate Central, the powerful El Niño explains only part of this heat."
+            },
+            "es": {
+              "titre": "Estados Unidos: 2026 camino de ser el año más caluroso jamás medido",
+              "resume": "Según los datos de la NOAA, la temperatura media de 2026 en los 48 estados contiguos supera en unos 0,55 °C el récord de 2024, tras el otoño más caluroso jamás medido. Según Climate Central, el potente El Niño solo explica una parte de este calor."
+            }
+          }
+        },
+        {
+          "titre": "Bitcoin : rebond de 7 % samedi, mais semaine encore négative",
+          "resume": "Le bitcoin a bondi d'environ 7 % samedi jusqu'à près de 47 300 $US, porté par des rachats forcés de positions vendeuses, avant de revenir vers 46 600 $US dimanche matin. Il reste environ 63 % sous son record de 126 080 $US.",
+          "statut": "une_source",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+            },
+            {
+              "nom": "FinanceFeeds",
+              "url": "https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بيتكوين: ارتداد بنسبة 7 % يوم السبت لكن الأسبوع يبقى سلبيا",
+              "resume": "قفز البيتكوين بنحو 7 % يوم السبت إلى قرابة 47300 دولار، مدفوعا بعمليات إغلاق قسرية لمراكز البيع، قبل أن يعود إلى نحو 46600 دولار صباح الأحد. ولا يزال أدنى بنحو 63 % من رقمه القياسي البالغ 126080 دولارا."
+            },
+            "en": {
+              "titre": "Bitcoin: 7% rebound on Saturday, but the week is still negative",
+              "resume": "Bitcoin jumped about 7% on Saturday to nearly US$47,300, driven by forced short covering, before falling back to around US$46,600 on Sunday morning. It remains about 63% below its record of US$126,080."
+            },
+            "es": {
+              "titre": "Bitcoin: rebote del 7 % el sábado, pero la semana sigue en negativo",
+              "resume": "El bitcoin subió cerca de un 7 % el sábado hasta casi 47.300 $, impulsado por cierres forzosos de posiciones cortas, antes de volver a unos 46.600 $ el domingo por la mañana. Sigue cerca de un 63 % por debajo de su récord de 126.080 $."
+            }
+          }
+        },
+        {
+          "titre": "Bourse de Toronto : légère hausse sur la semaine pour le S&P/TSX",
+          "resume": "Le S&P/TSX a terminé la semaine à 34 779,31 points, en hausse d'environ 0,2 % par rapport au vendredi précédent, après un début de semaine en baisse et trois séances de gains menées par l'énergie, la techno et les télécoms. L'indice gagne environ 10 % depuis janvier.",
+          "statut": "une_source",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "ad-hoc-news",
+              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-tsx-composite-closes-0-72-prozent-higher-at-34-779-31-on-friday/70687651"
+            },
+            {
+              "nom": "Motley Fool Canada",
+              "url": "https://www.fool.ca/2026/12/18/tsx-today-canadian-stocks-erase-weekly-losses-as-a-year-end-rally-builds/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بورصة تورنتو: ارتفاع طفيف خلال الأسبوع لمؤشر «إس آند بي/تي إس إكس»",
+              "resume": "أنهى مؤشر «إس آند بي/تي إس إكس» الأسبوع عند 34779,31 نقطة، مرتفعا بنحو 0,2 % مقارنة بالجمعة السابقة، بعد بداية أسبوع متراجعة وثلاث جلسات من المكاسب قادتها الطاقة والتكنولوجيا والاتصالات. ويرتفع المؤشر بنحو 10 % منذ يناير."
+            },
+            "en": {
+              "titre": "Toronto Stock Exchange: slight weekly gain for the S&P/TSX",
+              "resume": "The S&P/TSX ended the week at 34,779.31 points, up about 0.2% from the previous Friday, after a lower start to the week and three sessions of gains led by energy, tech and telecoms. The index is up about 10% since January."
+            },
+            "es": {
+              "titre": "Bolsa de Toronto: ligera subida semanal del S&P/TSX",
+              "resume": "El S&P/TSX cerró la semana en 34.779,31 puntos, con una subida de alrededor del 0,2 % respecto al viernes anterior, tras un inicio de semana a la baja y tres sesiones de ganancias lideradas por la energía, la tecnología y las telecomunicaciones. El índice gana cerca de un 10 % desde enero."
+            }
+          }
+        },
+        {
+          "titre": "LNH : McDavid atteint 1 300 points et fait gagner les Oilers en prolongation",
+          "resume": "Connor McDavid a marqué après 47 secondes de prolongation, sur une passe de Leon Draisaitl, et les Oilers ont battu le Mammoth de l'Utah 3-2 samedi. C'est son 1 300e point en carrière, en 832 matchs; seuls Wayne Gretzky et Mario Lemieux y sont arrivés plus vite.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "CA",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "NHL.com",
+              "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026"
+            },
+            {
+              "nom": "La Presse canadienne (CP24)",
+              "url": "https://www.cp24.com/news/sports/2026/12/19/mcdavid-scores-overtime-winner-to-give-oilers-a-3-2-win-over-mammoth/"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "TSN : Mammoth 2, Oilers 3 (prolongation)",
+              "url": "https://www.tsn.ca/nhl/video/2026/12/20/nhl-mammoth-2-oilers-3-ot/"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "دوري الهوكي: ماكديفيد يبلغ 1300 نقطة ويقود أويلرز للفوز في الوقت الإضافي",
+              "resume": "سجل كونور ماكديفيد بعد 47 ثانية من الوقت الإضافي، بتمريرة من ليون درايسايتل، وفاز أويلرز على يوتا ماموث 3-2 يوم السبت. وهي نقطته رقم 1300 في مسيرته، خلال 832 مباراة، ولم يبلغها أسرع منه سوى واين غريتزكي وماريو لوميو."
+            },
+            "en": {
+              "titre": "NHL: McDavid reaches 1,300 points and wins it for the Oilers in overtime",
+              "resume": "Connor McDavid scored 47 seconds into overtime, on a pass from Leon Draisaitl, and the Oilers beat the Utah Mammoth 3-2 on Saturday. It is his 1,300th career point, in 832 games; only Wayne Gretzky and Mario Lemieux got there faster."
+            },
+            "es": {
+              "titre": "NHL: McDavid llega a 1.300 puntos y da la victoria a los Oilers en la prórroga",
+              "resume": "Connor McDavid marcó a los 47 segundos de la prórroga, con pase de Leon Draisaitl, y los Oilers vencieron 3-2 al Utah Mammoth el sábado. Es su punto número 1.300 en su carrera, en 832 partidos; solo Wayne Gretzky y Mario Lemieux lo lograron más rápido."
+            }
+          }
+        },
+        {
+          "titre": "NFL : Josh Allen lance quatre passes de touché, les Bills champions de l'AFC Est",
+          "resume": "Samedi, les Bills de Buffalo ont battu les Bears de Chicago 34-28 dans un duel d'équipes à 11-2, grâce à quatre passes de touché de Josh Allen. Buffalo (12-2) s'assure un 6e titre de division en 7 ans et met fin à la série de huit victoires de Chicago.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "AP (ABC News)",
+              "url": "https://abcnews.com/Sports/wireStory/josh-allen-throws-4-td-passes-bills-clinch-139069415"
+            },
+            {
+              "nom": "ESPN",
+              "url": "https://www.espn.com/nfl/recap?gameId=401873126"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كرة القدم الأمريكية: جوش ألين يمرر أربع تمريرات هدف وبيلز يحرز لقب قسم شرق المؤتمر الأمريكي",
+              "resume": "فاز بوفالو بيلز يوم السبت على شيكاغو بيرز 34-28 في مواجهة بين فريقين بسجل 11-2، بفضل أربع تمريرات هدف من جوش ألين. وضمن بوفالو (12-2) لقبه السادس في القسم خلال 7 سنوات، وأنهى سلسلة من ثمانية انتصارات لشيكاغو."
+            },
+            "en": {
+              "titre": "NFL: Josh Allen throws four TD passes as the Bills clinch the AFC East",
+              "resume": "On Saturday, the Buffalo Bills beat the Chicago Bears 34-28 in a duel of 11-2 teams, thanks to four touchdown passes from Josh Allen. Buffalo (12-2) clinches a 6th division title in 7 years and ends Chicago's eight-game winning streak."
+            },
+            "es": {
+              "titre": "NFL: Josh Allen lanza cuatro pases de touchdown y los Bills ganan la AFC Este",
+              "resume": "El sábado, los Buffalo Bills vencieron 34-28 a los Chicago Bears en un duelo de equipos con 11-2, gracias a cuatro pases de touchdown de Josh Allen. Buffalo (12-2) se asegura su 6.º título de división en 7 años y corta la racha de ocho victorias de Chicago."
+            }
+          }
+        },
+        {
+          "titre": "Ski alpin : la météo annule la descente de Val Gardena et un super-G à Saint-Moritz",
+          "resume": "Samedi, la descente masculine de Val Gardena a été annulée à cause d'un épais brouillard, au lendemain de l'annulation du super-G, et le deuxième super-G féminin de Saint-Moritz a été annulé à cause de fortes chutes de neige. Les hommes enchaînent dimanche avec un slalom géant à Alta Badia.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "IT",
+            "CH"
+          ],
+          "sources": [
+            {
+              "nom": "AP (Yahoo Sports)",
+              "url": "https://sports.yahoo.com/olympics/articles/heavy-snow-world-cup-ski-111307562.html"
+            },
+            {
+              "nom": "Ski Racing",
+              "url": "https://skiracing.com/val-gardena-downhill-cancellation-december-19-2026/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "التزلج الألبي: الطقس يلغي سباق الانحدار في فال غاردينا وسباق سوبر جي في سانت موريتز",
+              "resume": "ألغي يوم السبت سباق الانحدار للرجال في فال غاردينا بسبب ضباب كثيف، غداة إلغاء سباق السوبر جي، كما ألغي سباق السوبر جي الثاني للسيدات في سانت موريتز بسبب تساقط كثيف للثلوج. ويواصل الرجال يوم الأحد بسباق التعرج العملاق في ألتا باديا."
+            },
+            "en": {
+              "titre": "Alpine skiing: weather cancels the Val Gardena downhill and a super-G in St. Moritz",
+              "resume": "On Saturday, the men's downhill in Val Gardena was canceled because of thick fog, a day after the super-G was canceled, and the second women's super-G in St. Moritz was canceled because of heavy snowfall. The men continue on Sunday with a giant slalom in Alta Badia."
+            },
+            "es": {
+              "titre": "Esquí alpino: el tiempo anula el descenso de Val Gardena y un supergigante en Saint-Moritz",
+              "resume": "El sábado, el descenso masculino de Val Gardena se anuló por una densa niebla, un día después de la anulación del supergigante, y el segundo supergigante femenino de Saint-Moritz se anuló por fuertes nevadas. Los hombres siguen el domingo con un eslalon gigante en Alta Badia."
+            }
+          }
+        },
+        {
+          "titre": "Les Rolling Stones fêtent les 83 ans de Keith Richards avec un nouveau clip",
+          "resume": "Le jour des 83 ans de Keith Richards, vendredi, les Rolling Stones ont publié le clip de « Beautiful Delilah », une reprise acoustique de Chuck Berry qui clôt leur album « Foreign Tongues ». On y voit Mick Jagger et Keith Richards aux guitares 12 cordes, mêlés à des images d'archives.",
+          "statut": "confirme",
+          "categories": [
+            "musique",
+            "people"
+          ],
+          "pays": [
+            "GB",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "PA (Irish News)",
+              "url": "https://www.irishnews.com/entertainment/rolling-stones-release-new-music-video-to-mark-keith-richards-83rd-birthday-LIBGWACS2NNUVBRCXHYISSSXUU/"
+            },
+            {
+              "nom": "Billboard (Yahoo)",
+              "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/rolling-stones-celebrate-keith-richards-172612966.html"
+            },
+            {
+              "nom": "Relix",
+              "url": "https://relix.com/news/detail/the-rolling-stones-celebrate-keith-richards-birthday-with-new-video"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "The Rolling Stones : Beautiful Delilah (vidéo officielle)",
+              "url": "https://www.youtube.com/watch?v=7VRUFIcdvgs"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "فرقة رولينغ ستونز تحتفل بعيد ميلاد كيث ريتشاردز الـ83 بفيديو كليب جديد",
+              "resume": "في يوم بلوغ كيث ريتشاردز 83 عاما، الجمعة، نشرت فرقة رولينغ ستونز فيديو أغنية «بيوتيفل ديلايلا»، وهي نسخة صوتية من أغنية لتشاك بيري تختتم ألبومهم «فورين تانغز». ويظهر فيه ميك جاغر وكيث ريتشاردز بالقيثارات ذات 12 وترا، مع لقطات أرشيفية."
+            },
+            "en": {
+              "titre": "The Rolling Stones mark Keith Richards' 83rd birthday with a new video",
+              "resume": "On Keith Richards' 83rd birthday, Friday, the Rolling Stones released the video for \"Beautiful Delilah\", an acoustic Chuck Berry cover that closes their album \"Foreign Tongues\". It shows Mick Jagger and Keith Richards on 12-string guitars, mixed with archive footage."
+            },
+            "es": {
+              "titre": "Los Rolling Stones celebran los 83 años de Keith Richards con un nuevo videoclip",
+              "resume": "El día del 83 cumpleaños de Keith Richards, el viernes, los Rolling Stones publicaron el videoclip de «Beautiful Delilah», una versión acústica de Chuck Berry que cierra su álbum «Foreign Tongues». En él aparecen Mick Jagger y Keith Richards con guitarras de 12 cuerdas, mezclados con imágenes de archivo."
+            }
+          }
+        },
+        {
+          "titre": "Jeux vidéo : « Until Dawn 2 » est terminé et sortira le 28 janvier",
+          "resume": "Le studio Firesprite a annoncé que « Until Dawn 2 », exclusivité PS5, est « gold » : le développement est fini et la fabrication des copies physiques commence. La sortie est maintenue au 28 janvier 2027.",
+          "statut": "confirme",
+          "categories": [
+            "jeux_video"
+          ],
+          "pays": [
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Insider Gaming",
+              "url": "https://insider-gaming.com/until-dawn-2-out-of-development-getting-ready-for-physical-release/"
+            },
+            {
+              "nom": "Gamemeca",
+              "url": "https://www.gamemeca.com/en/view.php?gid=1785914"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ألعاب الفيديو: «أنتيل داون 2» اكتملت وستصدر في 28 يناير",
+              "resume": "أعلن استوديو فايرسبرايت أن لعبة «أنتيل داون 2»، الحصرية على بلايستيشن 5، أصبحت جاهزة: اكتمل تطويرها وبدأ تصنيع النسخ المادية. ويبقى موعد صدورها في 28 يناير 2027."
+            },
+            "en": {
+              "titre": "Video games: \"Until Dawn 2\" is finished and will launch on January 28",
+              "resume": "Studio Firesprite announced that \"Until Dawn 2\", a PS5 exclusive, has gone \"gold\": development is finished and production of physical copies is beginning. The release remains set for January 28, 2027."
+            },
+            "es": {
+              "titre": "Videojuegos: «Until Dawn 2» está terminado y saldrá el 28 de enero",
+              "resume": "El estudio Firesprite anunció que «Until Dawn 2», exclusivo de PS5, ya es «gold»: el desarrollo ha terminado y comienza la fabricación de las copias físicas. El lanzamiento se mantiene el 28 de enero de 2027."
+            }
+          }
+        },
+        {
+          "titre": "Fortnite annule sa collaboration avec Palworld",
+          "resume": "Epic Games a annulé à la dernière minute la collaboration prévue entre Fortnite et Palworld et a retiré Palworld de l'Epic Games Store trois jours après son arrivée, en expliquant avoir fait « une erreur ». Les acheteurs sont remboursés et gardent le jeu; aucune raison précise n'a été donnée.",
+          "statut": "une_source",
+          "categories": [
+            "jeux_video",
+            "tendances"
+          ],
+          "pays": [
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Gaming Route",
+              "url": "https://gamingroute.com/fortnite-palworld-collab-cancelled/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "«فورتنايت» تلغي تعاونها مع «بالوورلد»",
+              "resume": "ألغت إبيك غيمز في اللحظة الأخيرة التعاون المقرر بين فورتنايت وبالوورلد، وسحبت بالوورلد من متجر إبيك غيمز بعد ثلاثة أيام من وصولها، موضحة أنها ارتكبت «خطأ». ويتم تعويض المشترين مع احتفاظهم باللعبة، ولم يقدم أي سبب محدد."
+            },
+            "en": {
+              "titre": "Fortnite cancels its Palworld collaboration",
+              "resume": "Epic Games canceled the planned Fortnite x Palworld collaboration at the last minute and removed Palworld from the Epic Games Store three days after its arrival, saying it had made \"a mistake\". Buyers are refunded and keep the game; no specific reason was given."
+            },
+            "es": {
+              "titre": "Fortnite cancela su colaboración con Palworld",
+              "resume": "Epic Games canceló a última hora la colaboración prevista entre Fortnite y Palworld y retiró Palworld de la Epic Games Store tres días después de su llegada, explicando que había cometido «un error». Los compradores reciben el reembolso y conservan el juego; no se dio ninguna razón concreta."
+            }
+          }
+        },
+        {
+          "titre": "Tendances : les moments viraux de 2026 selon YPulse",
+          "resume": "Le cabinet YPulse, spécialisé dans les jeunes, a publié son palmarès des 10 moments viraux de 2026 sur les réseaux sociaux. On y trouve notamment le son des « saxophones inquiétants », « Fruit Love Island », « Knicks in four » et la mode du « maxxing ».",
+          "statut": "une_source",
+          "categories": [
+            "tendances"
+          ],
+          "pays": [
+            "US",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "YPulse",
+              "url": "https://www.ypulse.com/article/2026/12/18/the-top-10-viral-moments-of-2026/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الترندات: أبرز اللحظات الرائجة في 2026 حسب «واي بالس»",
+              "resume": "نشرت مؤسسة واي بالس المتخصصة في الشباب قائمتها لأبرز 10 لحظات انتشرت على شبكات التواصل في 2026. ومن بينها مقطع «الساكسفونات المقلقة» و«فروت لاف آيلاند» و«نيكس إن فور» وموضة «الماكسينغ»."
+            },
+            "en": {
+              "titre": "Trends: 2026's viral moments according to YPulse",
+              "resume": "Youth research firm YPulse published its ranking of the top 10 viral social media moments of 2026. It includes the \"ominous saxophones\" sound, \"Fruit Love Island\", \"Knicks in four\" and the \"maxxing\" trend."
+            },
+            "es": {
+              "titre": "Tendencias: los momentos virales de 2026 según YPulse",
+              "resume": "La consultora YPulse, especializada en jóvenes, publicó su lista de los 10 momentos virales de 2026 en redes sociales. Incluye el sonido de los «saxofones inquietantes», «Fruit Love Island», «Knicks in four» y la moda del «maxxing»."
+            }
+          }
+        },
+        {
+          "titre": "Premier League : Arsenal reçoit Manchester United ce dimanche",
+          "resume": "Le meneur Arsenal accueille Manchester United dimanche à 16 h 30 GMT à l'Emirates Stadium, après la victoire de Liverpool qui est revenu à cinq points. Plus tôt dans la journée, Brighton reçoit Ipswich, Nottingham Forest affronte Everton et Sunderland reçoit Crystal Palace.",
+          "statut": "une_source",
+          "categories": [
+            "football"
+          ],
+          "pays": [
+            "GB"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الإنجليزي: أرسنال يستقبل مانشستر يونايتد هذا الأحد",
+              "resume": "يستقبل المتصدر أرسنال مانشستر يونايتد يوم الأحد على الساعة 16:30 بتوقيت غرينتش على ملعب الإمارات، بعد فوز ليفربول الذي اقترب إلى خمس نقاط. وفي وقت سابق من اليوم، يستقبل برايتون إيبسويتش، ويواجه نوتنغهام فورست إيفرتون، ويستقبل سندرلاند كريستال بالاس."
+            },
+            "en": {
+              "titre": "Premier League: Arsenal host Manchester United this Sunday",
+              "resume": "Leaders Arsenal host Manchester United on Sunday at 4:30 p.m. GMT at the Emirates Stadium, after Liverpool's win brought them within five points. Earlier in the day, Brighton host Ipswich, Nottingham Forest face Everton and Sunderland host Crystal Palace."
+            },
+            "es": {
+              "titre": "Premier League: el Arsenal recibe al Manchester United este domingo",
+              "resume": "El líder Arsenal recibe al Manchester United el domingo a las 16:30 GMT en el Emirates Stadium, tras la victoria del Liverpool, que se acercó a cinco puntos. Antes, el Brighton recibe al Ipswich, el Nottingham Forest se mide al Everton y el Sunderland recibe al Crystal Palace."
+            }
+          }
+        },
+        {
+          "titre": "Maintien de la paix : le Maroc a formé des cadres de 13 pays à Rabat",
+          "resume": "Du 7 au 18 décembre, Rabat a accueilli une formation au maintien de la paix pour des cadres militaires et de sécurité de 13 pays, organisée par le Maroc avec l'ONU et la France.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "MA",
+            "FR",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Hespress",
+              "url": "https://fr.hespress.com/501133-maintien-de-la-paix-le-maroc-forme-des-cadres-militaires-et-securitaires-de-13-pays-a-rabat.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "حفظ السلام: المغرب يكون أطرا من 13 دولة في الرباط",
+              "resume": "احتضنت الرباط من 7 إلى 18 ديسمبر دورة تكوينية في حفظ السلام لفائدة أطر عسكرية وأمنية من 13 دولة، نظمها المغرب بالتعاون مع الأمم المتحدة وفرنسا."
+            },
+            "en": {
+              "titre": "Peacekeeping: Morocco trained officers from 13 countries in Rabat",
+              "resume": "From December 7 to 18, Rabat hosted peacekeeping training for military and security officers from 13 countries, organized by Morocco with the UN and France."
+            },
+            "es": {
+              "titre": "Mantenimiento de la paz: Marruecos formó a mandos de 13 países en Rabat",
+              "resume": "Del 7 al 18 de diciembre, Rabat acogió una formación en mantenimiento de la paz para mandos militares y de seguridad de 13 países, organizada por Marruecos con la ONU y Francia."
+            }
+          }
+        },
+        {
+          "titre": "Steam : Valve refuse les événements de démos qui voulaient remplacer le Next Fest de février",
+          "resume": "Après avoir annulé le Steam Next Fest de février 2027 à cause d'un trop grand nombre de soumissions, Valve n'approuvera pas les événements de démos organisés par d'autres pour combler le vide, selon Kotaku. Le prochain Next Fest est prévu en juin 2027.",
+          "statut": "une_source",
+          "categories": [
+            "jeux_video"
+          ],
+          "pays": [
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "VGC (annulation)",
+              "url": "https://www.videogameschronicle.com/news/valve-has-cancelled-its-february-2027-steam-next-fest-so-it-can-take-time-to-improve-how-it-works/"
+            },
+            {
+              "nom": "Gaming Route",
+              "url": "https://gamingroute.com/gaming-news-today-december-18-2026/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ستيم: فالف ترفض فعاليات العروض التجريبية البديلة لمهرجان «نكست فست» في فبراير",
+              "resume": "بعد إلغاء مهرجان ستيم «نكست فست» لشهر فبراير 2027 بسبب كثرة الطلبات، لن توافق فالف على فعاليات العروض التجريبية التي ينظمها آخرون لسد الفراغ، حسب موقع كوتاكو. والمهرجان المقبل مقرر في يونيو 2027."
+            },
+            "en": {
+              "titre": "Steam: Valve rejects demo events aiming to replace February's Next Fest",
+              "resume": "After canceling the February 2027 Steam Next Fest due to too many submissions, Valve will not approve demo events organized by others to fill the gap, according to Kotaku. The next Next Fest is scheduled for June 2027."
+            },
+            "es": {
+              "titre": "Steam: Valve rechaza los eventos de demos que querían sustituir al Next Fest de febrero",
+              "resume": "Tras cancelar el Steam Next Fest de febrero de 2027 por un exceso de solicitudes, Valve no aprobará los eventos de demos organizados por otros para llenar el vacío, según Kotaku. El próximo Next Fest está previsto en junio de 2027."
+            }
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "intro": "L'ONU se prépare à nommer une secrétaire générale par intérim et approuve le départ des Casques bleus du Liban. Au Maroc : TMSA devient l'actionnaire majoritaire de Marsa Maroc et une nouvelle alerte neige est lancée. Aussi : départ canon pour « Avengers: Doomsday », Wall Street en hausse, première Coupe MLS pour Vancouver et suspension de la ministre québécoise Anne Nguyen.",
       "traductions": {
