@@ -1,6 +1,1932 @@
 {
   "jours": [
     {
+      "date": "2026-12-21",
+      "intro": "Record historique au box-office pour « Avengers: Doomsday » et Arsenal bat Manchester United 3-2. Au Maroc : défaite du Raja au Caire, le COD Meknès tombe à Agadir et Ryanair annonce un Dublin-Tanger. Aussi : Kyiv dit avoir coupé la voie ferrée du pont de Crimée et le Brent repasse au-dessus de 90 $US.",
+      "traductions": {
+        "ar": {
+          "intro": "رقم قياسي تاريخي في شباك التذاكر لفيلم «أفنجرز: دومزداي»، وأرسنال يفوز على مانشستر يونايتد 3-2. في المغرب: هزيمة الرجاء في القاهرة، وسقوط النادي المكناسي في أكادير، وريان إير تعلن عن خط دبلن-طنجة. وأيضا: كييف تقول إنها قطعت خط السكة الحديدية على جسر القرم، وخام برنت يعود فوق 90 دولارا."
+        },
+        "en": {
+          "intro": "A historic box-office record for \"Avengers: Doomsday\" and Arsenal beat Manchester United 3-2. In Morocco: Raja lose in Cairo, COD Meknès fall in Agadir and Ryanair announces a Dublin-Tangier route. Also: Kyiv says it has cut the Crimean Bridge railway and Brent crude climbs back above US$90."
+        },
+        "es": {
+          "intro": "Récord histórico de taquilla para «Avengers: Doomsday» y el Arsenal gana 3-2 al Manchester United. En Marruecos: derrota del Raja en El Cairo, el COD Meknès cae en Agadir y Ryanair anuncia una ruta Dublín-Tánger. Además: Kiev dice haber cortado la vía férrea del puente de Crimea y el Brent vuelve a superar los 90 dólares."
+        }
+      },
+      "items": [
+        {
+          "titre": "Box-office : « Avengers: Doomsday » signe le plus gros premier week-end de l'histoire en Amérique du Nord avec 365 M$ US",
+          "resume": "Selon les estimations de Disney publiées dimanche, « Avengers: Doomsday » a récolté environ 365 M$ US aux États-Unis et au Canada, battant le record de « Spider-Man: Brand New Day » (environ 360 M$ US). Avec 610 M$ US ailleurs dans le monde, le film totalise 975 M$ US, le deuxième meilleur démarrage mondial après « Avengers: Endgame », malgré une note B du public (CinemaScore).",
+          "statut": "confirme",
+          "categories": [
+            "films"
+          ],
+          "pays": [
+            "US",
+            "CA",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "ABC News",
+              "url": "https://abcnews.com/GMA/Culture/avengers-doomsday-breaks-box-office-records/story?id=139078702"
+            },
+            {
+              "nom": "Variety (via Yahoo)",
+              "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-shatters-163843420.html"
+            },
+            {
+              "nom": "TheWrap",
+              "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "شباك التذاكر: فيلم « Avengers: Doomsday » يحقق أكبر عطلة افتتاحية في تاريخ أمريكا الشمالية بـ365 مليون دولار",
+              "resume": "وفق تقديرات ديزني المنشورة يوم الأحد، حقق فيلم « Avengers: Doomsday » نحو 365 مليون دولار في الولايات المتحدة وكندا، محطما رقم « Spider-Man: Brand New Day » (نحو 360 مليون دولار). ومع 610 ملايين دولار في بقية العالم، يبلغ مجموع إيراداته 975 مليون دولار، وهي ثاني أفضل انطلاقة عالمية بعد « Avengers: Endgame »، رغم حصوله على تقييم B من الجمهور (CinemaScore)."
+            },
+            "en": {
+              "titre": "Box office: \"Avengers: Doomsday\" posts the biggest opening weekend in North American history with US$365M",
+              "resume": "According to Disney estimates released Sunday, \"Avengers: Doomsday\" earned about US$365M in the United States and Canada, beating the record of \"Spider-Man: Brand New Day\" (about US$360M). With US$610M elsewhere in the world, the film totals US$975M, the second-best global opening after \"Avengers: Endgame\", despite a B grade from audiences (CinemaScore)."
+            },
+            "es": {
+              "titre": "Taquilla: «Avengers: Doomsday» logra el mayor fin de semana de estreno de la historia en Norteamérica con 365 M$ US",
+              "resume": "Según las estimaciones de Disney publicadas el domingo, «Avengers: Doomsday» recaudó unos 365 M$ US en Estados Unidos y Canadá, superando el récord de «Spider-Man: Brand New Day» (unos 360 M$ US). Con 610 M$ US en el resto del mundo, la película suma 975 M$ US, el segundo mejor estreno mundial después de «Avengers: Endgame», pese a una nota B del público (CinemaScore)."
+            }
+          }
+        },
+        {
+          "titre": "Premier League : Arsenal bat Manchester United 3-2 et le laisse dernier à Noël",
+          "resume": "À l'Emirates, Arsenal a battu Manchester United 3-2 dimanche grâce à Tzolis, Hincapié et Havertz, malgré un doublé de Bruno Fernandes (dont un penalty accordé après visionnage de la VAR). Les Gunners reprennent six points d'avance sur Manchester City, tandis que l'équipe de Mauricio Pochettino passera Noël au dernier rang (11 points), une première pour le club depuis 1936. Plus tôt, Brighton a écrasé Ipswich 4-0 et grimpe au 3e rang.",
+          "statut": "confirme",
+          "categories": [
+            "football",
+            "sport"
+          ],
+          "pays": [
+            "GB"
+          ],
+          "sources": [
+            {
+              "nom": "Sky Sports",
+              "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/6245078974125928232"
+            },
+            {
+              "nom": "Manchester United (site officiel)",
+              "url": "https://www.manutd.com/en/news/report-arsenal-v-united-20-dec-2026"
+            },
+            {
+              "nom": "ESPN",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401878739"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "Sky Sports : Arsenal 3-2 Manchester United, Premier League highlights",
+              "url": "https://www.skysports.com/football/video/13626255/arsenal-3-2-manchester-united-premier-league-highlights"
+            },
+            {
+              "nom": "beIN Sports : Arsenal beat Man Utd 3-2",
+              "url": "https://www.beinsports.com/en-mena/football/premier-league/articles-video/arsenal-vs-manchester-united-match-highlights-2026-12-20"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الإنجليزي: أرسنال يهزم مانشستر يونايتد 3-2 ويتركه في المركز الأخير في عيد الميلاد",
+              "resume": "على ملعب الإمارات، فاز أرسنال على مانشستر يونايتد 3-2 يوم الأحد بفضل تسوليس وهينكابيي وهافيرتز، رغم ثنائية برونو فرنانديز (منها ركلة جزاء احتُسبت بعد مراجعة تقنية الفيديو). واستعاد المدفعجية تقدمهم بست نقاط على مانشستر سيتي، بينما سيقضي فريق ماوريسيو بوكيتينو عيد الميلاد في المركز الأخير (11 نقطة)، وهي سابقة للنادي منذ 1936. وفي وقت سابق، سحق برايتون إيبسويتش 4-0 وصعد إلى المركز الثالث."
+            },
+            "en": {
+              "titre": "Premier League: Arsenal beat Manchester United 3-2 and leave them bottom at Christmas",
+              "resume": "At the Emirates, Arsenal beat Manchester United 3-2 on Sunday through Tzolis, Hincapié and Havertz, despite a Bruno Fernandes double (including a penalty awarded after a VAR review). The Gunners restore their six-point lead over Manchester City, while Mauricio Pochettino's side will spend Christmas bottom of the table (11 points), a first for the club since 1936. Earlier, Brighton crushed Ipswich 4-0 and climbed to 3rd."
+            },
+            "es": {
+              "titre": "Premier League: el Arsenal vence 3-2 al Manchester United y lo deja último en Navidad",
+              "resume": "En el Emirates, el Arsenal venció 3-2 al Manchester United el domingo con goles de Tzolis, Hincapié y Havertz, pese al doblete de Bruno Fernandes (uno de penalti concedido tras revisión del VAR). Los Gunners recuperan seis puntos de ventaja sobre el Manchester City, mientras que el equipo de Mauricio Pochettino pasará la Navidad en el último puesto (11 puntos), algo inédito para el club desde 1936. Antes, el Brighton goleó 4-0 al Ipswich y sube al 3.er puesto."
+            }
+          }
+        },
+        {
+          "titre": "Coupe de la CAF : le Raja s'incline 3-1 au Caire contre Al Ahly",
+          "resume": "Le Raja de Casablanca a perdu 3-1 dimanche contre Al Ahly à Cairo International Stadium, lors de la 3e journée du groupe A. Younes Dahmani avait égalisé après l'ouverture du score de Koka, mais les Égyptiens ont marqué deux fois en fin de match. Le Raja reste à 1 point (3e) contre 9 pour Al Ahly, et son entraîneur Abdelkrim Jinani estime que le score ne reflète pas le match.",
+          "statut": "confirme",
+          "categories": [
+            "football",
+            "sport"
+          ],
+          "pays": [
+            "MA",
+            "EG"
+          ],
+          "sources": [
+            {
+              "nom": "CAF (site officiel)",
+              "url": "https://www.cafonline.com/caf-confederation-cup/news/al-ahly-strike-twice-late-to-sink-raja-casablanca-and-tighten-grip-on-group-a-of-totalenergies-caf-confederation-cup/"
+            },
+            {
+              "nom": "Hespress",
+              "url": "https://www.hespress.com/%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D9%86%D9%8A-%D9%8A%D8%A8%D8%B1%D8%B1-%D9%87%D8%B2%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-1858990.html"
+            },
+            {
+              "nom": "LeBrief",
+              "url": "https://www.lebrief.ma/100177503-coupe-de-la-caf-le-raja-de-casablanca-battu-par-al-ahly/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كأس الكونفدرالية: الرجاء ينهزم 3-1 في القاهرة أمام الأهلي",
+              "resume": "خسر الرجاء الرياضي 3-1 يوم الأحد أمام الأهلي على ملعب القاهرة الدولي، في الجولة الثالثة من المجموعة الأولى. وكان يونس الدحماني قد عادل النتيجة بعد هدف كوكا الافتتاحي، لكن الفريق المصري سجل مرتين في نهاية المباراة. ويبقى الرجاء بنقطة واحدة (الثالث) مقابل 9 للأهلي، ويرى مدربه عبد الكريم الجناني أن النتيجة لا تعكس مجريات المباراة."
+            },
+            "en": {
+              "titre": "CAF Confederation Cup: Raja lose 3-1 to Al Ahly in Cairo",
+              "resume": "Raja Casablanca lost 3-1 to Al Ahly on Sunday at Cairo International Stadium, on matchday 3 of Group A. Younes Dahmani had equalised after Koka's opener, but the Egyptians scored twice late in the game. Raja stay on 1 point (3rd) against 9 for Al Ahly, and coach Abdelkrim Jinani said the score does not reflect the match."
+            },
+            "es": {
+              "titre": "Copa Confederación CAF: el Raja cae 3-1 en El Cairo ante Al Ahly",
+              "resume": "El Raja de Casablanca perdió 3-1 el domingo ante Al Ahly en el Estadio Internacional de El Cairo, en la 3.ª jornada del grupo A. Younes Dahmani había empatado tras el gol inicial de Koka, pero los egipcios marcaron dos veces al final del partido. El Raja se queda con 1 punto (3.º) frente a 9 de Al Ahly, y su entrenador Abdelkrim Jinani considera que el marcador no refleja el partido."
+            }
+          }
+        },
+        {
+          "titre": "« Dune: Part Three » de Denis Villeneuve démarre avec 78 M$ US en Amérique du Nord et 181 M$ US dans le monde",
+          "resume": "Le troisième volet de la saga du cinéaste québécois a pris la deuxième place du box-office nord-américain derrière « Avengers: Doomsday », avec environ 78 M$ US, et a ajouté 103 M$ US à l'international. Le public lui donne la note A- (CinemaScore), et les deux films réunis ont signé le plus gros week-end combiné de l'histoire des salles, selon Marvel.",
+          "statut": "confirme",
+          "categories": [
+            "films"
+          ],
+          "pays": [
+            "US",
+            "CA",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Variety (via Yahoo)",
+              "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-shatters-163843420.html"
+            },
+            {
+              "nom": "411mania",
+              "url": "https://411mania.com/movies/box-office-avengers-doomsday-record-365-million-12-20-26/"
+            },
+            {
+              "nom": "ABC News",
+              "url": "https://abcnews.com/GMA/Culture/avengers-doomsday-breaks-box-office-records/story?id=139078702"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "فيلم « Dune: Part Three » لدوني فيلنوف ينطلق بـ78 مليون دولار في أمريكا الشمالية و181 مليون دولار عالميا",
+              "resume": "احتل الجزء الثالث من سلسلة المخرج الكيبيكي المركز الثاني في شباك التذاكر بأمريكا الشمالية خلف « Avengers: Doomsday »، بنحو 78 مليون دولار، وأضاف 103 ملايين دولار على المستوى الدولي. ومنحه الجمهور تقييم A- (CinemaScore)، وحقق الفيلمان معا أكبر عطلة نهاية أسبوع مشتركة في تاريخ دور العرض، حسب مارفل."
+            },
+            "en": {
+              "titre": "Denis Villeneuve's \"Dune: Part Three\" opens with US$78M in North America and US$181M worldwide",
+              "resume": "The third chapter of the Quebec filmmaker's saga took second place at the North American box office behind \"Avengers: Doomsday\", with about US$78M, and added US$103M internationally. Audiences gave it an A- grade (CinemaScore), and the two films together posted the biggest combined weekend in theatre history, according to Marvel."
+            },
+            "es": {
+              "titre": "«Dune: Part Three» de Denis Villeneuve debuta con 78 M$ US en Norteamérica y 181 M$ US en el mundo",
+              "resume": "La tercera entrega de la saga del cineasta quebequense ocupó el segundo lugar de la taquilla norteamericana detrás de «Avengers: Doomsday», con unos 78 M$ US, y sumó 103 M$ US a nivel internacional. El público le dio una nota A- (CinemaScore), y las dos películas juntas lograron el mayor fin de semana combinado de la historia de los cines, según Marvel."
+            }
+          }
+        },
+        {
+          "titre": "Mort de Frankie Valli, la voix des Four Seasons, à 92 ans",
+          "resume": "Le chanteur américain Frankie Valli, connu pour son fausset sur « Sherry », « Walk Like a Man » et « Can't Take My Eyes Off You », est mort dimanche à 92 ans, ont annoncé sa famille et l'organisation des Four Seasons. Il avait été hospitalisé au début de décembre; la cause du décès n'a pas été précisée. Sa vie avait inspiré la comédie musicale « Jersey Boys », lauréate de quatre prix Tony.",
+          "statut": "confirme",
+          "categories": [
+            "musique",
+            "people"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "AFP (via Paris Match Belgique)",
+              "url": "https://www.parismatch.be/culture/musique/2026/12/21/frankie-valli-membre-des-four-seasons-est-decede-a-lage-de-92-ans-5JQWEKHXNVE4LI42DXQSX7HMJM/"
+            },
+            {
+              "nom": "TheWrap",
+              "url": "https://www.thewrap.com/creative-content/music/frankie-valli-dead-the-four-seasons-lead-singer/"
+            },
+            {
+              "nom": "Yahoo Entertainment",
+              "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/article/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92-082240101.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "وفاة فرانكي فالي، صوت فرقة Four Seasons، عن 92 عاما",
+              "resume": "توفي المغني الأمريكي فرانكي فالي، المعروف بصوته الحاد في « Sherry » و« Walk Like a Man » و« Can't Take My Eyes Off You »، يوم الأحد عن 92 عاما، حسب ما أعلنته عائلته ومنظمة Four Seasons. وكان قد نُقل إلى المستشفى في بداية ديسمبر، ولم يُكشف عن سبب الوفاة. وألهمت حياته المسرحية الموسيقية « Jersey Boys » الحائزة على أربع جوائز توني."
+            },
+            "en": {
+              "titre": "Frankie Valli, the voice of the Four Seasons, dies at 92",
+              "resume": "American singer Frankie Valli, known for his falsetto on \"Sherry\", \"Walk Like a Man\" and \"Can't Take My Eyes Off You\", died Sunday at 92, his family and the Four Seasons organization announced. He had been hospitalized in early December; the cause of death was not disclosed. His life inspired the musical \"Jersey Boys\", winner of four Tony Awards."
+            },
+            "es": {
+              "titre": "Muere Frankie Valli, la voz de los Four Seasons, a los 92 años",
+              "resume": "El cantante estadounidense Frankie Valli, conocido por su falsete en «Sherry», «Walk Like a Man» y «Can't Take My Eyes Off You», murió el domingo a los 92 años, anunciaron su familia y la organización de los Four Seasons. Había sido hospitalizado a principios de diciembre; no se precisó la causa de la muerte. Su vida inspiró el musical «Jersey Boys», ganador de cuatro premios Tony."
+            }
+          }
+        },
+        {
+          "titre": "Pont de Crimée : Kyiv dit avoir complètement coupé la liaison ferroviaire",
+          "resume": "Dans la nuit de samedi à dimanche, l'armée ukrainienne affirme avoir touché plus de 20 fois la section ferroviaire du pont de Kertch, notamment avec des missiles Flamingo de fabrication ukrainienne, et dit que la liaison avec la Crimée occupée est « complètement interrompue ». Le chef installé par Moscou en Crimée parle de plus de 200 drones et missiles; la circulation des trains est suspendue et une panne d'électricité a touché toute la péninsule dimanche. L'attaque survient à quelques jours de la première des trois trêves des fêtes annoncées par Moscou (24-25 décembre).",
+          "statut": "confirme",
+          "categories": [
+            "guerres",
+            "politique"
+          ],
+          "pays": [
+            "UA",
+            "RU"
+          ],
+          "sources": [
+            {
+              "nom": "Kyiv Independent",
+              "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/"
+            },
+            {
+              "nom": "ABC News",
+              "url": "https://abcnews.com/International/ukraine-targets-crimea-bridge-200-munitions-russia-aligned/story?id=139070452"
+            },
+            {
+              "nom": "Institute for the Study of War",
+              "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-20-2026"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "جسر القرم: كييف تقول إنها قطعت خط السكك الحديدية بالكامل",
+              "resume": "في ليلة السبت إلى الأحد، أكد الجيش الأوكراني أنه أصاب القسم الحديدي من جسر كيرتش أكثر من 20 مرة، خاصة بصواريخ فلامينغو أوكرانية الصنع، وقال إن الاتصال مع القرم المحتلة « توقف تماما ». وتحدث المسؤول الذي عينته موسكو في القرم عن أكثر من 200 مسيرة وصاروخ؛ وعُلّقت حركة القطارات وضرب انقطاع للكهرباء شبه الجزيرة بأكملها يوم الأحد. ويأتي الهجوم قبل أيام من أولى الهدنات الثلاث للأعياد التي أعلنتها موسكو (24-25 ديسمبر)."
+            },
+            "en": {
+              "titre": "Crimean Bridge: Kyiv says it has completely cut the rail link",
+              "resume": "Overnight from Saturday to Sunday, the Ukrainian military says it hit the rail section of the Kerch bridge more than 20 times, including with Ukrainian-made Flamingo missiles, and says the link with occupied Crimea has been \"completely halted\". The Moscow-installed head of Crimea spoke of more than 200 drones and missiles; train traffic is suspended and a power outage hit the entire peninsula on Sunday. The attack comes days before the first of three holiday truces announced by Moscow (December 24-25)."
+            },
+            "es": {
+              "titre": "Puente de Crimea: Kiev dice haber cortado por completo el enlace ferroviario",
+              "resume": "En la noche del sábado al domingo, el ejército ucraniano afirma haber alcanzado más de 20 veces la sección ferroviaria del puente de Kerch, en particular con misiles Flamingo de fabricación ucraniana, y dice que el enlace con la Crimea ocupada está « completamente interrumpido ». El jefe instalado por Moscú en Crimea habla de más de 200 drones y misiles; la circulación de trenes está suspendida y un apagón afectó a toda la península el domingo. El ataque llega a pocos días de la primera de las tres treguas navideñas anunciadas por Moscú (24-25 de diciembre)."
+            }
+          }
+        },
+        {
+          "titre": "Botola Pro : le meneur COD Meknès tombe à Agadir, le Kawkab accroché à Zemamra",
+          "resume": "Le Hassania d'Agadir a battu le COD Meknès 2-1 dimanche (buts de Doumbia et Sahd, réplique d'El Moursli), en 11e journée. Le Kawkab de Marrakech, deuxième, n'a pas profité du faux pas : il a fait 0-0 chez la lanterne rouge, la Renaissance de Zemamra. La journée se termine mercredi et jeudi, avec le derby Raja-Wydad jeudi 24 décembre à 18 h.",
+          "statut": "confirme",
+          "categories": [
+            "football",
+            "sport"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "MAP Sport",
+              "url": "https://mapsport.ma/a-la-une/botola-pro-d1-inwi-resultats-et-suite-du-programme-de-la-11e-journee-3/"
+            },
+            {
+              "nom": "Médi1 News",
+              "url": "https://www.medi1news.com/fr/article/420334.html"
+            },
+            {
+              "nom": "MAP Sport (Hassania-CODM)",
+              "url": "https://mapsport.ma/actualites/botola-pro-d1-inwi-11e-journee-victoire-du-hassania-agadir-face-au-cod-meknes-2-1/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "البطولة الاحترافية: المتصدر النادي المكناسي يسقط في أكادير والكوكب يتعثر في الزمامرة",
+              "resume": "فاز حسنية أكادير على النادي المكناسي 2-1 يوم الأحد (هدفا دومبيا وسهد، ورد المرسلي)، في الجولة الحادية عشرة. ولم يستغل الكوكب المراكشي، صاحب المركز الثاني، هذا التعثر، إذ تعادل 0-0 أمام متذيل الترتيب نهضة الزمامرة. وتُستكمل الجولة يومي الأربعاء والخميس، مع ديربي الرجاء والوداد يوم الخميس 24 دجنبر على الساعة 18."
+            },
+            "en": {
+              "titre": "Botola Pro: leaders COD Meknès fall in Agadir, Kawkab held in Zemamra",
+              "resume": "Hassania Agadir beat COD Meknès 2-1 on Sunday (goals from Doumbia and Sahd, with El Moursli replying) in round 11. Second-placed Kawkab Marrakech failed to take advantage, drawing 0-0 at bottom side Renaissance Zemamra. The round ends on Wednesday and Thursday, with the Raja-Wydad derby on Thursday, December 24 at 6 p.m."
+            },
+            "es": {
+              "titre": "Botola Pro: el líder COD Meknès cae en Agadir y el Kawkab empata en Zemamra",
+              "resume": "El Hassania de Agadir venció 2-1 al COD Meknès el domingo (goles de Doumbia y Sahd, descontó El Moursli), en la 11.ª jornada. El Kawkab de Marrakech, segundo, no aprovechó el tropiezo: empató 0-0 en casa del colista, el Renaissance de Zemamra. La jornada termina el miércoles y el jueves, con el derbi Raja-Wydad el jueves 24 de diciembre a las 18 h."
+            }
+          }
+        },
+        {
+          "titre": "Israël : Netanyahu appelle à faire tomber le gouvernement Eisenkot, nouvelles violences à Tel-Aviv",
+          "resume": "L'ancien premier ministre Benjamin Netanyahu a dénoncé une violence policière « sans précédent » contre ses partisans et accusé le ministre de la Sécurité publique, Yair Golan, tout en demandant aux manifestants de rester non violents. Après un rassemblement qu'il a tenu à Tel-Aviv, l'autoroute Ayalon a été bloquée six heures; la police fait état de 45 arrestations et de 43 policiers blessés, dont 13 hospitalisés.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "IL"
+          ],
+          "sources": [
+            {
+              "nom": "The Times of Israel",
+              "url": "https://www.timesofisrael.com/liveblog-december-20-2026/"
+            },
+            {
+              "nom": "The Standard (Hong Kong)",
+              "url": "https://www.thestandard.com.hk/news/article/351923/Morning-Recap-December-21-2026"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "إسرائيل: نتنياهو يدعو إلى إسقاط حكومة آيزنكوت وأعمال عنف جديدة في تل أبيب",
+              "resume": "ندد رئيس الوزراء السابق بنيامين نتنياهو بعنف شرطي « غير مسبوق » ضد أنصاره واتهم وزير الأمن العام يائير غولان، مع مطالبته المتظاهرين بالبقاء سلميين. وبعد تجمع عقده في تل أبيب، أُغلق طريق أيالون السريع ست ساعات؛ وتتحدث الشرطة عن 45 اعتقالا و43 شرطيا مصابا، نُقل 13 منهم إلى المستشفى."
+            },
+            "en": {
+              "titre": "Israel: Netanyahu calls for toppling the Eisenkot government, new violence in Tel Aviv",
+              "resume": "Former prime minister Benjamin Netanyahu denounced \"unprecedented\" police violence against his supporters and blamed Public Security Minister Yair Golan, while urging protesters to remain nonviolent. After a rally he held in Tel Aviv, the Ayalon highway was blocked for six hours; police report 45 arrests and 43 officers injured, 13 of them hospitalized."
+            },
+            "es": {
+              "titre": "Israel: Netanyahu pide derribar al gobierno de Eisenkot, nueva violencia en Tel Aviv",
+              "resume": "El ex primer ministro Benjamin Netanyahu denunció una violencia policial « sin precedentes » contra sus partidarios y acusó al ministro de Seguridad Pública, Yair Golan, aunque pidió a los manifestantes que no recurrieran a la violencia. Tras un mitin que celebró en Tel Aviv, la autopista Ayalon quedó bloqueada seis horas; la policía informa de 45 detenciones y 43 agentes heridos, 13 de ellos hospitalizados."
+            }
+          }
+        },
+        {
+          "titre": "Pétrole : le Brent dépasse 90 $US lundi après une attaque des Houthis contre le port saoudien de Jazan",
+          "resume": "Le baril de Brent gagnait environ 0,5 % lundi matin, à près de 90,50 $US, et le WTI avançait à environ 81,20 $US. Les marchés réagissent à la multiplication des attaques iraniennes contre des pétroliers et à une attaque des Houthis contre un quai du port saoudien de Jazan, où se trouve une raffinerie, après une hausse d'environ 6 % du Brent la semaine dernière.",
+          "statut": "confirme",
+          "categories": [
+            "economie",
+            "finance"
+          ],
+          "pays": [
+            "SA",
+            "IR",
+            "YE",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Reuters (via Business Recorder)",
+              "url": "https://www.brecorder.com/news/40454580/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks"
+            },
+            {
+              "nom": "AP (via ABC News)",
+              "url": "https://abcnews.com/US/wireStory/asian-shares-advance-after-us-stocks-rally-best-139084488"
+            },
+            {
+              "nom": "The Nation Thailand",
+              "url": "https://www.nationthailand.com/news/world/40074861"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "النفط: خام برنت يتجاوز 90 دولارا يوم الاثنين بعد هجوم للحوثيين على ميناء جازان السعودي",
+              "resume": "ارتفع سعر برميل برنت بنحو 0,5 % صباح الاثنين إلى حوالي 90,50 دولارا، فيما صعد خام غرب تكساس الوسيط إلى نحو 81,20 دولارا. وتتفاعل الأسواق مع تزايد الهجمات الإيرانية على ناقلات النفط ومع هجوم للحوثيين على رصيف في ميناء جازان السعودي حيث توجد مصفاة، بعد ارتفاع برنت بنحو 6 % الأسبوع الماضي."
+            },
+            "en": {
+              "titre": "Oil: Brent tops 90 US dollars on Monday after a Houthi attack on Saudi Arabia's Jazan port",
+              "resume": "A barrel of Brent rose about 0.5% on Monday morning, to nearly 90.50 US dollars, and WTI climbed to about 81.20 US dollars. Markets are reacting to a growing number of Iranian attacks on tankers and to a Houthi attack on a pier at Saudi Arabia's Jazan port, home to a refinery, after Brent gained about 6% last week."
+            },
+            "es": {
+              "titre": "Petróleo: el Brent supera los 90 dólares el lunes tras un ataque hutí contra el puerto saudí de Yazán",
+              "resume": "El barril de Brent subía alrededor de un 0,5 % el lunes por la mañana, hasta cerca de 90,50 dólares, y el WTI avanzaba hasta unos 81,20 dólares. Los mercados reaccionan a la multiplicación de los ataques iraníes contra petroleros y a un ataque hutí contra un muelle del puerto saudí de Yazán, donde hay una refinería, tras una subida de alrededor del 6 % del Brent la semana pasada."
+            }
+          }
+        },
+        {
+          "titre": "Liga : doublé de Mbappé, le Real Madrid gagne 3-0 à La Corogne",
+          "resume": "Le Real Madrid a battu le Deportivo de La Corogne 3-0 dimanche au Riazor (Mbappé sur penalty puis en seconde période, Bellingham) et finit l'année à 43 points, à huit du FC Barcelone (51). L'Atlético de Madrid, troisième, s'est imposé 2-0 à Vigo contre le Celta (Llorente et Hancko).",
+          "statut": "confirme",
+          "categories": [
+            "football",
+            "sport"
+          ],
+          "pays": [
+            "ES"
+          ],
+          "sources": [
+            {
+              "nom": "Real Madrid (site officiel)",
+              "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/cronicas/cronica-deportivo-rm-j17-liga-20-12-2026"
+            },
+            {
+              "nom": "ESPN",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401882763"
+            },
+            {
+              "nom": "Diario Libre",
+              "url": "https://www.diariolibre.com/deportes/futbol/2026/12/20/laliga-atletico-de-madrid-reacciona-y-gana-en-vigo/3754823"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الإسباني: ثنائية لمبابي وريال مدريد يفوز 3-0 في لاكورونيا",
+              "resume": "فاز ريال مدريد على ديبورتيفو لاكورونيا 3-0 يوم الأحد على ملعب رياثور (مبابي من ركلة جزاء ثم في الشوط الثاني، وبيلينغهام) وأنهى السنة برصيد 43 نقطة، بفارق ثماني نقاط عن برشلونة (51). وفاز أتلتيكو مدريد، الثالث، 2-0 في فيغو على سيلتا (يورينتي وهانكو)."
+            },
+            "en": {
+              "titre": "LaLiga: Mbappé double as Real Madrid win 3-0 in A Coruña",
+              "resume": "Real Madrid beat Deportivo de La Coruña 3-0 on Sunday at Riazor (Mbappé from the penalty spot and again in the second half, plus Bellingham) and end the year on 43 points, eight behind FC Barcelona (51). Third-placed Atlético de Madrid won 2-0 at Celta in Vigo (Llorente and Hancko)."
+            },
+            "es": {
+              "titre": "LaLiga: doblete de Mbappé y el Real Madrid gana 3-0 en A Coruña",
+              "resume": "El Real Madrid venció 3-0 al Deportivo de La Coruña el domingo en Riazor (Mbappé de penalti y en la segunda parte, y Bellingham) y cierra el año con 43 puntos, a ocho del FC Barcelona (51). El Atlético de Madrid, tercero, ganó 2-0 en Vigo al Celta (Llorente y Hancko)."
+            }
+          }
+        },
+        {
+          "titre": "LNH en Allemagne : les Sénateurs battent les Blackhawks 5-2 à Düsseldorf",
+          "resume": "Les Sénateurs d'Ottawa ont battu les Blackhawks de Chicago 5-2 dimanche à Düsseldorf, avec deux buts de Drake Batherson, et partagent la Série mondiale de la LNH en Allemagne (1-1). Ottawa (23-10-5) met fin à une série de trois défaites et mène la division Atlantique. Une minute de silence a été observée pour Antti Niemi, ancien gardien des Blackhawks champion de la Coupe Stanley 2010, mort la veille à 43 ans.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "CA",
+            "US",
+            "DE"
+          ],
+          "sources": [
+            {
+              "nom": "ESPN",
+              "url": "https://africa.espn.com/nhl/recap?gameId=401891811"
+            },
+            {
+              "nom": "CBS Sports",
+              "url": "https://www.cbssports.com/nhl/gametracker/recap/NHL_20261220_OTT@CHI/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الأمريكي للهوكي في ألمانيا: سيناتورز يهزم بلاكهوكس 5-2 في دوسلدورف",
+              "resume": "فاز أوتاوا سيناتورز على شيكاغو بلاكهوكس 5-2 يوم الأحد في دوسلدورف، بهدفين لدريك باثرسون، ليتقاسما سلسلة الدوري العالمية في ألمانيا (1-1). وأنهى أوتاوا (23-10-5) سلسلة من ثلاث هزائم ويتصدر قسم الأطلسي. ووُقفت دقيقة صمت ترحما على أنتي نيمي، حارس بلاكهوكس السابق والفائز بكأس ستانلي 2010، الذي توفي في اليوم السابق عن 43 عاما."
+            },
+            "en": {
+              "titre": "NHL in Germany: Senators beat Blackhawks 5-2 in Düsseldorf",
+              "resume": "The Ottawa Senators beat the Chicago Blackhawks 5-2 on Sunday in Düsseldorf, with two goals from Drake Batherson, splitting the NHL Global Series in Germany (1-1). Ottawa (23-10-5) snapped a three-game losing streak and lead the Atlantic Division. A moment of silence was held for Antti Niemi, the former Blackhawks goalie and 2010 Stanley Cup champion, who died the day before at 43."
+            },
+            "es": {
+              "titre": "NHL en Alemania: los Senators vencen 5-2 a los Blackhawks en Düsseldorf",
+              "resume": "Los Ottawa Senators vencieron 5-2 a los Chicago Blackhawks el domingo en Düsseldorf, con dos goles de Drake Batherson, y empatan la Serie Mundial de la NHL en Alemania (1-1). Ottawa (23-10-5) cortó una racha de tres derrotas y lidera la división Atlántica. Se guardó un minuto de silencio por Antti Niemi, exportero de los Blackhawks y campeón de la Copa Stanley 2010, fallecido la víspera a los 43 años."
+            }
+          }
+        },
+        {
+          "titre": "« SNL » : Timothée Chalamet réclame des garde-fous pour l'IA en fin d'émission",
+          "resume": "Animateur de « Saturday Night Live » pour la quatrième fois samedi, Timothée Chalamet a profité des salutations finales pour demander aux personnes « au pouvoir » d'encadrer l'intelligence artificielle, disant ne pas être un expert mais que les experts réclament des garde-fous. Son juron final a été diffusé sans coupure sur la côte Est, mais masqué par NBC sur la côte Ouest. Michael B. Jordan, Tina Fey et Jason Momoa se sont invités dans son monologue.",
+          "statut": "confirme",
+          "categories": [
+            "people",
+            "tendances"
+          ],
+          "pays": [
+            "US",
+            "FR"
+          ],
+          "sources": [
+            {
+              "nom": "Entertainment Weekly (via Yahoo)",
+              "url": "https://www.yahoo.com/entertainment/tv/articles/saturday-night-live-recap-timoth-042711883.html"
+            },
+            {
+              "nom": "Complex",
+              "url": "https://www.complex.com/pop-culture/a/jadegomez510/timothee-chalamet-snl-f-bomb-ai-guardrails"
+            },
+            {
+              "nom": "Boston.com",
+              "url": "https://www.boston.com/culture/entertainment/2026/12/20/snl-recap-timothee-chalamet-2026/"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "Saturday Night Live (NBC) : monologue de Timothée Chalamet",
+              "url": "https://www.youtube.com/watch?v=PNzVw4tnfeM"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "« SNL »: تيموثي شالاميه يطالب بضوابط للذكاء الاصطناعي في ختام البرنامج",
+              "resume": "استغل تيموثي شالاميه، الذي قدّم « Saturday Night Live » للمرة الرابعة يوم السبت، تحية الختام ليطلب من الأشخاص « الذين في السلطة » تأطير الذكاء الاصطناعي، قائلا إنه ليس خبيرا لكن الخبراء يطالبون بضوابط. وبُثت شتيمته الأخيرة دون حذف على الساحل الشرقي، لكن NBC حجبتها على الساحل الغربي. وظهر مايكل بي جوردان وتينا فاي وجيسون موموا في مونولوجه."
+            },
+            "en": {
+              "titre": "\"SNL\": Timothée Chalamet calls for AI guardrails at the end of the show",
+              "resume": "Hosting \"Saturday Night Live\" for the fourth time on Saturday, Timothée Chalamet used the closing goodbyes to ask people \"in power\" to regulate artificial intelligence, saying he is no expert but that experts are calling for guardrails. His final swear word aired uncut on the East Coast but was muted by NBC on the West Coast. Michael B. Jordan, Tina Fey and Jason Momoa dropped into his monologue."
+            },
+            "es": {
+              "titre": "«SNL»: Timothée Chalamet pide límites para la IA al final del programa",
+              "resume": "Como presentador de «Saturday Night Live» por cuarta vez el sábado, Timothée Chalamet aprovechó la despedida para pedir a las personas «en el poder» que regulen la inteligencia artificial, diciendo que no es experto pero que los expertos reclaman límites. Su palabrota final se emitió sin cortes en la costa este, pero NBC la silenció en la costa oeste. Michael B. Jordan, Tina Fey y Jason Momoa aparecieron en su monólogo."
+            }
+          }
+        },
+        {
+          "titre": "Xbox et Skydance préparent un film « Halo » et une série « Warcraft »",
+          "resume": "Xbox élargit son partenariat avec le studio Skydance pour développer un long métrage tiré de « Halo » et une série télé basée sur « Warcraft ». La série sera produite par Jonathan Nolan et Lisa Joy. Ces projets s'ajoutent à la suite de « A Minecraft Movie », prévue le 23 juillet 2027, et à un film « Call of Duty » annoncé pour le 30 juin 2028.",
+          "statut": "une_source",
+          "categories": [
+            "jeux_video",
+            "films"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "Xbox وSkydance تحضّران فيلم « Halo » ومسلسل « Warcraft »",
+              "resume": "توسّع Xbox شراكتها مع استوديو Skydance لتطوير فيلم طويل مقتبس من « Halo » ومسلسل تلفزيوني مبني على « Warcraft ». وسينتج المسلسل جوناثان نولان وليزا جوي. وتنضاف هذه المشاريع إلى الجزء الثاني من « A Minecraft Movie » المرتقب في 23 يوليو 2027، وإلى فيلم « Call of Duty » المعلن عنه في 30 يونيو 2028."
+            },
+            "en": {
+              "titre": "Xbox and Skydance are developing a \"Halo\" film and a \"Warcraft\" series",
+              "resume": "Xbox is expanding its partnership with Skydance to develop a feature film based on \"Halo\" and a TV series based on \"Warcraft\". The series will be produced by Jonathan Nolan and Lisa Joy. These projects join the \"A Minecraft Movie\" sequel, due July 23, 2027, and a \"Call of Duty\" film announced for June 30, 2028."
+            },
+            "es": {
+              "titre": "Xbox y Skydance preparan una película de «Halo» y una serie de «Warcraft»",
+              "resume": "Xbox amplía su alianza con el estudio Skydance para desarrollar un largometraje basado en «Halo» y una serie de televisión basada en «Warcraft». La serie será producida por Jonathan Nolan y Lisa Joy. Estos proyectos se suman a la secuela de «A Minecraft Movie», prevista para el 23 de julio de 2027, y a una película de «Call of Duty» anunciada para el 30 de junio de 2028."
+            }
+          }
+        },
+        {
+          "titre": "États-Unis : la loi de défense ne sera pas adoptée cette année, une première en 65 ans",
+          "resume": "Le Congrès américain a de fait échoué à adopter la loi annuelle de défense (NDAA) avant la fin de l'année, ce qui met fin à 65 ans d'adoption bipartisane ininterrompue. Ce retard suspend notamment le contrôle du Congrès sur toute réduction des troupes américaines en Corée du Sud.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "US",
+            "KR"
+          ],
+          "sources": [
+            {
+              "nom": "SBS News",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901911"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الولايات المتحدة: قانون الدفاع لن يُعتمد هذا العام، سابقة منذ 65 عاما",
+              "resume": "فشل الكونغرس الأمريكي فعليا في اعتماد قانون الدفاع السنوي (NDAA) قبل نهاية العام، ما ينهي 65 عاما من الاعتماد الثنائي الحزبي دون انقطاع. ويعلّق هذا التأخير خصوصا رقابة الكونغرس على أي تقليص للقوات الأمريكية في كوريا الجنوبية."
+            },
+            "en": {
+              "titre": "United States: the defense bill will not pass this year, a first in 65 years",
+              "resume": "The US Congress has effectively failed to pass the annual defense bill (NDAA) before year's end, ending 65 years of uninterrupted bipartisan passage. The delay notably suspends congressional oversight of any reduction of US troops in South Korea."
+            },
+            "es": {
+              "titre": "Estados Unidos: la ley de defensa no se aprobará este año, algo inédito en 65 años",
+              "resume": "El Congreso estadounidense no logró de hecho aprobar la ley anual de defensa (NDAA) antes de fin de año, lo que pone fin a 65 años de aprobación bipartidista ininterrumpida. El retraso suspende en particular el control del Congreso sobre cualquier reducción de las tropas estadounidenses en Corea del Sur."
+            }
+          }
+        },
+        {
+          "titre": "Iran : deux morts dans l'explosion d'un véhicule près de Téhéran",
+          "resume": "Une camionnette a explosé dimanche matin à Safadasht, à l'ouest de Téhéran, tuant deux hommes. La cause n'est pas établie : des médias iraniens évoquent l'assassinat ciblé d'un spécialiste en technologie, alors qu'une autre agence a d'abord parlé d'un réservoir de gaz; personne n'a revendiqué l'explosion.",
+          "statut": "une_source",
+          "categories": [
+            "guerres",
+            "incidents"
+          ],
+          "pays": [
+            "IR"
+          ],
+          "sources": [
+            {
+              "nom": "The Standard (Hong Kong)",
+              "url": "https://www.thestandard.com.hk/news/article/351923/Morning-Recap-December-21-2026"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "إيران: قتيلان في انفجار مركبة قرب طهران",
+              "resume": "انفجرت شاحنة صغيرة صباح الأحد في صفادشت غرب طهران، ما أدى إلى مقتل رجلين. ولم يُحدَّد السبب: تتحدث وسائل إعلام إيرانية عن اغتيال موجّه لمتخصص في التكنولوجيا، بينما تحدثت وكالة أخرى في البداية عن خزان غاز؛ ولم تتبنَّ أي جهة الانفجار."
+            },
+            "en": {
+              "titre": "Iran: two killed in a vehicle explosion near Tehran",
+              "resume": "A pickup truck exploded on Sunday morning in Safadasht, west of Tehran, killing two men. The cause has not been established: Iranian media mention the targeted killing of a technology specialist, while another agency initially spoke of a gas tank; no one has claimed the explosion."
+            },
+            "es": {
+              "titre": "Irán: dos muertos en la explosión de un vehículo cerca de Teherán",
+              "resume": "Una camioneta explotó el domingo por la mañana en Safadasht, al oeste de Teherán, y mató a dos hombres. La causa no está establecida: medios iraníes hablan del asesinato selectivo de un especialista en tecnología, mientras otra agencia habló al principio de un depósito de gas; nadie ha reivindicado la explosión."
+            }
+          }
+        },
+        {
+          "titre": "Bourses asiatiques : Tokyo et Séoul en nette hausse lundi, les titres de la défense s'envolent au Japon",
+          "resume": "Lundi, le Nikkei de Tokyo gagnait 1,3 % (61 276 points) en séance et le Kospi de Séoul 1,8 %, tandis que Taïwan bondissait de 2,9 %, Hong Kong de 0,9 % et Shanghai de 0,4 %. Au Japon, SoftBank (+8,8 %), Mitsubishi Heavy (+8,3 %) et Kawasaki Heavy (+6,9 %) ont profité de la nouvelle stratégie de sécurité nationale, qui prévoit plus de dépenses militaires, dans la foulée d'une séance de vendredi solide à Wall Street.",
+          "statut": "une_source",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "JP",
+            "KR",
+            "TW",
+            "HK",
+            "CN",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "AP (via ABC News)",
+              "url": "https://abcnews.com/US/wireStory/asian-shares-advance-after-us-stocks-rally-best-139084488"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "البورصات الآسيوية: طوكيو وسيول ترتفعان بوضوح يوم الاثنين وأسهم الدفاع تقفز في اليابان",
+              "resume": "يوم الاثنين، ارتفع مؤشر نيكاي في طوكيو بنسبة 1,3 % (61 276 نقطة) خلال الجلسة ومؤشر كوسبي في سيول بنسبة 1,8 %، فيما قفزت تايوان بنسبة 2,9 % وهونغ كونغ بنسبة 0,9 % وشنغهاي بنسبة 0,4 %. وفي اليابان، استفادت سوفت بنك (+8,8 %) وميتسوبيشي للصناعات الثقيلة (+8,3 %) وكاواساكي للصناعات الثقيلة (+6,9 %) من استراتيجية الأمن القومي الجديدة التي تنص على زيادة الإنفاق العسكري، في أعقاب جلسة قوية يوم الجمعة في وول ستريت."
+            },
+            "en": {
+              "titre": "Asian markets: Tokyo and Seoul sharply higher on Monday, defense stocks soar in Japan",
+              "resume": "On Monday, Tokyo's Nikkei rose 1.3% (61,276 points) during the session and Seoul's Kospi 1.8%, while Taiwan jumped 2.9%, Hong Kong 0.9% and Shanghai 0.4%. In Japan, SoftBank (+8.8%), Mitsubishi Heavy (+8.3%) and Kawasaki Heavy (+6.9%) benefited from the new national security strategy, which calls for more military spending, following a strong Friday session on Wall Street."
+            },
+            "es": {
+              "titre": "Bolsas asiáticas: Tokio y Seúl suben con fuerza el lunes y las acciones de defensa se disparan en Japón",
+              "resume": "El lunes, el Nikkei de Tokio ganaba un 1,3 % (61 276 puntos) durante la sesión y el Kospi de Seúl un 1,8 %, mientras Taiwán subía un 2,9 %, Hong Kong un 0,9 % y Shanghái un 0,4 %. En Japón, SoftBank (+8,8 %), Mitsubishi Heavy (+8,3 %) y Kawasaki Heavy (+6,9 %) se beneficiaron de la nueva estrategia de seguridad nacional, que prevé más gasto militar, tras una sólida sesión del viernes en Wall Street."
+            }
+          }
+        },
+        {
+          "titre": "Starship : fuite de carburant au sol, SpaceX reporte le vol 16 et retente sa chance lundi",
+          "resume": "SpaceX a interrompu dimanche le compte à rebours du vol 16 de Starship, une vingtaine de minutes avant le décollage prévu au Texas, à cause d'une fuite dans le système d'ergols au sol. Elon Musk a aussi évoqué la météo, des navires trop proches de la trajectoire et des problèmes à la rampe. Une nouvelle tentative est visée lundi, avec mardi en réserve; sinon, le vol, qui vise la première capture du propulseur et du vaisseau, sera repoussé à janvier.",
+          "statut": "confirme",
+          "categories": [
+            "innovation"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "PBS NewsHour (AP)",
+              "url": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship"
+            },
+            {
+              "nom": "Euronews",
+              "url": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ستارشيب: تسرب للوقود على الأرض يدفع سبيس إكس إلى تأجيل الرحلة 16 ومحاولة جديدة يوم الاثنين",
+              "resume": "أوقفت سبيس إكس يوم الأحد العد التنازلي للرحلة 16 لصاروخ ستارشيب قبل نحو عشرين دقيقة من الإقلاع المقرر في تكساس، بسبب تسرب في نظام الوقود الأرضي. كما أشار إيلون ماسك إلى الطقس وسفن قريبة جدا من المسار ومشاكل في منصة الإطلاق. ومن المقرر إجراء محاولة جديدة يوم الاثنين مع الثلاثاء كموعد احتياطي، وإلا فستؤجل الرحلة، التي تهدف إلى أول التقاط للمعزز والمركبة معا، إلى يناير."
+            },
+            "en": {
+              "titre": "Starship: ground fuel leak forces SpaceX to postpone Flight 16, new attempt on Monday",
+              "resume": "SpaceX halted the countdown for Starship Flight 16 on Sunday, about twenty minutes before the planned liftoff in Texas, because of a leak in the ground propellant system. Elon Musk also cited the weather, ships too close to the flight path and launch pad problems. A new attempt is targeted for Monday, with Tuesday as a backup; otherwise the flight, which aims for the first catch of both the booster and the ship, will be pushed to January."
+            },
+            "es": {
+              "titre": "Starship: una fuga de combustible en tierra obliga a SpaceX a aplazar el vuelo 16, nuevo intento el lunes",
+              "resume": "SpaceX detuvo el domingo la cuenta atrás del vuelo 16 de Starship, unos veinte minutos antes del despegue previsto en Texas, debido a una fuga en el sistema de propelentes en tierra. Elon Musk también mencionó el tiempo, barcos demasiado cerca de la trayectoria y problemas en la plataforma. Se prevé un nuevo intento el lunes, con el martes como reserva; si no, el vuelo, que busca la primera captura del propulsor y de la nave, se aplazará a enero."
+            }
+          }
+        },
+        {
+          "titre": "Tempête de neige dans le nord-ouest des États-Unis : des centaines de milliers de clients privés de courant",
+          "resume": "Neige lourde et vents forts ont frappé dimanche la région de Seattle et l'Oregon, faisant tomber arbres et lignes électriques. Dimanche soir, Puget Sound Energy comptait à elle seule plus de 217 000 clients sans électricité, et Seattle City Light plus de 53 000; le rétablissement complet pourrait prendre jusqu'à 24 heures après la fin de la tempête, qui se dirige vers la Sierra Nevada et les Rocheuses.",
+          "statut": "confirme",
+          "categories": [
+            "environnement"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "KOMO News",
+              "url": "https://komonews.com/newsletter-daily/60000-left-without-electricity-as-winter-storm-wracks-puget-sound-power-grids-pse-seattle-power-line-outage-fallen-tree-electric-outage-crews-restore"
+            },
+            {
+              "nom": "The Seattle Times",
+              "url": "https://www.seattletimes.com/seattle-news/weather/seattle-snowstorm-sea-tac-cancels-flights-snarling-holiday-travel/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "عاصفة ثلجية في شمال غرب الولايات المتحدة: مئات الآلاف من المشتركين بلا كهرباء",
+              "resume": "ضربت ثلوج كثيفة ورياح قوية يوم الأحد منطقة سياتل وولاية أوريغون، فأسقطت أشجارا وخطوط كهرباء. ومساء الأحد، أحصت شركة بيوجيت ساوند إنرجي وحدها أكثر من 217 000 مشترك بلا كهرباء، وسياتل سيتي لايت أكثر من 53 000؛ وقد تستغرق إعادة التيار بالكامل حتى 24 ساعة بعد انتهاء العاصفة التي تتجه نحو سييرا نيفادا وجبال روكي."
+            },
+            "en": {
+              "titre": "Snowstorm in the US Northwest: hundreds of thousands of customers without power",
+              "resume": "Heavy snow and strong winds hit the Seattle area and Oregon on Sunday, bringing down trees and power lines. On Sunday evening, Puget Sound Energy alone counted more than 217,000 customers without electricity, and Seattle City Light more than 53,000; full restoration could take up to 24 hours after the end of the storm, which is heading toward the Sierra Nevada and the Rockies."
+            },
+            "es": {
+              "titre": "Tormenta de nieve en el noroeste de Estados Unidos: cientos de miles de clientes sin electricidad",
+              "resume": "Nieve intensa y fuertes vientos azotaron el domingo la región de Seattle y Oregón, derribando árboles y líneas eléctricas. El domingo por la noche, solo Puget Sound Energy contaba más de 217 000 clientes sin electricidad, y Seattle City Light más de 53 000; el restablecimiento completo podría tardar hasta 24 horas después del fin de la tormenta, que se dirige hacia Sierra Nevada y las Montañas Rocosas."
+            }
+          }
+        },
+        {
+          "titre": "Mort de Mohamed Aouzal, président du Raja lors de son premier titre africain",
+          "resume": "L'ancien président du Raja de Casablanca, Mohamed Aouzal, est décédé dimanche à Casablanca, a annoncé le club. Il a dirigé le Raja de 1989 à 1992, période du premier sacre du club en Coupe d'Afrique des clubs champions (1989), et a aussi présidé la Fédération royale marocaine d'athlétisme et occupé la vice-présidence de la FRMF.",
+          "statut": "confirme",
+          "categories": [
+            "football",
+            "sport"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "SNRT News",
+              "url": "https://snrtnews.com/fr/article/mohamed-aouzal-ancien-president-du-raja-nest-plus-164487"
+            },
+            {
+              "nom": "Le360 Sport",
+              "url": "https://sport.le360.ma/football/botola/deces-de-mohamed-aouzal-ancien-president-du-raja-de-casablanca-et-de-la-frma_CYWYCSCHHRBYLECRX52RC2UJMU/"
+            },
+            {
+              "nom": "Morocco World News",
+              "url": "https://www.moroccoworldnews.com/2026/12/352047/former-raja-casablanca-president-mohamed-aouzal-dies-at-84/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "وفاة محمد أوزال، رئيس الرجاء خلال أول لقب إفريقي له",
+              "resume": "توفي الرئيس السابق للرجاء الرياضي محمد أوزال يوم الأحد بالدار البيضاء، حسب ما أعلنه النادي. وقد ترأس الرجاء من 1989 إلى 1992، وهي الفترة التي شهدت أول تتويج للنادي بكأس إفريقيا للأندية البطلة (1989)، كما ترأس الجامعة الملكية المغربية لألعاب القوى وشغل منصب نائب رئيس الجامعة الملكية المغربية لكرة القدم."
+            },
+            "en": {
+              "titre": "Death of Mohamed Aouzal, Raja president during the club's first African title",
+              "resume": "Former Raja Casablanca president Mohamed Aouzal died on Sunday in Casablanca, the club announced. He led Raja from 1989 to 1992, the period of the club's first African Cup of Champions Clubs title (1989), and also headed the Royal Moroccan Athletics Federation and served as vice-president of the FRMF."
+            },
+            "es": {
+              "titre": "Muere Mohamed Aouzal, presidente del Raja en su primer título africano",
+              "resume": "El expresidente del Raja de Casablanca, Mohamed Aouzal, falleció el domingo en Casablanca, anunció el club. Dirigió el Raja de 1989 a 1992, periodo del primer título del club en la Copa Africana de Clubes Campeones (1989), y también presidió la Real Federación Marroquí de Atletismo y fue vicepresidente de la FRMF."
+            }
+          }
+        },
+        {
+          "titre": "Serie A : Atalanta et Napoli se quittent 2-2, la Lazio de Belahyane reste loin devant",
+          "resume": "L'Atalanta et Naples ont fait 2-2 dimanche à Bergame (Højlund et McTominay pour Naples, Kessié sur penalty et Krstović pour l'Atalanta). Bologne s'est imposé 3-1 à Florence, et la Fiorentina reste dans la zone de relégation avec 12 points. La Lazio, avec le Marocain Oussama Belahyane, mène toujours avec 42 points, cinq de plus que l'Inter.",
+          "statut": "confirme",
+          "categories": [
+            "football",
+            "sport"
+          ],
+          "pays": [
+            "IT",
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-termina-2-2-cronaca-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html"
+            },
+            {
+              "nom": "Sky TG24",
+              "url": "https://tg24.sky.it/sport/2026/12/20/serie-a-partite-oggi-risultati-gol-highlights-video"
+            },
+            {
+              "nom": "TuttoMercatoWeb",
+              "url": "https://www.tuttomercatoweb.com/serie-a/serie-a-classifica-aggiornata-udinese-lascia-aggancia-fiorentina-2305800"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الإيطالي: تعادل أتالانتا ونابولي 2-2، ولاتسيو بلحيان يواصل الابتعاد في الصدارة",
+              "resume": "تعادل أتالانتا ونابولي 2-2 يوم الأحد في بيرغامو (هويلوند وماكتوميناي لنابولي، وكيسيي من ركلة جزاء وكرستوفيتش لأتالانتا). وفاز بولونيا 3-1 في فلورنسا، وتبقى فيورنتينا في منطقة الهبوط برصيد 12 نقطة. ولا يزال لاتسيو، بوجود المغربي أسامة بلحيان، في الصدارة برصيد 42 نقطة، بفارق خمس نقاط عن إنتر."
+            },
+            "en": {
+              "titre": "Serie A: Atalanta and Napoli draw 2-2, Belahyane's Lazio stay well clear",
+              "resume": "Atalanta and Napoli drew 2-2 on Sunday in Bergamo (Højlund and McTominay for Napoli, Kessié from the penalty spot and Krstović for Atalanta). Bologna won 3-1 in Florence, and Fiorentina remain in the relegation zone on 12 points. Lazio, with Moroccan Oussama Belahyane, still lead on 42 points, five more than Inter."
+            },
+            "es": {
+              "titre": "Serie A: Atalanta y Napoli empatan 2-2, la Lazio de Belahyane sigue muy por delante",
+              "resume": "El Atalanta y el Napoli empataron 2-2 el domingo en Bérgamo (Højlund y McTominay para el Napoli, Kessié de penalti y Krstović para el Atalanta). El Bolonia ganó 3-1 en Florencia, y la Fiorentina sigue en zona de descenso con 12 puntos. La Lazio, con el marroquí Oussama Belahyane, sigue líder con 42 puntos, cinco más que el Inter."
+            }
+          }
+        },
+        {
+          "titre": "NBA : remontée de 16 points, les Raptors battent les Rockets 108-106",
+          "resume": "Les Raptors de Toronto ont effacé un retard de 16 points pour battre les Rockets de Houston 108-106 dimanche à Toronto. Collin Murray-Boyles a marqué 20 points, dont le panier décisif à 28 secondes de la fin, malgré les 26 points d'Alperen Sengun. Toronto (12-16) gagne un deuxième match de suite.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "CA",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "ESPN",
+              "url": "https://www.espn.com/nba/recap?gameId=401910150"
+            },
+            {
+              "nom": "Fox Sports",
+              "url": "https://www.foxsports.com/nba/houston-rockets-vs-toronto-raptors-dec-20-2026-game-boxscore-106917"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "NBA.com (Raptors) : Raptors vs Rockets, Game Highlights, December 20, 2026",
+              "url": "https://www.nba.com/raptors/videos/raptors-vs-rockets-game-highlights-december-20-2026"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الأمريكي لكرة السلة: رابتورز يعود من تأخر بـ16 نقطة ويهزم روكتس 108-106",
+              "resume": "محا تورنتو رابتورز تأخرا بـ16 نقطة ليهزم هيوستن روكتس 108-106 يوم الأحد في تورنتو. وسجل كولين موراي-بويلز 20 نقطة، منها السلة الحاسمة قبل 28 ثانية من النهاية، رغم 26 نقطة لألبيرين شينغون. ويحقق تورنتو (12-16) فوزه الثاني على التوالي."
+            },
+            "en": {
+              "titre": "NBA: Raptors rally from 16 down to beat Rockets 108-106",
+              "resume": "The Toronto Raptors erased a 16-point deficit to beat the Houston Rockets 108-106 on Sunday in Toronto. Collin Murray-Boyles scored 20 points, including the go-ahead basket with 28 seconds left, despite 26 points from Alperen Sengun. Toronto (12-16) win a second straight game."
+            },
+            "es": {
+              "titre": "NBA: los Raptors remontan 16 puntos y vencen 108-106 a los Rockets",
+              "resume": "Los Toronto Raptors remontaron una desventaja de 16 puntos para vencer 108-106 a los Houston Rockets el domingo en Toronto. Collin Murray-Boyles anotó 20 puntos, incluida la canasta decisiva a 28 segundos del final, pese a los 26 puntos de Alperen Sengun. Toronto (12-16) gana su segundo partido seguido."
+            }
+          }
+        },
+        {
+          "titre": "« SNL » : Charli xcx chante « House » et « Wall of Sound » pour la dernière émission de l'année",
+          "resume": "Invitée musicale de « Saturday Night Live » samedi, la chanteuse britannique Charli xcx a interprété « Camera », « Wall of Sound » et « House », sa collaboration avec John Cale qui figure sur la liste préliminaire des Oscars. L'actrice Anya Taylor-Joy a présenté sa deuxième prestation.",
+          "statut": "confirme",
+          "categories": [
+            "musique"
+          ],
+          "pays": [
+            "GB",
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Stereogum",
+              "url": "https://stereogum.com/2573824/charli-xcx-returns-to-snl-with-dev-hynes-timothee-chalamet-goes-off-script-with-ai-safety-speech/news"
+            },
+            {
+              "nom": "Entertainment Weekly (via Yahoo)",
+              "url": "https://www.yahoo.com/entertainment/tv/articles/saturday-night-live-recap-timoth-042711883.html"
+            },
+            {
+              "nom": "Boston.com",
+              "url": "https://www.boston.com/culture/entertainment/2026/12/20/snl-recap-timothee-chalamet-2026/"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "Saturday Night Live (NBC) : prestation musicale de Charli xcx",
+              "url": "https://www.youtube.com/watch?v=TF_V6N4nwbA"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "« SNL »: تشارلي إكس سي إكس تغني « House » و« Wall of Sound » في آخر حلقة من السنة",
+              "resume": "أدّت المغنية البريطانية تشارلي إكس سي إكس، ضيفة « Saturday Night Live » الموسيقية يوم السبت، أغاني « Camera » و« Wall of Sound » و« House »، تعاونها مع جون كايل المدرجة في القائمة الأولية للأوسكار. وقدّمت الممثلة أنيا تايلور جوي أداءها الثاني."
+            },
+            "en": {
+              "titre": "\"SNL\": Charli xcx sings \"House\" and \"Wall of Sound\" on the last show of the year",
+              "resume": "As the musical guest on \"Saturday Night Live\" on Saturday, British singer Charli xcx performed \"Camera\", \"Wall of Sound\" and \"House\", her collaboration with John Cale that is on the Oscars shortlist. Actress Anya Taylor-Joy introduced her second performance."
+            },
+            "es": {
+              "titre": "«SNL»: Charli xcx canta «House» y «Wall of Sound» en el último programa del año",
+              "resume": "Como invitada musical de «Saturday Night Live» el sábado, la cantante británica Charli xcx interpretó «Camera», «Wall of Sound» y «House», su colaboración con John Cale que figura en la lista preliminar de los Óscar. La actriz Anya Taylor-Joy presentó su segunda actuación."
+            }
+          }
+        },
+        {
+          "titre": "PS5 : des comptes piratés par manipulation, Sony dit enquêter",
+          "resume": "Le site Push Square rapporte de nouveaux cas de comptes PlayStation détournés : selon le youtubeur SpawnPoiint, des pirates ont pris le contrôle de son compte malgré la double authentification, puis y ont acheté des centaines de jeux et contenus gratuits. Les pirates utiliseraient un numéro de transaction récent pour convaincre le service à la clientèle. Un représentant de l'équipe de sécurité de Sony a dit qu'il s'agit d'un problème « en cours d'enquête ».",
+          "statut": "une_source",
+          "categories": [
+            "jeux_video",
+            "tendances"
+          ],
+          "pays": [
+            "JP",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Push Square",
+              "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "PS5: قرصنة حسابات عبر التلاعب، وسوني تقول إنها تحقق",
+              "resume": "أفاد موقع Push Square بحالات جديدة لاختراق حسابات PlayStation: فحسب اليوتيوبر SpawnPoiint، سيطر قراصنة على حسابه رغم المصادقة الثنائية، ثم اشتروا به مئات الألعاب والمحتويات المجانية. ويُعتقد أن القراصنة يستخدمون رقم معاملة حديثا لإقناع خدمة العملاء. وقال ممثل عن فريق الأمن في سوني إنها مشكلة « قيد التحقيق »."
+            },
+            "en": {
+              "titre": "PS5: accounts hijacked through manipulation, Sony says it is investigating",
+              "resume": "Push Square reports new cases of hijacked PlayStation accounts: according to YouTuber SpawnPoiint, hackers took over his account despite two-factor authentication, then bought hundreds of free games and add-ons with it. The hackers reportedly use a recent transaction ID to convince customer service. A representative of Sony's security team said it is an issue \"currently being investigated\"."
+            },
+            "es": {
+              "titre": "PS5: cuentas pirateadas mediante manipulación, Sony dice que investiga",
+              "resume": "El sitio Push Square informa de nuevos casos de cuentas de PlayStation secuestradas: según el youtuber SpawnPoiint, unos piratas tomaron el control de su cuenta pese a la doble autenticación y luego compraron con ella cientos de juegos y contenidos gratuitos. Los piratas usarían un número de transacción reciente para convencer al servicio al cliente. Un representante del equipo de seguridad de Sony dijo que se trata de un problema «en investigación»."
+            }
+          }
+        },
+        {
+          "titre": "Rap : « Nitrous » de Don Toliver en tête du Billboard 200, les albums de Noël occupent la moitié du top 10",
+          "resume": "Le rappeur américain Don Toliver est numéro 1 du Billboard 200 daté du 19 décembre avec « Nitrous », son deuxième album au sommet en 2026, grâce à 207 000 unités vendues en une semaine. La bande sonore de « Grand Theft Auto VI » est deuxième et Olivia Rodrigo troisième, tandis que cinq albums de Noël (Bing Crosby, Michael Bublé, Nat King Cole, etc.) complètent le top 10.",
+          "statut": "confirme",
+          "categories": [
+            "musique"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "UPI (via Yahoo)",
+              "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/don-tolivers-nitrous-tops-u-144231113.html"
+            },
+            {
+              "nom": "Variety (via Yahoo UK)",
+              "url": "https://uk.news.yahoo.com/don-toliver-nitrous-becomes-second-221323669.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "راب: ألبوم « Nitrous » لدون توليفر يتصدر Billboard 200، وألبومات عيد الميلاد تحتل نصف المراكز العشرة الأولى",
+              "resume": "يتصدر مغني الراب الأمريكي دون توليفر قائمة Billboard 200 المؤرخة في 19 ديسمبر بألبوم « Nitrous »، وهو ثاني ألبوم له في القمة سنة 2026، بفضل 207 آلاف وحدة في أسبوع واحد. وجاء ألبوم الموسيقى التصويرية لـ« Grand Theft Auto VI » ثانيا وأوليفيا رودريغو ثالثة، فيما تكمل خمسة ألبومات لعيد الميلاد (بينغ كروسبي، مايكل بوبليه، نات كينغ كول وغيرهم) المراكز العشرة الأولى."
+            },
+            "en": {
+              "titre": "Rap: Don Toliver's \"Nitrous\" tops the Billboard 200, Christmas albums fill half the top 10",
+              "resume": "American rapper Don Toliver is No. 1 on the Billboard 200 dated December 19 with \"Nitrous\", his second chart-topping album of 2026, thanks to 207,000 units in one week. The \"Grand Theft Auto VI\" soundtrack is second and Olivia Rodrigo third, while five Christmas albums (Bing Crosby, Michael Bublé, Nat King Cole, etc.) round out the top 10."
+            },
+            "es": {
+              "titre": "Rap: «Nitrous» de Don Toliver encabeza el Billboard 200, los álbumes navideños ocupan la mitad del top 10",
+              "resume": "El rapero estadounidense Don Toliver es número 1 del Billboard 200 con fecha del 19 de diciembre con «Nitrous», su segundo álbum en la cima en 2026, gracias a 207 000 unidades en una semana. La banda sonora de «Grand Theft Auto VI» es segunda y Olivia Rodrigo tercera, mientras que cinco álbumes navideños (Bing Crosby, Michael Bublé, Nat King Cole, etc.) completan el top 10."
+            }
+          }
+        },
+        {
+          "titre": "Ukraine : le bilan des attaques russes de samedi monte à sept morts et 88 blessés",
+          "resume": "Selon un décompte du Kyiv Independent fondé sur les autorités régionales, les attaques russes ont tué sept personnes et blessé au moins 88 autres en 24 heures, dont quatre enfants. La région de Zaporijjia est la plus touchée avec quatre morts et 65 blessés; il y a aussi deux morts dans la région de Donetsk et un dans celle de Kherson.",
+          "statut": "une_source",
+          "categories": [
+            "guerres"
+          ],
+          "pays": [
+            "UA",
+            "RU"
+          ],
+          "sources": [
+            {
+              "nom": "Kyiv Independent",
+              "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/"
+            },
+            {
+              "nom": "ABC News",
+              "url": "https://abcnews.com/International/ukraine-targets-crimea-bridge-200-munitions-russia-aligned/story?id=139070452"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "أوكرانيا: حصيلة الهجمات الروسية يوم السبت ترتفع إلى سبعة قتلى و88 جريحا",
+              "resume": "وفق إحصاء لصحيفة كييف إندبندنت يستند إلى السلطات الإقليمية، قتلت الهجمات الروسية سبعة أشخاص وأصابت 88 آخرين على الأقل خلال 24 ساعة، بينهم أربعة أطفال. ومنطقة زابوريجيا هي الأكثر تضررا بأربعة قتلى و65 جريحا؛ كما قُتل شخصان في منطقة دونيتسك وشخص في منطقة خيرسون."
+            },
+            "en": {
+              "titre": "Ukraine: Saturday's Russian attacks death toll rises to seven killed and 88 injured",
+              "resume": "According to a Kyiv Independent tally based on regional authorities, Russian attacks killed seven people and injured at least 88 others in 24 hours, including four children. The Zaporizhzhia region is the hardest hit with four killed and 65 injured; there were also two killed in the Donetsk region and one in the Kherson region."
+            },
+            "es": {
+              "titre": "Ucrania: el balance de los ataques rusos del sábado sube a siete muertos y 88 heridos",
+              "resume": "Según un recuento del Kyiv Independent basado en las autoridades regionales, los ataques rusos mataron a siete personas e hirieron al menos a otras 88 en 24 horas, entre ellas cuatro niños. La región de Zaporiyia es la más afectada, con cuatro muertos y 65 heridos; también hubo dos muertos en la región de Donetsk y uno en la de Jersón."
+            }
+          }
+        },
+        {
+          "titre": "États-Unis : Hakeem Jeffries s'oppose à une vente d'armes de près de 7 G$ US à Israël",
+          "resume": "Le chef démocrate Hakeem Jeffries, futur président de la Chambre des représentants, s'oppose à la vente d'armes à Israël proposée par l'administration Trump, qui inclut des bombes de 2 000 livres, en invoquant les morts civiles à Gaza. Son opposition ne devrait pas suffire à bloquer la vente, que la Maison-Blanche veut conclure avant que les républicains perdent leur majorité au Congrès le 3 janvier.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "US",
+            "IL",
+            "PS"
+          ],
+          "sources": [
+            {
+              "nom": "The Times of Israel",
+              "url": "https://www.timesofisrael.com/liveblog-december-20-2026/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الولايات المتحدة: حكيم جيفريز يعارض صفقة أسلحة لإسرائيل بنحو 7 مليارات دولار",
+              "resume": "يعارض الزعيم الديمقراطي حكيم جيفريز، الرئيس المقبل لمجلس النواب، صفقة الأسلحة لإسرائيل التي اقترحتها إدارة ترامب، والتي تشمل قنابل زنة 2000 رطل، مستندا إلى سقوط قتلى مدنيين في غزة. ولا يُتوقع أن تكفي معارضته لعرقلة الصفقة التي يريد البيت الأبيض إتمامها قبل أن يفقد الجمهوريون أغلبيتهم في الكونغرس في 3 يناير."
+            },
+            "en": {
+              "titre": "United States: Hakeem Jeffries opposes an arms sale of nearly US$7 billion to Israel",
+              "resume": "Democratic leader Hakeem Jeffries, the incoming Speaker of the House of Representatives, opposes the arms sale to Israel proposed by the Trump administration, which includes 2,000-pound bombs, citing civilian deaths in Gaza. His opposition is unlikely to be enough to block the sale, which the White House wants to finalize before Republicans lose their majority in Congress on January 3."
+            },
+            "es": {
+              "titre": "Estados Unidos: Hakeem Jeffries se opone a una venta de armas de casi 7.000 millones de dólares a Israel",
+              "resume": "El líder demócrata Hakeem Jeffries, futuro presidente de la Cámara de Representantes, se opone a la venta de armas a Israel propuesta por la administración Trump, que incluye bombas de 2.000 libras, invocando las muertes de civiles en Gaza. Su oposición no debería bastar para bloquear la venta, que la Casa Blanca quiere cerrar antes de que los republicanos pierdan su mayoría en el Congreso el 3 de enero."
+            }
+          }
+        },
+        {
+          "titre": "Russie : le chef du renseignement militaire juge « sombres » les perspectives de négociations",
+          "resume": "Le chef du GRU, l'amiral Igor Kostioukov, a dit dimanche à la télévision d'État que les perspectives de pourparlers avec l'Ukraine sont minces en raison d'exigences ukrainiennes « totalement inacceptables ». Le même jour, Dmitri Medvedev a laissé entendre que Moscou n'accepterait pas une présidentielle ukrainienne qui n'élirait pas un président prorusse.",
+          "statut": "une_source",
+          "categories": [
+            "politique",
+            "guerres"
+          ],
+          "pays": [
+            "RU",
+            "UA"
+          ],
+          "sources": [
+            {
+              "nom": "Institute for the Study of War",
+              "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-20-2026"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "روسيا: رئيس الاستخبارات العسكرية يرى آفاق المفاوضات « قاتمة »",
+              "resume": "قال رئيس الاستخبارات العسكرية الروسية الأميرال إيغور كوستيوكوف يوم الأحد للتلفزيون الرسمي إن آفاق المحادثات مع أوكرانيا ضئيلة بسبب مطالب أوكرانية « غير مقبولة إطلاقا ». وفي اليوم نفسه، ألمح دميتري ميدفيديف إلى أن موسكو لن تقبل انتخابات رئاسية أوكرانية لا تأتي برئيس موال لروسيا."
+            },
+            "en": {
+              "titre": "Russia: military intelligence chief calls prospects for negotiations \"dim\"",
+              "resume": "GRU chief Admiral Igor Kostyukov told state television on Sunday that prospects for talks with Ukraine are slim because of \"completely unacceptable\" Ukrainian demands. The same day, Dmitry Medvedev suggested that Moscow would not accept a Ukrainian presidential election that did not bring a pro-Russian president to power."
+            },
+            "es": {
+              "titre": "Rusia: el jefe de la inteligencia militar ve « sombrías » las perspectivas de negociación",
+              "resume": "El jefe del GRU, el almirante Igor Kostiukov, dijo el domingo a la televisión estatal que las perspectivas de conversaciones con Ucrania son escasas debido a exigencias ucranianas « totalmente inaceptables ». El mismo día, Dmitri Medvédev dio a entender que Moscú no aceptaría una elección presidencial ucraniana que no llevara al poder a un presidente prorruso."
+            }
+          }
+        },
+        {
+          "titre": "Ryanair ouvrira une liaison directe Dublin-Tanger en 2027",
+          "resume": "Ryanair a annoncé vendredi huit nouvelles lignes au départ de Dublin pour 2027, dont une vers Tanger, qui s'ajoute aux vols déjà offerts vers Agadir, Marrakech et Rabat. La compagnie n'a pas encore précisé la date de lancement ni la fréquence de cette nouvelle route.",
+          "statut": "une_source",
+          "categories": [
+            "aviation",
+            "economie"
+          ],
+          "pays": [
+            "MA",
+            "IE"
+          ],
+          "sources": [
+            {
+              "nom": "Le Matin",
+              "url": "https://lematin.ma/economie/ryanair-lance-une-liaison-aerienne-directe-entre-dublin-et-tanger/381942"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "رايان إير ستفتتح خطاً مباشراً بين دبلن وطنجة في 2027",
+              "resume": "أعلنت رايان إير يوم الجمعة عن ثمانية خطوط جديدة انطلاقاً من دبلن في 2027، من بينها خط نحو طنجة، يضاف إلى الرحلات المتوفرة حالياً نحو أكادير ومراكش والرباط. ولم تحدد الشركة بعد تاريخ إطلاق هذا الخط الجديد ولا عدد رحلاته."
+            },
+            "en": {
+              "titre": "Ryanair to open a direct Dublin-Tangier route in 2027",
+              "resume": "Ryanair announced on Friday eight new routes from Dublin for 2027, including one to Tangier, adding to the flights already offered to Agadir, Marrakech and Rabat. The airline has not yet specified the launch date or the frequency of this new route."
+            },
+            "es": {
+              "titre": "Ryanair abrirá una ruta directa Dublín-Tánger en 2027",
+              "resume": "Ryanair anunció el viernes ocho nuevas rutas desde Dublín para 2027, entre ellas una a Tánger, que se suma a los vuelos ya ofrecidos a Agadir, Marrakech y Rabat. La aerolínea aún no ha precisado la fecha de lanzamiento ni la frecuencia de esta nueva ruta."
+            }
+          }
+        },
+        {
+          "titre": "Australie : la grève des pilotes de QantasLink annule des dizaines de vols avant Noël",
+          "resume": "Environ 250 pilotes des 18 Airbus A220 de QantasLink mènent depuis dimanche des actions de grève qui doivent durer jusqu'au 27 décembre, avec des refus de voler entre Sydney, Melbourne et Brisbane. Au moins 36 vols avaient été annulés lundi avant 7 h (heure de l'Est australien); les syndicats réclament de meilleurs salaires après plus d'un an de négociations, et Qantas dit avoir déjà réacheminé plus de 1 000 clients.",
+          "statut": "confirme",
+          "categories": [
+            "aviation",
+            "economie"
+          ],
+          "pays": [
+            "AU"
+          ],
+          "sources": [
+            {
+              "nom": "ABC News (Australie)",
+              "url": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762"
+            },
+            {
+              "nom": "ABC News (Australie)",
+              "url": "https://abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250"
+            },
+            {
+              "nom": "SBS News",
+              "url": "https://www.sbs.com.au/news/article/how-qantaslink-industrial-action-could-impact-your-domestic-christmas-travel/0znt8ocpu"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "أستراليا: إضراب طياري كانتاس لينك يلغي عشرات الرحلات قبل عيد الميلاد",
+              "resume": "ينفذ نحو 250 طيارا يقودون طائرات إيرباص A220 الثماني عشرة التابعة لكانتاس لينك منذ الأحد تحركات إضرابية تستمر حتى 27 ديسمبر، مع رفض الطيران بين سيدني وملبورن وبريزبن. وقد ألغيت 36 رحلة على الأقل يوم الاثنين قبل الساعة 7 صباحا (بتوقيت شرق أستراليا)؛ وتطالب النقابات بأجور أفضل بعد أكثر من عام من المفاوضات، فيما تقول كانتاس إنها أعادت حجز أكثر من 1 000 مسافر."
+            },
+            "en": {
+              "titre": "Australia: QantasLink pilots' strike cancels dozens of flights before Christmas",
+              "resume": "About 250 pilots of QantasLink's 18 Airbus A220s have been taking industrial action since Sunday that is set to last until December 27, including refusals to fly between Sydney, Melbourne and Brisbane. At least 36 flights had been cancelled on Monday before 7 a.m. (Australian Eastern time); the unions want better pay after more than a year of negotiations, and Qantas says it has already rebooked more than 1,000 customers."
+            },
+            "es": {
+              "titre": "Australia: la huelga de pilotos de QantasLink cancela decenas de vuelos antes de Navidad",
+              "resume": "Unos 250 pilotos de los 18 Airbus A220 de QantasLink llevan a cabo desde el domingo acciones de huelga que deben durar hasta el 27 de diciembre, con negativas a volar entre Sídney, Melbourne y Brisbane. Al menos 36 vuelos habían sido cancelados el lunes antes de las 7 h (hora del este de Australia); los sindicatos reclaman mejores salarios tras más de un año de negociaciones, y Qantas dice haber reubicado ya a más de 1 000 clientes."
+            }
+          }
+        },
+        {
+          "titre": "Seattle : arrêt au sol à l'aéroport Sea-Tac, des centaines de vols annulés à l'approche des Fêtes",
+          "resume": "La FAA a restreint dimanche après-midi les arrivées à l'aéroport de Seattle-Tacoma à cause de la neige et du verglas, ce qui a entraîné des centaines d'annulations et de longs retards. Delta Air Lines permet aux passagers qui passent par Seattle les 20 et 21 décembre de changer de vol sans frais jusqu'au 24 décembre; l'aéroport attend sa journée la plus chargée le 23 décembre.",
+          "statut": "confirme",
+          "categories": [
+            "aviation",
+            "environnement"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "KOMO News",
+              "url": "https://komonews.com/newsletter-daily/60000-left-without-electricity-as-winter-storm-wracks-puget-sound-power-grids-pse-seattle-power-line-outage-fallen-tree-electric-outage-crews-restore"
+            },
+            {
+              "nom": "The Seattle Times",
+              "url": "https://www.seattletimes.com/seattle-news/weather/heres-when-snow-could-reach-the-seattle-area/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "سياتل: توقف الرحلات في مطار سي-تاك وإلغاء مئات الرحلات مع اقتراب الأعياد",
+              "resume": "قيدت إدارة الطيران الفيدرالية بعد ظهر الأحد الرحلات القادمة إلى مطار سياتل-تاكوما بسبب الثلوج والجليد، ما أدى إلى إلغاء مئات الرحلات وتأخيرات طويلة. وتسمح دلتا إيرلاينز للمسافرين عبر سياتل يومي 20 و21 ديسمبر بتغيير رحلاتهم دون رسوم حتى 24 ديسمبر؛ ويتوقع المطار أن يكون 23 ديسمبر أكثر أيامه ازدحاما."
+            },
+            "en": {
+              "titre": "Seattle: ground stop at Sea-Tac airport, hundreds of flights cancelled ahead of the holidays",
+              "resume": "The FAA restricted arrivals at Seattle-Tacoma airport on Sunday afternoon because of snow and ice, leading to hundreds of cancellations and long delays. Delta Air Lines is allowing passengers travelling through Seattle on December 20 and 21 to change flights without fees until December 24; the airport expects its busiest day on December 23."
+            },
+            "es": {
+              "titre": "Seattle: parada en tierra en el aeropuerto Sea-Tac, cientos de vuelos cancelados antes de las fiestas",
+              "resume": "La FAA restringió el domingo por la tarde las llegadas al aeropuerto de Seattle-Tacoma por la nieve y el hielo, lo que provocó cientos de cancelaciones y largos retrasos. Delta Air Lines permite a los pasajeros que pasan por Seattle el 20 y el 21 de diciembre cambiar de vuelo sin cargos hasta el 24 de diciembre; el aeropuerto espera su día de mayor afluencia el 23 de diciembre."
+            }
+          }
+        },
+        {
+          "titre": "Trump affirme que les puces fabriquées à Taïwan sont « made in China », Taipei réplique",
+          "resume": "Interrogé sur les contrôles américains à l'exportation de puces avancées, Donald Trump a déclaré que les puces fabriquées à Taïwan étaient « faites en Chine ». Le ministère taïwanais des Affaires étrangères a répondu que Taïwan n'est pas subordonné à la Chine continentale, et des fabricants de puces ont reculé lundi en Bourse à Taïwan.",
+          "statut": "confirme",
+          "categories": [
+            "innovation",
+            "economie"
+          ],
+          "pays": [
+            "US",
+            "TW",
+            "CN"
+          ],
+          "sources": [
+            {
+              "nom": "AFP (via Free Malaysia Today)",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/trump-labels-taiwan-made-chips-as-made-in-china"
+            },
+            {
+              "nom": "AP (via ABC News)",
+              "url": "https://abcnews.com/US/wireStory/asian-shares-advance-after-us-stocks-rally-best-139084488"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "ترامب يؤكد أن الرقائق المصنوعة في تايوان « صنعت في الصين » وتايبيه ترد",
+              "resume": "عندما سئل عن القيود الأمريكية على تصدير الرقائق المتقدمة، قال دونالد ترامب إن الرقائق المصنوعة في تايوان « صنعت في الصين ». وردت وزارة الخارجية التايوانية بأن تايوان ليست تابعة للصين القارية، وتراجعت أسهم بعض مصنعي الرقائق يوم الاثنين في بورصة تايوان."
+            },
+            "en": {
+              "titre": "Trump says Taiwan-made chips are \"made in China\", Taipei hits back",
+              "resume": "Asked about US export controls on advanced chips, Donald Trump said that chips made in Taiwan were \"made in China\". Taiwan's foreign ministry replied that Taiwan is not subordinate to mainland China, and some chipmakers fell on Monday on the Taiwan stock market."
+            },
+            "es": {
+              "titre": "Trump afirma que los chips fabricados en Taiwán son « made in China », Taipéi responde",
+              "resume": "Preguntado por los controles estadounidenses a la exportación de chips avanzados, Donald Trump declaró que los chips fabricados en Taiwán estaban « hechos en China ». El Ministerio de Asuntos Exteriores taiwanés respondió que Taiwán no está subordinado a China continental, y algunos fabricantes de chips retrocedieron el lunes en la Bolsa de Taiwán."
+            }
+          }
+        },
+        {
+          "titre": "Équateur : le bilan des inondations liées à El Niño grimpe à 19 morts",
+          "resume": "Les inondations et coulées de boue dans la province de Manabí, notamment à San Vicente et à Manta, ont fait 19 morts, et une personne est toujours portée disparue. Depuis la fin août, au moins 85 personnes sont mortes à cause des intempéries dans le pays, selon l'agence nationale de gestion des risques; l'Union européenne a promis environ 1,3 M$ US d'aide.",
+          "statut": "une_source",
+          "categories": [
+            "environnement"
+          ],
+          "pays": [
+            "EC"
+          ],
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+            }
+          ],
+          "videos": [
+            {
+              "nom": "Al Jazeera : Heavy rain triggers powerful mudslide in Ecuador",
+              "url": "https://aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador"
+            }
+          ],
+          "traductions": {
+            "ar": {
+              "titre": "الإكوادور: ارتفاع حصيلة الفيضانات المرتبطة بظاهرة إل نينيو إلى 19 قتيلا",
+              "resume": "أودت الفيضانات والانهيارات الطينية في إقليم مانابي، لا سيما في سان فيسنتي ومانتا، بحياة 19 شخصا، ولا يزال شخص واحد في عداد المفقودين. ومنذ نهاية أغسطس، لقي ما لا يقل عن 85 شخصا حتفهم بسبب سوء الأحوال الجوية في البلاد، وفقا للوكالة الوطنية لإدارة المخاطر؛ ووعد الاتحاد الأوروبي بمساعدة تقارب 1,3 مليون دولار."
+            },
+            "en": {
+              "titre": "Ecuador: death toll from El Niño-linked floods rises to 19",
+              "resume": "Floods and mudslides in Manabí province, notably in San Vicente and Manta, have killed 19 people, and one person is still missing. Since late August, at least 85 people have died because of severe weather in the country, according to the national risk management agency; the European Union has pledged about 1.3 million US dollars in aid."
+            },
+            "es": {
+              "titre": "Ecuador: el balance de las inundaciones vinculadas a El Niño sube a 19 muertos",
+              "resume": "Las inundaciones y aludes de lodo en la provincia de Manabí, sobre todo en San Vicente y Manta, han causado 19 muertos, y una persona sigue desaparecida. Desde finales de agosto, al menos 85 personas han muerto por el mal tiempo en el país, según la agencia nacional de gestión de riesgos; la Unión Europea prometió unos 1,3 millones de dólares de ayuda."
+            }
+          }
+        },
+        {
+          "titre": "Iran : les administrations publiques fermées mardi pour économiser du carburant",
+          "resume": "L'Iran a ordonné la fermeture des administrations publiques le 22 décembre afin d'économiser du carburant, alors que le blocus américain de ses ports se poursuit et que la guerre avec les États-Unis approche de son dixième mois. Cette mesure s'ajoute aux tensions qui font grimper les prix du pétrole.",
+          "statut": "une_source",
+          "categories": [
+            "economie"
+          ],
+          "pays": [
+            "IR"
+          ],
+          "sources": [
+            {
+              "nom": "The Nation Thailand",
+              "url": "https://www.nationthailand.com/news/world/40074861"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "إيران: إغلاق الإدارات العامة يوم الثلاثاء لتوفير الوقود",
+              "resume": "أمرت إيران بإغلاق الإدارات العامة يوم 22 ديسمبر من أجل توفير الوقود، في وقت يستمر فيه الحصار الأمريكي على موانئها وتقترب الحرب مع الولايات المتحدة من شهرها العاشر. ويضاف هذا الإجراء إلى التوترات التي ترفع أسعار النفط."
+            },
+            "en": {
+              "titre": "Iran: public offices closed on Tuesday to save fuel",
+              "resume": "Iran has ordered public offices to close on December 22 to save fuel, as the US blockade of its ports continues and the war with the United States nears its tenth month. The measure adds to the tensions pushing oil prices higher."
+            },
+            "es": {
+              "titre": "Irán: las administraciones públicas cerradas el martes para ahorrar combustible",
+              "resume": "Irán ordenó el cierre de las administraciones públicas el 22 de diciembre para ahorrar combustible, mientras continúa el bloqueo estadounidense de sus puertos y la guerra con Estados Unidos se acerca a su décimo mes. La medida se suma a las tensiones que hacen subir los precios del petróleo."
+            }
+          }
+        },
+        {
+          "titre": "Ebola : plus de 13 400 cas confirmés, un vaccin ARNm de Moderna ajouté à l'essai en RDC",
+          "resume": "Selon les données des CDC américains au 15 décembre, l'épidémie compte 13 423 cas confirmés et 6 714 décès confirmés, presque tous en République démocratique du Congo, avec des cas aussi en Ouganda, au Kenya, au Nigeria et en France. Le rythme ralentit un peu (environ 59 nouveaux cas par jour), et le vaccin ARNm mRNA-1469 de Moderna a rejoint l'essai de vaccination « en anneau » Tumaini en RDC.",
+          "statut": "une_source",
+          "categories": [
+            "science_sante"
+          ],
+          "pays": [
+            "CD",
+            "UG",
+            "KE",
+            "NG",
+            "FR",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Contagion Live",
+              "url": "https://www.contagionlive.com/view/ebola-outbreak-tops-13400-cases-as-drc-deaths-pass-6700"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "إيبولا: أكثر من 13 400 حالة مؤكدة وإضافة لقاح mRNA من موديرنا إلى التجربة في الكونغو الديمقراطية",
+              "resume": "وفقا لبيانات المراكز الأمريكية لمكافحة الأمراض حتى 15 ديسمبر، بلغ عدد الحالات المؤكدة 13 423 حالة و6 714 وفاة مؤكدة، كلها تقريبا في جمهورية الكونغو الديمقراطية، مع حالات أيضا في أوغندا وكينيا ونيجيريا وفرنسا. وتباطأ الإيقاع قليلا (نحو 59 حالة جديدة يوميا)، وانضم لقاح mRNA-1469 من موديرنا إلى تجربة التطعيم « الحلقي » تومايني في الكونغو الديمقراطية."
+            },
+            "en": {
+              "titre": "Ebola: more than 13,400 confirmed cases, Moderna mRNA vaccine added to DRC trial",
+              "resume": "According to US CDC data as of December 15, the outbreak has 13,423 confirmed cases and 6,714 confirmed deaths, almost all in the Democratic Republic of the Congo, with cases also in Uganda, Kenya, Nigeria and France. The pace is slowing slightly (about 59 new cases per day), and Moderna's mRNA-1469 vaccine has joined the Tumaini \"ring\" vaccination trial in the DRC."
+            },
+            "es": {
+              "titre": "Ébola: más de 13 400 casos confirmados, una vacuna ARNm de Moderna se suma al ensayo en la RDC",
+              "resume": "Según los datos de los CDC estadounidenses al 15 de diciembre, el brote suma 13 423 casos confirmados y 6 714 muertes confirmadas, casi todos en la República Democrática del Congo, con casos también en Uganda, Kenia, Nigeria y Francia. El ritmo se ralentiza un poco (unos 59 casos nuevos al día), y la vacuna ARNm mRNA-1469 de Moderna se ha sumado al ensayo de vacunación « en anillo » Tumaini en la RDC."
+            }
+          }
+        },
+        {
+          "titre": "Coupe de France : Sochaux élimine le Paris FC, Lyon passe aux tirs au but",
+          "resume": "En 32es de finale dimanche, Sochaux (Ligue 2) a sorti le Paris FC 3-2, Lyon a eu besoin des tirs au but contre Nancy (2-2, 4-1 aux t.a.b.), alors que Marseille (5-0 à Castanet), Monaco (6-0), Lille, Lens et Rennes se sont qualifiés. Samedi, le PSG avait gagné 6-0 à Milizac avec un but du jeune Marocain Younes Idder pour ses débuts professionnels.",
+          "statut": "confirme",
+          "categories": [
+            "football",
+            "sport"
+          ],
+          "pays": [
+            "FR",
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Ouest-France",
+              "url": "https://www.ouest-france.fr/sport/football/coupe-de-france/coupe-de-france-le-programme-complet-et-lensemble-des-resultats-des-32es-de-finale-de-la-competition-en-direct-60ddd352-fb02-11f1-ac39-07ca3283b1bc"
+            },
+            {
+              "nom": "Foot01",
+              "url": "https://www.foot01.com/coupe-de-france/cdf-programme-tv-et-resultats-des-32es-de-finale-333230"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كأس فرنسا: سوشو يقصي باريس إف سي وليون يتأهل بركلات الترجيح",
+              "resume": "في دور الـ32 يوم الأحد، أقصى سوشو (الدرجة الثانية) نادي باريس إف سي 3-2، واحتاج ليون إلى ركلات الترجيح أمام نانسي (2-2، و4-1 بركلات الترجيح)، فيما تأهل مرسيليا (5-0 في كاستانيه) وموناكو (6-0) وليل ولانس ورين. ويوم السبت، فاز باريس سان جيرمان 6-0 في ميليزاك بهدف للشاب المغربي يونس إيدر في أول ظهور احترافي له."
+            },
+            "en": {
+              "titre": "Coupe de France: Sochaux knock out Paris FC, Lyon go through on penalties",
+              "resume": "In Sunday's round of 32, Sochaux (Ligue 2) beat Paris FC 3-2, Lyon needed penalties against Nancy (2-2, 4-1 on penalties), while Marseille (5-0 at Castanet), Monaco (6-0), Lille, Lens and Rennes went through. On Saturday, PSG won 6-0 at Milizac with a goal from young Moroccan Younes Idder on his professional debut."
+            },
+            "es": {
+              "titre": "Copa de Francia: el Sochaux elimina al Paris FC y el Lyon pasa en los penaltis",
+              "resume": "En los dieciseisavos de final del domingo, el Sochaux (Ligue 2) eliminó al Paris FC 3-2, el Lyon necesitó los penaltis ante el Nancy (2-2, 4-1 en la tanda), mientras que el Marsella (5-0 en Castanet), el Mónaco (6-0), el Lille, el Lens y el Rennes se clasificaron. El sábado, el PSG ganó 6-0 en Milizac con un gol del joven marroquí Younes Idder en su debut profesional."
+            }
+          }
+        },
+        {
+          "titre": "Bundesliga : Fribourg bat Stuttgart à la 94e minute et passe 2e",
+          "resume": "Fribourg a battu Stuttgart 2-1 dimanche grâce à un but de la tête de Keisuke Goto à la 94e minute, et passera la pause hivernale au 2e rang de la Bundesliga. Stuttgart, avec l'international marocain Bilal El Khannouss, a terminé à dix après l'expulsion d'Angelo Stiller (88e).",
+          "statut": "confirme",
+          "categories": [
+            "football",
+            "sport"
+          ],
+          "pays": [
+            "DE",
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Bundesliga (site officiel)",
+              "url": "https://www.bundesliga.com/en/bundesliga/news/sport-club-freiburg-vfb-stuttgart-match-report-highlights-matchday-14-40509"
+            },
+            {
+              "nom": "Der Standard",
+              "url": "https://www.derstandard.at/story/3000000355244/fu223ball-freiburg-nach-last-minute-21-gegen-stuttgart-zweiter"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الدوري الألماني: فرايبورغ يهزم شتوتغارت في الدقيقة 94 ويصعد إلى المركز الثاني",
+              "resume": "فاز فرايبورغ على شتوتغارت 2-1 يوم الأحد بفضل هدف برأسية كيسوكي غوتو في الدقيقة 94، وسيقضي العطلة الشتوية في المركز الثاني في الدوري الألماني. وأنهى شتوتغارت، بوجود الدولي المغربي بلال الخنوس، المباراة بعشرة لاعبين بعد طرد أنجيلو شتيلر (الدقيقة 88)."
+            },
+            "en": {
+              "titre": "Bundesliga: Freiburg beat Stuttgart in the 94th minute and move up to 2nd",
+              "resume": "Freiburg beat Stuttgart 2-1 on Sunday thanks to a Keisuke Goto header in the 94th minute, and will spend the winter break 2nd in the Bundesliga. Stuttgart, with Moroccan international Bilal El Khannouss, finished with ten men after Angelo Stiller was sent off (88th)."
+            },
+            "es": {
+              "titre": "Bundesliga: el Friburgo vence al Stuttgart en el minuto 94 y sube al 2.º puesto",
+              "resume": "El Friburgo venció 2-1 al Stuttgart el domingo gracias a un cabezazo de Keisuke Goto en el minuto 94, y pasará el parón invernal en el 2.º puesto de la Bundesliga. El Stuttgart, con el internacional marroquí Bilal El Khannouss, terminó con diez tras la expulsión de Angelo Stiller (minuto 88)."
+            }
+          }
+        },
+        {
+          "titre": "NFL : les Jaguars et les Panthers assurés des séries éliminatoires",
+          "resume": "Sans Trevor Lawrence (commotion), les Jaguars de Jacksonville ont gagné 16-10 à Houston dimanche et remportent un 2e titre de suite dans la section Sud de l'AFC. Les Panthers de la Caroline, avec quatre passes de touché de Bryce Young contre Cincinnati, ont aussi assuré leur place et le titre de la section Sud de la NFC. Les Steelers et les Ravens ont fait match nul 13-13.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "Yahoo Sports (AFP)",
+              "url": "https://sports.yahoo.com/nfl/articles/jaguars-panthers-clinch-nfl-playoff-215159759.html"
+            },
+            {
+              "nom": "ESPN",
+              "url": "https://www.espn.com/nfl/story/_/id/50843045/jaguars-clinch-second-straight-afc-south-title"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "دوري كرة القدم الأمريكية: جاغوارز وبانثرز يضمنان التأهل إلى الأدوار الإقصائية",
+              "resume": "بدون تريفور لورانس (ارتجاج في المخ)، فاز جاكسونفيل جاغوارز 16-10 في هيوستن يوم الأحد وأحرز لقبه الثاني على التوالي في قسم جنوب مؤتمر AFC. كما ضمن كارولاينا بانثرز مكانه ولقب قسم جنوب مؤتمر NFC، بفضل أربع تمريرات حاسمة لبرايس يونغ أمام سينسيناتي. وتعادل ستيلرز ورايفنز 13-13."
+            },
+            "en": {
+              "titre": "NFL: Jaguars and Panthers clinch playoff spots",
+              "resume": "Without Trevor Lawrence (concussion), the Jacksonville Jaguars won 16-10 in Houston on Sunday to claim a 2nd straight AFC South title. The Carolina Panthers, with four touchdown passes from Bryce Young against Cincinnati, also clinched a spot and the NFC South title. The Steelers and Ravens tied 13-13."
+            },
+            "es": {
+              "titre": "NFL: los Jaguars y los Panthers aseguran su lugar en los playoffs",
+              "resume": "Sin Trevor Lawrence (conmoción), los Jacksonville Jaguars ganaron 16-10 en Houston el domingo y logran su 2.º título seguido en la división Sur de la AFC. Los Carolina Panthers, con cuatro pases de touchdown de Bryce Young ante Cincinnati, también aseguraron su lugar y el título de la división Sur de la NFC. Los Steelers y los Ravens empataron 13-13."
+            }
+          }
+        },
+        {
+          "titre": "Ski alpin : Pinheiro Braathen gagne le géant d'Alta Badia sous la pluie",
+          "resume": "Le Brésilien Lucas Pinheiro Braathen a remporté dimanche le slalom géant d'Alta Badia, devant le Suisse Loïc Meillard (+0,17 s) et l'Autrichien Stefan Brennsteiner (+0,29 s). Le Français Léo Anguenot a raté le podium d'un centième, Marco Odermatt a fini 8e et aucun Canadien ne s'est qualifié pour la 2e manche. Chez les femmes, le géant de Saint-Moritz a été annulé à cause de la neige et du vent.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "BR",
+            "IT",
+            "CH",
+            "FR",
+            "CA"
+          ],
+          "sources": [
+            {
+              "nom": "Ouest-France",
+              "url": "https://www.ouest-france.fr/sport/ski-alpin/ski-alpin-nouveau-succes-pour-lucas-pinheiro-braaten-qui-remporte-le-slalom-geant-dalta-badia-le-francais-leo-anguenot-termine-4e-37daf554-fc81-11f1-ac39-07ca3283b1bc"
+            },
+            {
+              "nom": "LaPresse",
+              "url": "https://fr.lapresse.it/sport-fr/2026/12/20/ski-coupe-du-monde-pinheiro-braathen-remporte-le-slalom-geant-dalta-badia-borsotti-14e/"
+            },
+            {
+              "nom": "Ski Racing",
+              "url": "https://skiracing.com/alta-badia-gs-2026-pinheiro-braathen-wins/"
+            },
+            {
+              "nom": "Sports Infos (Saint-Moritz)",
+              "url": "https://www.ski-nordique.net/ski-alpin-aujourdhui-coupe-du-monde-dames-saint-moritz-2026-programme-resultats-et-suivi-live-avec-emma-aicher.6758556-605274.html"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "التزلج الألبي: بينيرو براتين يفوز بالتعرج العملاق في ألتا باديا تحت المطر",
+              "resume": "فاز البرازيلي لوكاس بينيرو براتين يوم الأحد بسباق التعرج العملاق في ألتا باديا، متقدما على السويسري لويك مييار (+0,17 ثانية) والنمساوي ستيفان برينشتاينر (+0,29 ثانية). وأخفق الفرنسي ليو أنغونو في الصعود إلى منصة التتويج بفارق جزء من مائة من الثانية، وأنهى ماركو أودرمات في المركز الثامن، ولم يتأهل أي كندي إلى الجولة الثانية. وعند السيدات، أُلغي سباق التعرج العملاق في سانت موريتز بسبب الثلوج والرياح."
+            },
+            "en": {
+              "titre": "Alpine skiing: Pinheiro Braathen wins the Alta Badia giant slalom in the rain",
+              "resume": "Brazil's Lucas Pinheiro Braathen won the Alta Badia giant slalom on Sunday, ahead of Switzerland's Loïc Meillard (+0.17 s) and Austria's Stefan Brennsteiner (+0.29 s). France's Léo Anguenot missed the podium by one hundredth, Marco Odermatt finished 8th and no Canadian qualified for the 2nd run. On the women's side, the Saint-Moritz giant slalom was cancelled because of snow and wind."
+            },
+            "es": {
+              "titre": "Esquí alpino: Pinheiro Braathen gana el gigante de Alta Badia bajo la lluvia",
+              "resume": "El brasileño Lucas Pinheiro Braathen ganó el domingo el eslalon gigante de Alta Badia, por delante del suizo Loïc Meillard (+0,17 s) y del austriaco Stefan Brennsteiner (+0,29 s). El francés Léo Anguenot se quedó a una centésima del podio, Marco Odermatt terminó 8.º y ningún canadiense se clasificó para la 2.ª manga. En categoría femenina, el gigante de Saint-Moritz fue cancelado por la nieve y el viento."
+            }
+          }
+        },
+        {
+          "titre": "Sculpteur Sahbi Chtioui : les autorités font arrêter la fonte de ses bronzes, toujours aucun lieu pour ses œuvres",
+          "resume": "Après avoir commencé jeudi à fondre ses sculptures en bronze faute d'espace pour les entreposer avant son expulsion de son atelier de Tit Mellil, près de Casablanca, Sahbi Chtioui a dû éteindre son four vendredi à la demande des autorités. Le ministère de la Culture l'aide à chercher un lieu, mais les espaces proposés ne conviennent pas et une seule piste, dans l'ancienne médina, reste incertaine, rapporte Le360.",
+          "statut": "une_source",
+          "categories": [
+            "creation"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Le360",
+              "url": "https://fr.le360.ma/culture/sahbi-chtioui-le-poids-dune-oeuvre-que-personne-ne-sait-ou-loger_YQ73QMU5RFEEJPKPEP6T3UKJWY/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "النحات صحبي الشتيوي: السلطات توقف صهر منحوتاته البرونزية، ولا مكان بعد لأعماله",
+              "resume": "بعدما بدأ يوم الخميس صهر منحوتاته البرونزية لعدم وجود مكان لتخزينها قبل إفراغه من ورشته في تيط مليل قرب الدار البيضاء، اضطر صحبي الشتيوي إلى إطفاء فرنه يوم الجمعة بطلب من السلطات. وتساعده وزارة الثقافة في البحث عن مكان، لكن الفضاءات المقترحة غير ملائمة، ويبقى خيار وحيد في المدينة القديمة غير مؤكد، حسب Le360."
+            },
+            "en": {
+              "titre": "Sculptor Sahbi Chtioui: authorities halt the melting of his bronzes, still no place for his works",
+              "resume": "After starting on Thursday to melt down his bronze sculptures for lack of storage space ahead of his eviction from his studio in Tit Mellil, near Casablanca, Sahbi Chtioui had to shut down his furnace on Friday at the authorities' request. The Culture Ministry is helping him look for a space, but the places offered are unsuitable and a single option, in the old medina, remains uncertain, Le360 reports."
+            },
+            "es": {
+              "titre": "Escultor Sahbi Chtioui: las autoridades detienen la fundición de sus bronces, todavía sin lugar para sus obras",
+              "resume": "Tras empezar el jueves a fundir sus esculturas de bronce por falta de espacio para almacenarlas antes de su desalojo de su taller de Tit Mellil, cerca de Casablanca, Sahbi Chtioui tuvo que apagar su horno el viernes a petición de las autoridades. El Ministerio de Cultura le ayuda a buscar un lugar, pero los espacios propuestos no son adecuados y una sola opción, en la antigua medina, sigue siendo incierta, informa Le360."
+            }
+          }
+        },
+        {
+          "titre": "Capcom : la série « Monster Hunter Stories » dépasse 5 millions d'exemplaires vendus",
+          "resume": "Capcom a annoncé lundi que sa série dérivée « Monster Hunter Stories » a franchi le cap des 5 millions de jeux vendus. Pour souligner l'événement, « Monster Hunter Stories 3: Twisted Reflection », sorti en mars 2026, est offert à 45 % de rabais sur l'eShop de Nintendo et d'autres boutiques numériques.",
+          "statut": "une_source",
+          "categories": [
+            "jeux_video"
+          ],
+          "pays": [
+            "JP",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Nintendo Life",
+              "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كابكوم: سلسلة « Monster Hunter Stories » تتجاوز 5 ملايين نسخة مبيعة",
+              "resume": "أعلنت كابكوم يوم الاثنين أن سلسلتها الفرعية « Monster Hunter Stories » تجاوزت عتبة 5 ملايين لعبة مبيعة. وبهذه المناسبة، تُعرض لعبة « Monster Hunter Stories 3: Twisted Reflection »، الصادرة في مارس 2026، بتخفيض 45 % على متجر eShop من نينتندو ومتاجر رقمية أخرى."
+            },
+            "en": {
+              "titre": "Capcom: the \"Monster Hunter Stories\" series tops 5 million copies sold",
+              "resume": "Capcom announced Monday that its \"Monster Hunter Stories\" spin-off series has passed the 5 million games sold mark. To celebrate, \"Monster Hunter Stories 3: Twisted Reflection\", released in March 2026, is 45% off on Nintendo's eShop and other digital stores."
+            },
+            "es": {
+              "titre": "Capcom: la serie «Monster Hunter Stories» supera los 5 millones de copias vendidas",
+              "resume": "Capcom anunció el lunes que su serie derivada «Monster Hunter Stories» superó la marca de 5 millones de juegos vendidos. Para celebrarlo, «Monster Hunter Stories 3: Twisted Reflection», lanzado en marzo de 2026, tiene un 45 % de descuento en la eShop de Nintendo y otras tiendas digitales."
+            }
+          }
+        },
+        {
+          "titre": "Roumanie : des F-16 interceptent un drone non identifié au-dessus de la mer Noire",
+          "resume": "Des chasseurs F-16 roumains ont intercepté samedi un drone non identifié dans l'espace aérien roumain au-dessus de la mer Noire, selon le ministère roumain de la Défense cité par l'Institute for the Study of War. Le type et l'origine de l'appareil n'ont pas été précisés.",
+          "statut": "une_source",
+          "categories": [
+            "guerres",
+            "politique"
+          ],
+          "pays": [
+            "RO"
+          ],
+          "sources": [
+            {
+              "nom": "Institute for the Study of War",
+              "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-20-2026"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "رومانيا: مقاتلات إف-16 تعترض مسيّرة مجهولة فوق البحر الأسود",
+              "resume": "اعترضت مقاتلات إف-16 رومانية يوم السبت مسيّرة مجهولة في المجال الجوي الروماني فوق البحر الأسود، وفق وزارة الدفاع الرومانية التي نقل عنها معهد دراسة الحرب. ولم يُحدَّد نوع المسيّرة ولا مصدرها."
+            },
+            "en": {
+              "titre": "Romania: F-16s intercept an unidentified drone over the Black Sea",
+              "resume": "Romanian F-16 fighters on Saturday intercepted an unidentified drone in Romanian airspace over the Black Sea, according to the Romanian Defense Ministry as cited by the Institute for the Study of War. The type and origin of the aircraft were not specified."
+            },
+            "es": {
+              "titre": "Rumanía: cazas F-16 interceptan un dron no identificado sobre el mar Negro",
+              "resume": "Cazas F-16 rumanos interceptaron el sábado un dron no identificado en el espacio aéreo rumano sobre el mar Negro, según el Ministerio de Defensa rumano citado por el Institute for the Study of War. No se precisaron el tipo ni el origen del aparato."
+            }
+          }
+        },
+        {
+          "titre": "Corée du Sud : des étudiants de plus de 30 universités contre la destitution du juge en chef",
+          "resume": "Les associations étudiantes de plus de 30 universités sud-coréennes ont convenu d'organiser un rassemblement national et une marche vers l'Assemblée nationale contre la motion de destitution visant le juge en chef de la Cour suprême. Dans un sondage étudiant indépendant, 94,78 % des 13 803 répondants s'opposent à cette destitution.",
+          "statut": "une_source",
+          "categories": [
+            "politique"
+          ],
+          "pays": [
+            "KR"
+          ],
+          "sources": [
+            {
+              "nom": "SBS News",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901911"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "كوريا الجنوبية: طلاب أكثر من 30 جامعة ضد عزل رئيس المحكمة العليا",
+              "resume": "اتفقت اتحادات الطلاب في أكثر من 30 جامعة كورية جنوبية على تنظيم تجمع وطني ومسيرة نحو الجمعية الوطنية ضد مذكرة العزل التي تستهدف رئيس المحكمة العليا. وفي استطلاع طلابي مستقل، عارض 94,78 % من أصل 13 803 مشاركين هذا العزل."
+            },
+            "en": {
+              "titre": "South Korea: students from more than 30 universities oppose the Chief Justice's impeachment",
+              "resume": "Student councils from more than 30 South Korean universities agreed to hold a nationwide rally and a march to the National Assembly against the impeachment motion targeting the Chief Justice of the Supreme Court. In an independent student survey, 94.78% of 13,803 respondents oppose the impeachment."
+            },
+            "es": {
+              "titre": "Corea del Sur: estudiantes de más de 30 universidades contra la destitución del presidente del Supremo",
+              "resume": "Las asociaciones estudiantiles de más de 30 universidades surcoreanas acordaron organizar una concentración nacional y una marcha hacia la Asamblea Nacional contra la moción de destitución del presidente de la Corte Suprema. En una encuesta estudiantil independiente, el 94,78 % de los 13.803 encuestados se opone a esa destitución."
+            }
+          }
+        },
+        {
+          "titre": "Chine : Pékin dit avoir découvert du code malveillant sur 178 sites, dont HSBC et IKEA",
+          "resume": "Le ministère chinois de la Sécurité d'État affirme que des pirates ont injecté du code malveillant dans les sites web de 178 grandes organisations dans le monde, dont HSBC, IKEA, la BBC, CNN et Zoom.",
+          "statut": "une_source",
+          "categories": [
+            "politique",
+            "incidents"
+          ],
+          "pays": [
+            "CN",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "The Standard (Hong Kong)",
+              "url": "https://www.thestandard.com.hk/news/article/351923/Morning-Recap-December-21-2026"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الصين: بكين تقول إنها اكتشفت شيفرة خبيثة في 178 موقعا بينها HSBC وإيكيا",
+              "resume": "تؤكد وزارة أمن الدولة الصينية أن قراصنة حقنوا شيفرة خبيثة في مواقع 178 منظمة كبرى حول العالم، بينها HSBC وإيكيا وبي بي سي وسي إن إن وزوم."
+            },
+            "en": {
+              "titre": "China: Beijing says it found malicious code on 178 websites, including HSBC and IKEA",
+              "resume": "China's Ministry of State Security says hackers injected malicious code into the websites of 178 major organizations worldwide, including HSBC, IKEA, the BBC, CNN and Zoom."
+            },
+            "es": {
+              "titre": "China: Pekín dice haber hallado código malicioso en 178 sitios, entre ellos HSBC e IKEA",
+              "resume": "El Ministerio de Seguridad del Estado chino afirma que piratas informáticos inyectaron código malicioso en los sitios web de 178 grandes organizaciones de todo el mundo, entre ellas HSBC, IKEA, la BBC, CNN y Zoom."
+            }
+          }
+        },
+        {
+          "titre": "Le yen reste près de 162 par dollar malgré la hausse de taux de la Banque du Japon",
+          "resume": "Lundi en Asie, le dollar américain s'échangeait à environ 161,73 yens, presque sans changement, et l'euro à 1,0683 $US. La hausse du taux directeur de la Banque du Japon à 1,5 % vendredi, du jamais vu en 31 ans, n'a pas encore fait remonter la devise japonaise.",
+          "statut": "une_source",
+          "categories": [
+            "finance"
+          ],
+          "pays": [
+            "JP",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "AP (via ABC News)",
+              "url": "https://abcnews.com/US/wireStory/asian-shares-advance-after-us-stocks-rally-best-139084488"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الين يبقى قرب 162 للدولار رغم رفع بنك اليابان لسعر الفائدة",
+              "resume": "يوم الاثنين في آسيا، جرى تداول الدولار الأمريكي عند نحو 161,73 ين، دون تغيير يذكر تقريبا، واليورو عند 1,0683 دولار. ولم يؤد رفع بنك اليابان سعر الفائدة الرئيسي إلى 1,5 % يوم الجمعة، وهو مستوى غير مسبوق منذ 31 عاما، إلى انتعاش العملة اليابانية حتى الآن."
+            },
+            "en": {
+              "titre": "The yen stays near 162 per dollar despite the Bank of Japan's rate hike",
+              "resume": "On Monday in Asia, the US dollar traded at about 161.73 yen, nearly unchanged, and the euro at 1.0683 US dollars. The Bank of Japan's increase of its key rate to 1.5% on Friday, unseen in 31 years, has not yet lifted the Japanese currency."
+            },
+            "es": {
+              "titre": "El yen sigue cerca de 162 por dólar pese a la subida de tipos del Banco de Japón",
+              "resume": "El lunes en Asia, el dólar estadounidense se cambiaba a unos 161,73 yenes, casi sin cambios, y el euro a 1,0683 dólares. La subida del tipo de referencia del Banco de Japón al 1,5 % el viernes, algo inédito en 31 años, todavía no ha hecho repuntar la divisa japonesa."
+            }
+          }
+        },
+        {
+          "titre": "Boxe : Devin Haney domine Liam Paro et unifie les titres IBF et WBO des mi-moyens",
+          "resume": "L'Américain Devin Haney a battu l'Australien Liam Paro par décision unanime (118-109, 117-110, 119-108) samedi soir à San Francisco, après l'avoir envoyé au tapis au 5e round. Il ajoute la ceinture IBF de Paro à son titre WBO des poids mi-moyens; un 2e knock-down au 10e round a été annulé.",
+          "statut": "confirme",
+          "categories": [
+            "sport"
+          ],
+          "pays": [
+            "US",
+            "AU"
+          ],
+          "sources": [
+            {
+              "nom": "CBS Sports",
+              "url": "https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-results-winner-welterweight-titles/"
+            },
+            {
+              "nom": "BoxingScene",
+              "url": "https://www.boxingscene.com/articles/devin-haney-dominates-liam-paro-to-unify-welterweight-titles"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الملاكمة: ديفين هايني يتفوق على ليام بارو ويوحد لقبي IBF وWBO في وزن الويلتر",
+              "resume": "فاز الأمريكي ديفين هايني على الأسترالي ليام بارو بقرار إجماعي (118-109، 117-110، 119-108) مساء السبت في سان فرانسيسكو، بعدما أسقطه أرضا في الجولة الخامسة. وأضاف حزام IBF الخاص ببارو إلى لقبه في WBO لوزن الويلتر، فيما أُلغيت سقطة ثانية في الجولة العاشرة."
+            },
+            "en": {
+              "titre": "Boxing: Devin Haney dominates Liam Paro to unify IBF and WBO welterweight titles",
+              "resume": "American Devin Haney beat Australia's Liam Paro by unanimous decision (118-109, 117-110, 119-108) on Saturday night in San Francisco, after dropping him in the 5th round. He adds Paro's IBF belt to his WBO welterweight title; a 2nd knockdown in the 10th round was overturned."
+            },
+            "es": {
+              "titre": "Boxeo: Devin Haney domina a Liam Paro y unifica los títulos FIB y OMB del peso wélter",
+              "resume": "El estadounidense Devin Haney venció al australiano Liam Paro por decisión unánime (118-109, 117-110, 119-108) el sábado por la noche en San Francisco, tras derribarlo en el 5.º asalto. Suma el cinturón FIB de Paro a su título OMB del peso wélter; una 2.ª caída en el 10.º asalto fue anulada."
+            }
+          }
+        },
+        {
+          "titre": "PlayStation annule des précommandes, dont le coffret collector de « God of War Laufey »",
+          "resume": "Des clients de la boutique PlayStation Direct ont reçu des courriels annulant leurs précommandes du coffret collector de « God of War Laufey » et de la manette d'arcade FlexStrike, repoussée sans date. Sony invoque un report de sortie et la préparation d'une « expérience d'achat améliorée » sur PlayStation.com en 2027, et précise qu'aucun paiement n'avait été prélevé.",
+          "statut": "une_source",
+          "categories": [
+            "jeux_video"
+          ],
+          "pays": [
+            "JP",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Push Square",
+              "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "بلايستيشن تلغي طلبات مسبقة، منها الصندوق الخاص بـ« God of War Laufey »",
+              "resume": "تلقى زبائن متجر PlayStation Direct رسائل إلكترونية تلغي طلباتهم المسبقة للصندوق الخاص بلعبة « God of War Laufey » وذراع الأركيد FlexStrike المؤجلة دون موعد. وتبرر سوني ذلك بتأجيل الإصدار والتحضير لـ« تجربة شراء محسّنة » على PlayStation.com سنة 2027، وتوضح أنه لم يتم اقتطاع أي مبلغ."
+            },
+            "en": {
+              "titre": "PlayStation cancels pre-orders, including the \"God of War Laufey\" collector's box",
+              "resume": "PlayStation Direct customers received emails cancelling their pre-orders for the \"God of War Laufey\" collector's box and the FlexStrike arcade stick, delayed indefinitely. Sony cites a release delay and preparations for an \"enhanced shopping experience\" on PlayStation.com in 2027, and says no payment had been taken."
+            },
+            "es": {
+              "titre": "PlayStation cancela reservas, entre ellas la caja de coleccionista de «God of War Laufey»",
+              "resume": "Clientes de la tienda PlayStation Direct recibieron correos que cancelan sus reservas de la caja de coleccionista de «God of War Laufey» y del mando arcade FlexStrike, aplazado sin fecha. Sony alega un retraso del lanzamiento y la preparación de una «experiencia de compra mejorada» en PlayStation.com en 2027, y precisa que no se había cobrado ningún pago."
+            }
+          }
+        },
+        {
+          "titre": "Mode : Uniqlo lancera en mars une collection pour les 40 ans de « Final Fantasy »",
+          "resume": "Le fabricant japonais de vêtements Uniqlo a officialisé une collection de chandails à l'effigie des personnages et des illustrations de la série « Final Fantasy », pour souligner les 40 ans de la saga. Elle arrivera en magasin à la mi-mars 2027; les prix et les pays n'ont pas été précisés.",
+          "statut": "une_source",
+          "categories": [
+            "tendances",
+            "jeux_video"
+          ],
+          "pays": [
+            "JP",
+            "MONDE"
+          ],
+          "sources": [
+            {
+              "nom": "Nintendo Life",
+              "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "موضة: يونيكلو تطلق في مارس تشكيلة بمناسبة 40 عاما على « Final Fantasy »",
+              "resume": "أعلنت شركة الملابس اليابانية يونيكلو رسميا عن تشكيلة قمصان تحمل شخصيات ورسوم سلسلة « Final Fantasy »، احتفالا بمرور 40 عاما على السلسلة. وستصل إلى المتاجر في منتصف مارس 2027، ولم يُكشف عن الأسعار والبلدان."
+            },
+            "en": {
+              "titre": "Fashion: Uniqlo will launch a collection for \"Final Fantasy\"'s 40th anniversary in March",
+              "resume": "Japanese clothing maker Uniqlo has made official a line of shirts featuring characters and artwork from the \"Final Fantasy\" series, to mark the saga's 40th anniversary. It will hit stores in mid-March 2027; prices and countries were not specified."
+            },
+            "es": {
+              "titre": "Moda: Uniqlo lanzará en marzo una colección por los 40 años de «Final Fantasy»",
+              "resume": "El fabricante japonés de ropa Uniqlo oficializó una colección de camisetas con personajes e ilustraciones de la serie «Final Fantasy», para celebrar los 40 años de la saga. Llegará a las tiendas a mediados de marzo de 2027; no se precisaron los precios ni los países."
+            }
+          }
+        },
+        {
+          "titre": "Rougeole : l'ex-chef de la FDA Scott Gottlieb juge la riposte fédérale trop lente",
+          "resume": "À l'émission « Face the Nation » de CBS dimanche, l'ancien commissaire de la FDA Scott Gottlieb a reproché aux autorités fédérales, dont les CDC, de ne pas mener une campagne de vaccination vigoureuse contre la rougeole. Il a rappelé que le vaccin ROR est sûr et efficace et que 17 % des enfants de moins de cinq ans infectés sont hospitalisés.",
+          "statut": "une_source",
+          "categories": [
+            "science_sante"
+          ],
+          "pays": [
+            "US"
+          ],
+          "sources": [
+            {
+              "nom": "CBS News",
+              "url": "https://www.cbsnews.com/news/scott-gottlieb-face-the-nation-transcript-12-20-2026/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الحصبة: الرئيس السابق لإدارة الغذاء والدواء سكوت غوتليب يرى أن الاستجابة الفيدرالية بطيئة جدا",
+              "resume": "في برنامج « فيس ذا نيشن » على قناة سي بي إس يوم الأحد، انتقد المفوض السابق لإدارة الغذاء والدواء سكوت غوتليب السلطات الفيدرالية، ومنها مراكز مكافحة الأمراض، لعدم قيامها بحملة تطعيم قوية ضد الحصبة. وذكّر بأن لقاح الحصبة والنكاف والحصبة الألمانية آمن وفعال وبأن 17 % من الأطفال المصابين دون الخامسة يدخلون المستشفى."
+            },
+            "en": {
+              "titre": "Measles: former FDA head Scott Gottlieb says the federal response is too slow",
+              "resume": "On CBS's \"Face the Nation\" on Sunday, former FDA commissioner Scott Gottlieb criticized federal authorities, including the CDC, for not running a vigorous vaccination campaign against measles. He noted that the MMR vaccine is safe and effective and that 17% of infected children under five are hospitalized."
+            },
+            "es": {
+              "titre": "Sarampión: el exjefe de la FDA Scott Gottlieb considera demasiado lenta la respuesta federal",
+              "resume": "En el programa « Face the Nation » de CBS el domingo, el excomisionado de la FDA Scott Gottlieb reprochó a las autoridades federales, entre ellas los CDC, no llevar a cabo una campaña de vacunación enérgica contra el sarampión. Recordó que la vacuna triple vírica es segura y eficaz y que el 17 % de los niños menores de cinco años infectados son hospitalizados."
+            }
+          }
+        },
+        {
+          "titre": "Mercato : Arsenal et le PSG s'intéresseraient à Nusa, rien d'officiel",
+          "resume": "Selon L'Équipe, le PSG fait de l'ailier de Leipzig Antonio Nusa une priorité, et le journaliste de Sky Sport Germany Florian Plettenberg affirme qu'Arsenal a un accord verbal avec son entourage pour janvier. Il s'agit d'informations de presse non confirmées par les clubs : Leipzig réclamerait 100 M d'euros et son directeur sportif assure que le joueur restera jusqu'à la fin de la saison.",
+          "statut": "non_confirme",
+          "categories": [
+            "football",
+            "sport"
+          ],
+          "pays": [
+            "DE",
+            "FR",
+            "GB"
+          ],
+          "sources": [
+            {
+              "nom": "Maxifoot",
+              "url": "https://www.maxifoot.fr/football/article-66913.htm"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "الانتقالات: أرسنال وباريس سان جيرمان مهتمان بنوسا، ولا شيء رسمي",
+              "resume": "حسب صحيفة ليكيب، يجعل باريس سان جيرمان من جناح لايبزيغ أنطونيو نوسا أولوية، ويؤكد الصحفي في سكاي سبورت ألمانيا فلوريان بليتنبرغ أن أرسنال توصل إلى اتفاق شفهي مع محيطه من أجل يناير. وهي معلومات صحفية لم تؤكدها الأندية: إذ يطالب لايبزيغ بـ100 مليون يورو، ويؤكد مديره الرياضي أن اللاعب سيبقى حتى نهاية الموسم."
+            },
+            "en": {
+              "titre": "Transfers: Arsenal and PSG reportedly interested in Nusa, nothing official",
+              "resume": "According to L'Équipe, PSG have made Leipzig winger Antonio Nusa a priority, and Sky Sport Germany journalist Florian Plettenberg says Arsenal have a verbal agreement with his camp for January. These are press reports not confirmed by the clubs: Leipzig reportedly want 100 million euros and their sporting director insists the player will stay until the end of the season."
+            },
+            "es": {
+              "titre": "Fichajes: el Arsenal y el PSG estarían interesados en Nusa, nada oficial",
+              "resume": "Según L'Équipe, el PSG ha hecho del extremo del Leipzig Antonio Nusa una prioridad, y el periodista de Sky Sport Germany Florian Plettenberg afirma que el Arsenal tiene un acuerdo verbal con su entorno para enero. Son informaciones de prensa no confirmadas por los clubes: el Leipzig pediría 100 millones de euros y su director deportivo asegura que el jugador se quedará hasta el final de la temporada."
+            }
+          }
+        },
+        {
+          "titre": "« Soulcalibur » fête ses 30 ans, Bandai Namco dévoile un logo anniversaire",
+          "resume": "Bandai Namco a lancé les célébrations des 30 ans de la série de combat « Soulcalibur » avec un logo officiel et le slogan « The Legend Will Never Die ». Le premier jeu, « Soul Edge », était sorti sur PlayStation au Japon le 20 décembre 1996; aucun nouveau jeu n'a été annoncé, le dernier épisode principal datant de 2018.",
+          "statut": "une_source",
+          "categories": [
+            "jeux_video"
+          ],
+          "pays": [
+            "JP"
+          ],
+          "sources": [
+            {
+              "nom": "Nintendo Life",
+              "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "« Soulcalibur » تحتفل بـ30 عاما، وبانداي نامكو تكشف عن شعار الذكرى",
+              "resume": "أطلقت بانداي نامكو احتفالات مرور 30 عاما على سلسلة القتال « Soulcalibur » بشعار رسمي وعبارة « The Legend Will Never Die ». وكانت اللعبة الأولى « Soul Edge » قد صدرت على بلايستيشن في اليابان يوم 20 ديسمبر 1996، ولم يُعلن عن أي لعبة جديدة، إذ يعود آخر جزء رئيسي إلى 2018."
+            },
+            "en": {
+              "titre": "\"Soulcalibur\" turns 30, Bandai Namco unveils an anniversary logo",
+              "resume": "Bandai Namco has kicked off the 30th anniversary celebrations of the \"Soulcalibur\" fighting series with an official logo and the slogan \"The Legend Will Never Die\". The first game, \"Soul Edge\", came out on PlayStation in Japan on December 20, 1996; no new game was announced, the last main entry dating from 2018."
+            },
+            "es": {
+              "titre": "«Soulcalibur» cumple 30 años, Bandai Namco presenta un logo de aniversario",
+              "resume": "Bandai Namco inició las celebraciones de los 30 años de la serie de lucha «Soulcalibur» con un logo oficial y el lema «The Legend Will Never Die». El primer juego, «Soul Edge», salió en PlayStation en Japón el 20 de diciembre de 1996; no se anunció ningún juego nuevo, ya que la última entrega principal data de 2018."
+            }
+          }
+        },
+        {
+          "titre": "Près d'El Jadida, le premier Salon TIT expose l'art hors des galeries",
+          "resume": "La première édition du Salon TIT (« source » en amazighe), résidence et exposition organisées par Moulim Laaroussi à l'espace TITN'ART, s'est terminée dimanche à El Haouzia, au nord d'El Jadida. Deux expositions collectives y réunissaient notamment Kenza Benjelloun, Omar Saadoune, Ahmed El Hayani et le photographe Hassan Nadim, dont une issue d'une résidence à Smara.",
+          "statut": "une_source",
+          "categories": [
+            "creation"
+          ],
+          "pays": [
+            "MA"
+          ],
+          "sources": [
+            {
+              "nom": "Le360",
+              "url": "https://fr.le360.ma/culture/pres-del-jadida-le-salon-tit-celebre-lart-hors-les-murs_XTQ4LJK62VA7DGUWJZZUXZQUH4/"
+            }
+          ],
+          "videos": [],
+          "traductions": {
+            "ar": {
+              "titre": "قرب الجديدة، أول « صالون تيط » يعرض الفن خارج الأروقة",
+              "resume": "اختُتمت يوم الأحد بالحوزية، شمال الجديدة، الدورة الأولى من « صالون تيط » (« المنبع » بالأمازيغية)، وهو إقامة فنية ومعرض نظمهما موليم العروسي بفضاء TITN'ART. وجمع معرضان جماعيان على الخصوص كنزة بنجلون وعمر سعدون وأحمد الحياني والمصور حسن نديم، أحدهما ثمرة إقامة فنية في السمارة."
+            },
+            "en": {
+              "titre": "Near El Jadida, the first TIT Salon shows art outside the galleries",
+              "resume": "The first edition of the TIT Salon (\"source\" in Amazigh), a residency and exhibition organized by Moulim Laaroussi at the TITN'ART space, ended Sunday in El Haouzia, north of El Jadida. Two group exhibitions brought together artists including Kenza Benjelloun, Omar Saadoune, Ahmed El Hayani and photographer Hassan Nadim, one of them stemming from a residency in Smara."
+            },
+            "es": {
+              "titre": "Cerca de El Jadida, el primer Salón TIT expone el arte fuera de las galerías",
+              "resume": "La primera edición del Salón TIT («fuente» en amazigh), residencia y exposición organizadas por Moulim Laaroussi en el espacio TITN'ART, terminó el domingo en El Haouzia, al norte de El Jadida. Dos exposiciones colectivas reunieron, entre otros, a Kenza Benjelloun, Omar Saadoune, Ahmed El Hayani y el fotógrafo Hassan Nadim, una de ellas surgida de una residencia en Smara."
+            }
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "intro": "Les Houthis menacent tous les ports saoudiens de la mer Rouge et l'Ukraine subit une nouvelle vague de 311 drones. Au Maroc : semaine en baisse à la Bourse de Casablanca, barrages remplis à près de 65 % et trois clubs gagnants en Coupes africaines. Aussi : jour d'ouverture record pour « Avengers: Doomsday », fin des interceptions routières sans motif au Québec et victoire de Liverpool contre Tottenham.",
       "traductions": {
