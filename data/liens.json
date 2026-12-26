@@ -114,6 +114,10 @@
       {
         "nom": "TAP, agence officielle",
         "url": "https://www.tap.info.tn/"
+      },
+      {
+        "nom": "Business News",
+        "url": "https://businessnews.com.tn/"
       }
     ],
     "EG": [
@@ -232,6 +236,12 @@
       {
         "nom": "The Hindu",
         "url": "https://www.thehindu.com/"
+      }
+    ],
+    "VA": [
+      {
+        "nom": "Vatican News",
+        "url": "https://www.vaticannews.va/fr.html"
       }
     ]
   },
